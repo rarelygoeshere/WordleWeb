@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Iffy](https://iffy.gg/?utm_source=wordleweb)
+- [Iffy](https://iffy.gg/?utm_source=wordleweb) a daily true-or-false game: five statements on one theme, the same for everyone. Tap the ones you think are true and press Check; each check says how many you got wrong, not which ones, and you get five tries. When the game ends, every answer comes with a short explanation and a source. Spoiler-free sharing and an archive of past days. Free, no account, no ads. Published on November 28, 2026
+
 # [Earshot](https://earshot.wtf/?utm_source=wordleweb)
 - [Earshot](https://earshot.wtf/?utm_source=wordleweb) a daily sound game: one strange real-world sound a day (an animal, a machine, an instrument, sometimes something from space), the same for everyone. You hear half a second and each guess unlocks more, up to 16 seconds; six guesses to name what made it. Spoiler-free sharing, an archive and an endless mode. Free, no account. Published on November 25, 2026
 
