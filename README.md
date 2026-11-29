@@ -6,13 +6,13 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
-# [Daily Puzzlers](https://dailypuzzlers.com/?utm_source=wordleweb)
-- [Crowns](https://dailypuzzlers.com/queens-game/?utm_source=wordleweb) a daily Queens-style logic puzzle: place one crown in every row, column and colour region, with no two crowns touching. One new board a day, the same for everyone, with a single solution you can reach by logic alone. Unlimited boards from 5×5 to 10×10. Free, no account. Published on November 18, 2026
-- [Daily Sudoku](https://dailypuzzlers.com/sudoku/?utm_source=wordleweb) one new 9×9 sudoku a day, easiest early in the week, with notes, step-by-step logic hints and an archive of past days. Unlimited easy to expert boards and a free sudoku solver. Published on November 18, 2026
-- [Daily Minesweeper](https://dailypuzzlers.com/minesweeper/?utm_source=wordleweb) a no-guess board every day: each board is checked by a solver so you can clear it by logic alone, starting from a marked safe square. Unlimited beginner, intermediate and expert boards. Published on November 18, 2026
-- [Daily Nonogram](https://dailypuzzlers.com/nonogram/?utm_source=wordleweb) a daily picture logic puzzle: fill the grid so every row and column matches its number clues. Unlimited 5×5, 10×10 and 15×15 boards. Published on November 18, 2026
-- [Daily Word Search](https://dailypuzzlers.com/word-search/?utm_source=wordleweb) a new themed word search every day, easy early in the week and harder at the weekend, plus over 100 themes to play online or print with an answer key, and a word search maker. Published on November 18, 2026
-- [Daily Solitaire](https://dailypuzzlers.com/solitaire/?utm_source=wordleweb) one Klondike deal a day, the same for everyone and checked winnable, in Draw 1 or Draw 3 with unlimited undo and hints. Published on November 18, 2026
+# [Daily Puzzlers](https://dailypuzzlers.com/)
+- [Crowns](https://dailypuzzlers.com/queens-game/) a daily Queens-style logic puzzle: place one crown in every row, column and colour region, with no two crowns touching. One new board a day, the same for everyone, with a single solution you can reach by logic alone. Unlimited boards from 5×5 to 10×10. Free, no account. Published on November 18, 2026
+- [Daily Sudoku](https://dailypuzzlers.com/sudoku/) one new 9×9 sudoku a day, easiest early in the week, with notes, step-by-step logic hints and an archive of past days. Unlimited easy to expert boards and a free sudoku solver. Published on November 18, 2026
+- [Daily Minesweeper](https://dailypuzzlers.com/minesweeper/) a no-guess board every day: each board is checked by a solver so you can clear it by logic alone, starting from a marked safe square. Unlimited beginner, intermediate and expert boards. Published on November 18, 2026
+- [Daily Nonogram](https://dailypuzzlers.com/nonogram/) a daily picture logic puzzle: fill the grid so every row and column matches its number clues. Unlimited 5×5, 10×10 and 15×15 boards. Published on November 18, 2026
+- [Daily Word Search](https://dailypuzzlers.com/word-search/) a new themed word search every day, easy early in the week and harder at the weekend, plus over 100 themes to play online or print with an answer key, and a word search maker. Published on November 18, 2026
+- [Daily Solitaire](https://dailypuzzlers.com/solitaire/) one Klondike deal a day, the same for everyone and checked winnable, in Draw 1 or Draw 3 with unlimited undo and hints. Published on November 18, 2026
 
 # [Earshot](https://earshot.wtf/?utm_source=wordleweb)
 - [Earshot](https://earshot.wtf/?utm_source=wordleweb) a daily sound game: one strange real-world sound a day (an animal, a machine, an instrument, sometimes something from space), the same for everyone. You hear half a second and each guess unlocks more, up to 16 seconds; six guesses to name what made it. Spoiler-free sharing, an archive and an endless mode. Free, no account. Published on November 25, 2026
