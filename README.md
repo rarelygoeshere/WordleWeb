@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Borderline](https://borderline.world/p/wordleweb)
+- [Borderline](https://borderline.world/p/wordleweb) Daily geography game on a 3D globe: five mystery countries a day, the same five for everyone. Three tries each; a wrong tap shows which country you hit, how far away the target is and in which direction. Share your score when you finish. Free, no login, works on phones.
+
 # [Earshot](https://earshot.wtf/?utm_source=wordleweb)
 - [Earshot](https://earshot.wtf/?utm_source=wordleweb) a daily sound game: one strange real-world sound a day (an animal, a machine, an instrument, sometimes something from space), the same for everyone. You hear half a second and each guess unlocks more, up to 16 seconds; six guesses to name what made it. Spoiler-free sharing, an archive and an endless mode. Free, no account. Published on November 25, 2026
 
