@@ -6,6 +6,12 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Coffee Break](https://www.coffeebreak.gg/)
+- [Coffee Break](https://www.coffeebreak.gg/) Free hub of quick daily logic, word, number and reflex puzzles (Sumbreak, Queens, Tango, Zip, Wend, Patches, Mini Crossword and classic grids) with unlimited practice and no login required.
+- [Sumbreak](https://www.playsumbreak.com/) Free daily number-merging puzzle: drag matching adjacent numbers onto each other to sum them until a single tile remains without stranding any cell. Daily board plus unlimited sizes and archive, no login.
+- [Daily Reaction Test](https://www.reactiontestonline.com/daily) Five-stage daily reflex and visual perception challenge (reaction time, aim, and three rotating tests) scored out of 500 with a two-week archive. Free, zero ads, no login.
+- [Queens Game](https://www.playqueensgame.com/) Free daily and unlimited region logic puzzle: place one queen in every row, column and color region with none touching, even diagonally. Over 1,500 boards, no login.
+
 # [Earshot](https://earshot.wtf/?utm_source=wordleweb)
 - [Earshot](https://earshot.wtf/?utm_source=wordleweb) a daily sound game: one strange real-world sound a day (an animal, a machine, an instrument, sometimes something from space), the same for everyone. You hear half a second and each guess unlocks more, up to 16 seconds; six guesses to name what made it. Spoiler-free sharing, an archive and an endless mode. Free, no account. Published on November 25, 2026
 
