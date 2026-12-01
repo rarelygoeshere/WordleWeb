@@ -173,6 +173,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Uncommon Trivia](https://uncommontrivia.com)
 - [Uncommon Trivia](https://uncommontrivia.com/) Daily rare-answer trivia: the same open prompts for everyone each day; rarer correct answers score more. Free, no sign-up, unlimited practice and an archive. Published on October 2025
 
+# [Enginillion](https://enginillion.org/)
+- [Enginillion](https://enginillion.org/) Everyone gets the same seven engineering questions each day. Type an answer within 25 seconds. Rarer accepted answers score more and take you deeper into a pixel-art lab. Free to play in a browser without an account.
+
 # [Terraday](https://terraday.io/)
 - [Terraday](https://terraday.io/) Free daily country-guessing game with outline and distance clues, plus five-minute interactive geography warm-ups. Free to play in your browser without an account.
 
