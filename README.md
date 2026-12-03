@@ -105,6 +105,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # anoxia
 - [Football Krillion](https://footballkrillion.net/) Pick a player or team for each of seven daily men’s World Cup prompts. Less obvious correct answers score more, and everyone gets the same set. Free daily round, no timer or sign-up.
 
+# [Krillion UFC](https://krillionufc.org/)
+- [Krillion UFC](https://krillionufc.org/) Free daily MMA history trivia. Name a fighter for each of seven clues, with 30 seconds per clue and more points for rarer correct answers. Unlimited and Practice modes are available. Plays in a browser without an account. An independent fan game.
+
 # [Kegillion](https://kegillion.org/)
 - [Kegillion](https://kegillion.org/) Daily campus trivia with seven prompts and 25 seconds to answer each. Find a valid, less obvious answer to score more, or play repeatable random practice. This independent adaptation was inspired by Kegillion.io and uses its own question bank and scoring.
 
