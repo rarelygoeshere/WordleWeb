@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Ant Games](https://antgames.ai/)
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) A daily railway bridge physics puzzle: each day offers a shared terrain and budget challenge where you engineer a bridge and run a train across it. Also includes 60 campaign levels, a Sandbox mode, and a Custom Editor. Free to play in the browser with no downloads or account required.
+
 # [Daily Puzzlers](https://dailypuzzlers.com/)
 - [Crowns](https://dailypuzzlers.com/queens-game/) a daily Queens-style logic puzzle: place one crown in every row, column and colour region, with no two crowns touching. One new board a day, the same for everyone, with a single solution you can reach by logic alone. Unlimited boards from 5×5 to 10×10. Free, no account. Published on November 18, 2026
 - [Daily Sudoku](https://dailypuzzlers.com/sudoku/) one new 9×9 sudoku a day, easiest early in the week, with notes, step-by-step logic hints and an archive of past days. Unlimited easy to expert boards and a free sudoku solver. Published on November 18, 2026
