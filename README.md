@@ -27,6 +27,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Outlier: Unlimited Krillion Game](https://playkrillion.net/)
 - [Outlier](https://playkrillion.net/) Free unlimited Krillion-style rare-answer word game, no daily cap: answer open prompts and score more the rarer your answer is. Free, no login.
 
+# Dashillion Practice
+- [Dashillion Practice](https://dashillion.site/?utm_source=wordleweb) Independent Geometry Dash trivia practice with seven typed-answer prompts per round. Less obvious accepted answers earn more fixed points. Choose main levels or modes and editor, with timed and untimed rounds. Free, no login.
+
 # [Krillion Answers Today](https://krillionanswers.site/)
 - [Krillion Answers](https://krillionanswers.site/) Daily hints and answers for Krillion (the dive-and-discover trivia game): all seven prompts, every rarity tier from Plankton to One in a Krillion, how many players gave each answer, and a dated archive. Free, no login.
 
