@@ -5,6 +5,10 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [gry.bytesoft.pl](https://gry.bytesoft.pl/)
+- [Szyfr dnia](https://gry.bytesoft.pl/szyfr-dnia/) a daily cipher in Polish: a proverb written in numbers, each number stands for one letter. One proverb a day, the same for everyone, plus free play with no limit. Free, no login.
+- [Drabinka](https://gry.bytesoft.pl/drabinka/) a daily word ladder in Polish: get from the start word to the target by changing one letter at a time, 4-letter words, inflected forms count. One ladder a day, the same for everyone, plus free play with levels. Free, no login.
+- [Kto zjadł pączka?](https://gry.bytesoft.pl/kto-zjadl-paczka/) a daily logic puzzle in Polish ("Who ate the donut?"): five suspects say one sentence each, some of them lie, exactly one is guilty. Every case has exactly one solution you can reach without guessing. One case a day, plus free play with 3 to 6 suspects. Free, no login.
 
 # [Daily Puzzlers](https://dailypuzzlers.com/)
 - [Crowns](https://dailypuzzlers.com/queens-game/) a daily Queens-style logic puzzle: place one crown in every row, column and colour region, with no two crowns touching. One new board a day, the same for everyone, with a single solution you can reach by logic alone. Unlimited boards from 5×5 to 10×10. Free, no account. Published on November 18, 2026
