@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Thing Rush](https://thingrush.com)
+- [Thing Rush](https://thingrush.com/?utm_source=wordleweb) Daily photo hunt: the same 3 busy photos for everyone each day, 25 seconds each. Type every thing you spot; obvious finds score 10, legendary ones 100, and quick finds in a row build combos. Earn a rank and collect a painted card each day. Free, no sign-up. Published on December 3, 2026
+
 
 
 # [Iffy](https://iffy.gg/?utm_source=wordleweb)
