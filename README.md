@@ -7,6 +7,10 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 
 
+# [Borderline](https://borderline.world/p/wordleweb)
+- [Borderline](https://borderline.world/p/wordleweb) Daily geography game on a 3D globe: five mystery countries a day, the same five for everyone. Three tries each; a wrong tap shows which country you hit, how far away the target is and in which direction. Share your score when you finish. Free, no login, works on phones.
+
+
 # [Iffy](https://iffy.gg/?utm_source=wordleweb)
 - [Iffy](https://iffy.gg/?utm_source=wordleweb) a daily true-or-false game: five statements on one theme, the same for everyone. Tap the ones you think are true and press Check; each check says how many you got wrong, not which ones, and you get five tries. When the game ends, every answer comes with a short explanation and a source. Spoiler-free sharing and an archive of past days. Free, no account, no ads. Published on November 28, 2026
 
