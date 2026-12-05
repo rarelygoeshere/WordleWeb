@@ -6,11 +6,28 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+
 # [Borderline](https://borderline.world/p/wordleweb)
 - [Borderline](https://borderline.world/p/wordleweb) Daily geography game on a 3D globe: five mystery countries a day, the same five for everyone. Three tries each; a wrong tap shows which country you hit, how far away the target is and in which direction. Share your score when you finish. Free, no login, works on phones.
 
+
+# [Iffy](https://iffy.gg/?utm_source=wordleweb)
+- [Iffy](https://iffy.gg/?utm_source=wordleweb) a daily true-or-false game: five statements on one theme, the same for everyone. Tap the ones you think are true and press Check; each check says how many you got wrong, not which ones, and you get five tries. When the game ends, every answer comes with a short explanation and a source. Spoiler-free sharing and an archive of past days. Free, no account, no ads. Published on November 28, 2026
+
+# [Daily Puzzlers](https://dailypuzzlers.com/)
+- [Crowns](https://dailypuzzlers.com/queens-game/) a daily Queens-style logic puzzle: place one crown in every row, column and colour region, with no two crowns touching. One new board a day, the same for everyone, with a single solution you can reach by logic alone. Unlimited boards from 5×5 to 10×10. Free, no account. Published on November 18, 2026
+- [Daily Sudoku](https://dailypuzzlers.com/sudoku/) one new 9×9 sudoku a day, easiest early in the week, with notes, step-by-step logic hints and an archive of past days. Unlimited easy to expert boards and a free sudoku solver. Published on November 18, 2026
+- [Daily Minesweeper](https://dailypuzzlers.com/minesweeper/) a no-guess board every day: each board is checked by a solver so you can clear it by logic alone, starting from a marked safe square. Unlimited beginner, intermediate and expert boards. Published on November 18, 2026
+- [Daily Nonogram](https://dailypuzzlers.com/nonogram/) a daily picture logic puzzle: fill the grid so every row and column matches its number clues. Unlimited 5×5, 10×10 and 15×15 boards. Published on November 18, 2026
+- [Daily Word Search](https://dailypuzzlers.com/word-search/) a new themed word search every day, easy early in the week and harder at the weekend, plus over 100 themes to play online or print with an answer key, and a word search maker. Published on November 18, 2026
+- [Daily Solitaire](https://dailypuzzlers.com/solitaire/) one Klondike deal a day, the same for everyone and checked winnable, in Draw 1 or Draw 3 with unlimited undo and hints. Published on November 18, 2026
+
+
 # [Earshot](https://earshot.wtf/?utm_source=wordleweb)
 - [Earshot](https://earshot.wtf/?utm_source=wordleweb) a daily sound game: one strange real-world sound a day (an animal, a machine, an instrument, sometimes something from space), the same for everyone. You hear half a second and each guess unlocks more, up to 16 seconds; six guesses to name what made it. Spoiler-free sharing, an archive and an endless mode. Free, no account. Published on November 25, 2026
+
+# [hungerillion](https://hungerillion.net/)
+- [hungerillion](https://hungerillion.net/) Seven daily clues about the Hunger Games books and films. Name a valid answer in 25 seconds per clue. Rarer answers score more. The daily round is shared, and Unlimited mode draws from the full question bank.
 
 # [playmixy](https://playmixy.com/)
 - [Volcano Climb](https://playmixy.com/volcano-krillion) Original rare-answer volcano trivia game with 60 curated packs (420 prompts), 25-second timer, and free Daily + Unlimited modes.
@@ -119,6 +136,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Word Guess (Free Word Puzzle)](https://www.freewordpuzzle.com/word-guess/)
 - [Word Guess (Free Word Puzzle)](https://www.freewordpuzzle.com/word-guess/) A free daily five-letter word guessing game, same puzzle for everyone each day, colour-coded hints, plays in the browser, no login.
 
+# [Games Like Wordle](https://gameslikewordle.org/?ref=wordleweb)
+- [Wordhearth](https://gameslikewordle.org/?ref=wordleweb) Daily five-letter word game: find the shared word in six guesses, then play unlimited practice rounds. Free, no login.
+
 # [Dayplay Games](https://dayplaygames.com)
 - [Mini Golf](https://golf.dayplaygames.com/) Free daily mini golf: a new Daily Nine every day, the same nine holes for everyone, plus thirteen original courses and online duels with friends. No sign-up.
 - [Daily Darts](https://darts.dayplaygames.com/) Nine darts at two numbers and the bull, new every day on a regulation board, plus 301, Cricket and Around the Clock against the computer or a friend.
@@ -160,6 +180,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Cosmillion](https://cosmillion.com)
 - [Cosmillion](https://cosmillion.com/?utm_source=wordleweb) Daily word game where the rarest answer wins: the same 7 "Name something" prompts for everyone each day, 25 seconds each. Common answers score 10, rare ones score 100, and your rocket flies higher. See the full answer board after each launch and challenge a friend with the same seven. Free, no sign-up. Published on October 27, 2026
 
+# [Games Like Wordle](https://gameslikewordle.org/games-like-krillion?ref=wordleweb)
+- [Deep Cut](https://gameslikewordle.org/games-like-krillion?ref=wordleweb) Daily rare-answer trivia: answer five prompts in 30 seconds each, where rarer correct answers score higher. Free, no login.
+
 # [Crowd Pick](https://noillirk.best/#practice)
 - [Crowd Pick](https://noillirk.best/#practice) Untimed four-choice trivia game: pick the answer you think most people would give across seven prompts. The game reveals its editorial ranking and awards points after each pick. Free to replay without an account.
 
@@ -169,6 +192,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Uncommon Trivia](https://uncommontrivia.com)
 - [Uncommon Trivia](https://uncommontrivia.com/) Daily rare-answer trivia: the same open prompts for everyone each day; rarer correct answers score more. Free, no sign-up, unlimited practice and an archive. Published on October 2025
+
+# [Terraday](https://terraday.io/)
+- [Terraday](https://terraday.io/) Free daily country-guessing game with outline and distance clues, plus five-minute interactive geography warm-ups. Free to play in your browser without an account.
 
 # [Scalargame](https://www.scalargame.com/)
 - [Scalar](https://www.scalargame.com/scalar?utm_source=wordleweb&utm_medium=directory&utm_campaign=acquisition_2026q4&utm_content=scalar_listing) Daily country deduction game: guess any country and each guess returns clues (distance between capitals, region, higher/lower arrows for area and population, landlocked status, borders and more) to find the mystery country in as few moves as possible. Free, no login.
@@ -764,6 +790,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [maxescarpio](https://github.com/maxescarpio)
 - [Marqit](https://playmarqit.com) is a free daily game with three Yes/No predictions on sports, pop culture and news. You make your picks before they lock, then see how the crowd voted and how you compare with friends.
+
+# [ModuMath](https://math.hjinlabs.com/?lang=en)
+- [Rupee Recount](https://lmo0317.github.io/modumath-probability-lab/rupee-recount/) — a daily Hindi and English number puzzle. Work out how many ₹10, ₹20 and ₹50 notes are in the till from two totals and one clue. Resets at midnight in India.
 
 # [MinCalc](https://mincalc.com/)
 - [Targle](https://mincalc.com/targle)— guess the hidden equation (a Nerdle/Mathler cousin).
