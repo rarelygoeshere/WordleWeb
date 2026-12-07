@@ -368,6 +368,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [GLOBLE: CAPITALS](https://globle-capitals.com/) Daily capital city-guessing challenge with proximity hints.​
 - [GLOBLE](https://globle-game.com/)/[Github](https://github.com/the-abe-train/globle) Daily country-guessing challenge based on proximity feedback. Published on January 18, 2022
 
+# [Paint Swirl Games](https://paintswirlgames.com/)
+- [Paint Swirl Game](https://paintswirlgames.com/) Free daily color mixing puzzle — drop colors on a canvas, swirl and blend them, and match the daily target pattern. No account, no download.
+
 # [Countryle](https://x.com/countryleapp)/[Kofi](https://ko-fi.com/countryle)
 - [Countryle](https://www.countryle.com/)/[Twitter](https://x.com/countryleapp/status/1501211442858676225) Daily country-guessing challenge with attribute-based feedback. Published on March 8, 2022
 - [Capitale](https://capitale.countryle.com/) Daily capital city-guessing challenge with attribute-based feedback.
