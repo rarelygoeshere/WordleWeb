@@ -6,11 +6,42 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+
 # [Guess the Creator](https://famemetric.com/en/guess?via=fm-wordleweb-creator)
 - [Guess the Creator](https://famemetric.com/en/guess?via=fm-wordleweb-creator) A daily four-choice trivia puzzle. Identify a public creator in two guesses with up to three clues. The same puzzle is available to everyone until midnight UTC. Free in a browser with no account.
 
+
+# [Coffee Break](https://www.coffeebreak.gg/)
+- [Coffee Break](https://www.coffeebreak.gg/) Free hub of quick daily logic, word, number and reflex puzzles (Sumbreak, Queens, Tango, Zip, Wend, Patches, Mini Crossword and classic grids) with unlimited practice and no login required.
+- [Sumbreak](https://www.playsumbreak.com/) Free daily number-merging puzzle: drag matching adjacent numbers onto each other to sum them until a single tile remains without stranding any cell. Daily board plus unlimited sizes and archive, no login.
+- [Daily Reaction Test](https://www.reactiontestonline.com/daily) Five-stage daily reflex and visual perception challenge (reaction time, aim, and three rotating tests) scored out of 500 with a two-week archive. Free, zero ads, no login.
+- [Queens Game](https://www.playqueensgame.com/) Free daily and unlimited region logic puzzle: place one queen in every row, column and color region with none touching, even diagonally. Over 1,500 boards, no login.
+
+# [Family Viewed](https://familyviewed.wiki/)
+- [Family Viewed](https://familyviewed.wiki/) A daily Family Feud style game built from Wikipedia lists. Name the list's most-viewed articles before you rack up three strikes. Published on December 1, 2026
+
+
+# [Borderline](https://borderline.world/p/wordleweb)
+- [Borderline](https://borderline.world/p/wordleweb) Daily geography game on a 3D globe: five mystery countries a day, the same five for everyone. Three tries each; a wrong tap shows which country you hit, how far away the target is and in which direction. Share your score when you finish. Free, no login, works on phones.
+
+
+# [Iffy](https://iffy.gg/?utm_source=wordleweb)
+- [Iffy](https://iffy.gg/?utm_source=wordleweb) a daily true-or-false game: five statements on one theme, the same for everyone. Tap the ones you think are true and press Check; each check says how many you got wrong, not which ones, and you get five tries. When the game ends, every answer comes with a short explanation and a source. Spoiler-free sharing and an archive of past days. Free, no account, no ads. Published on November 28, 2026
+
+# [Daily Puzzlers](https://dailypuzzlers.com/)
+- [Crowns](https://dailypuzzlers.com/queens-game/) a daily Queens-style logic puzzle: place one crown in every row, column and colour region, with no two crowns touching. One new board a day, the same for everyone, with a single solution you can reach by logic alone. Unlimited boards from 5×5 to 10×10. Free, no account. Published on November 18, 2026
+- [Daily Sudoku](https://dailypuzzlers.com/sudoku/) one new 9×9 sudoku a day, easiest early in the week, with notes, step-by-step logic hints and an archive of past days. Unlimited easy to expert boards and a free sudoku solver. Published on November 18, 2026
+- [Daily Minesweeper](https://dailypuzzlers.com/minesweeper/) a no-guess board every day: each board is checked by a solver so you can clear it by logic alone, starting from a marked safe square. Unlimited beginner, intermediate and expert boards. Published on November 18, 2026
+- [Daily Nonogram](https://dailypuzzlers.com/nonogram/) a daily picture logic puzzle: fill the grid so every row and column matches its number clues. Unlimited 5×5, 10×10 and 15×15 boards. Published on November 18, 2026
+- [Daily Word Search](https://dailypuzzlers.com/word-search/) a new themed word search every day, easy early in the week and harder at the weekend, plus over 100 themes to play online or print with an answer key, and a word search maker. Published on November 18, 2026
+- [Daily Solitaire](https://dailypuzzlers.com/solitaire/) one Klondike deal a day, the same for everyone and checked winnable, in Draw 1 or Draw 3 with unlimited undo and hints. Published on November 18, 2026
+
+
 # [Earshot](https://earshot.wtf/?utm_source=wordleweb)
 - [Earshot](https://earshot.wtf/?utm_source=wordleweb) a daily sound game: one strange real-world sound a day (an animal, a machine, an instrument, sometimes something from space), the same for everyone. You hear half a second and each guess unlocks more, up to 16 seconds; six guesses to name what made it. Spoiler-free sharing, an archive and an endless mode. Free, no account. Published on November 25, 2026
+
+# [hungerillion](https://hungerillion.net/)
+- [hungerillion](https://hungerillion.net/) Seven daily clues about the Hunger Games books and films. Name a valid answer in 25 seconds per clue. Rarer answers score more. The daily round is shared, and Unlimited mode draws from the full question bank.
 
 # [playmixy](https://playmixy.com/)
 - [Volcano Climb](https://playmixy.com/volcano-krillion) Original rare-answer volcano trivia game with 60 curated packs (420 prompts), 25-second timer, and free Daily + Unlimited modes.
@@ -110,6 +141,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Rulemiss](https://webgamesdaily.com/rulemiss)
 - [Rulemiss](https://webgamesdaily.com/rulemiss) Free daily rule-checking puzzle: five untimed cases, each with four choices; pick the option that satisfies exactly two of three rules. The daily set resets at midnight UTC, with an Unlimited mode for practice. No account required.
 
+# [Schizle](https://schizle.org/)
+- [Schizle](https://schizle.org/) Read three case files on a night shift at the Department of Oddities. In each, use three clues to rule out one impossible report. Everyone gets the same daily set. The first edition has 30 sets, then they repeat. Past cases can be replayed without an account.
+
 # [Bingedle](https://bingedle.com/)
 - [Bingedle](https://bingedle.com/) Loldle-style daily character guessing games for 390+ TV shows, anime and video games: guess a character and each guess shows which clues match. Includes Friends, The Office, League of Legends and Pokémon. Free, no login.
 
@@ -175,6 +209,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Uncommon Trivia](https://uncommontrivia.com)
 - [Uncommon Trivia](https://uncommontrivia.com/) Daily rare-answer trivia: the same open prompts for everyone each day; rarer correct answers score more. Free, no sign-up, unlimited practice and an archive. Published on October 2025
+
+# [Enginillion](https://enginillion.org/)
+- [Enginillion](https://enginillion.org/) Everyone gets the same seven engineering questions each day. Type an answer within 25 seconds. Rarer accepted answers score more and take you deeper into a pixel-art lab. Free to play in a browser without an account.
 
 # [Terraday](https://terraday.io/)
 - [Terraday](https://terraday.io/) Free daily country-guessing game with outline and distance clues, plus five-minute interactive geography warm-ups. Free to play in your browser without an account.
