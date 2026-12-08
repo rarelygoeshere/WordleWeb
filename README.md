@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Batter Hurry!](https://webgamesdaily.com/batter-hurry)
+- [Batter Hurry!](https://webgamesdaily.com/batter-hurry) Free daily browser trivia: type answers to five questions before the pancakes burn. Faster correct answers save more pancakes. The shared round resets at midnight New York time. No account required.
+
 # [gry.bytesoft.pl](https://gry.bytesoft.pl/)
 - [Szyfr dnia](https://gry.bytesoft.pl/szyfr-dnia/) a daily cipher in Polish: a proverb written in numbers, each number stands for one letter. One proverb a day, the same for everyone, plus free play with no limit. Free, no login.
 - [Drabinka](https://gry.bytesoft.pl/drabinka/) a daily word ladder in Polish: get from the start word to the target by changing one letter at a time, 4-letter words, inflected forms count. One ladder a day, the same for everyone, plus free play with levels. Free, no login.
