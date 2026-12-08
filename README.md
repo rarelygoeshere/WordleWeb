@@ -7,6 +7,10 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 
 
+# [Guess the Creator](https://famemetric.com/en/guess?via=fm-wordleweb-creator)
+- [Guess the Creator](https://famemetric.com/en/guess?via=fm-wordleweb-creator) A daily four-choice trivia puzzle. Identify a public creator in two guesses with up to three clues. The same puzzle is available to everyone until midnight UTC. Free in a browser with no account.
+
+
 # [Coffee Break](https://www.coffeebreak.gg/)
 - [Coffee Break](https://www.coffeebreak.gg/) Free hub of quick daily logic, word, number and reflex puzzles (Sumbreak, Queens, Tango, Zip, Wend, Patches, Mini Crossword and classic grids) with unlimited practice and no login required.
 - [Sumbreak](https://www.playsumbreak.com/) Free daily number-merging puzzle: drag matching adjacent numbers onto each other to sum them until a single tile remains without stranding any cell. Daily board plus unlimited sizes and archive, no login.
