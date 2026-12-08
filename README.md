@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Family Viewed](https://familyviewed.wiki/)
+- [Family Viewed](https://familyviewed.wiki/) A daily Family Feud style game built from Wikipedia lists. Name the list's most-viewed articles before you rack up three strikes. Published on December 1, 2026
+
 
 # [Borderline](https://borderline.world/p/wordleweb)
 - [Borderline](https://borderline.world/p/wordleweb) Daily geography game on a 3D globe: five mystery countries a day, the same five for everyone. Three tries each; a wrong tap shows which country you hit, how far away the target is and in which direction. Share your score when you finish. Free, no login, works on phones.
