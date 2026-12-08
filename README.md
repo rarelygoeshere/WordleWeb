@@ -137,6 +137,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Rulemiss](https://webgamesdaily.com/rulemiss)
 - [Rulemiss](https://webgamesdaily.com/rulemiss) Free daily rule-checking puzzle: five untimed cases, each with four choices; pick the option that satisfies exactly two of three rules. The daily set resets at midnight UTC, with an Unlimited mode for practice. No account required.
 
+# [Schizle](https://schizle.org/)
+- [Schizle](https://schizle.org/) Read three case files on a night shift at the Department of Oddities. In each, use three clues to rule out one impossible report. Everyone gets the same daily set. The first edition has 30 sets, then they repeat. Past cases can be replayed without an account.
+
 # [Bingedle](https://bingedle.com/)
 - [Bingedle](https://bingedle.com/) Loldle-style daily character guessing games for 390+ TV shows, anime and video games: guess a character and each guess shows which clues match. Includes Friends, The Office, League of Legends and Pokémon. Free, no login.
 
