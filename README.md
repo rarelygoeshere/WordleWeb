@@ -7,6 +7,10 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 
 
+# [Paint Swirl Game](https://paintswirlgames.com/)
+- [Paint Swirl Game](https://paintswirlgames.com/) a free daily color mixing puzzle: three new target colors a day, the same for everyone. Pour from five paints, swirl the bowl and try to match each one as closely as you can. No download, no account, works on phones and desktop. Published on December 7, 2026
+
+
 # [Borderline](https://borderline.world/p/wordleweb)
 - [Borderline](https://borderline.world/p/wordleweb) Daily geography game on a 3D globe: five mystery countries a day, the same five for everyone. Three tries each; a wrong tap shows which country you hit, how far away the target is and in which direction. Share your score when you finish. Free, no login, works on phones.
 
