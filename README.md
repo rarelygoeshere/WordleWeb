@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Movie Chat](https://moviechat.es)
+- [Movie Chat](https://moviechat.es) a daily movie guessing game: one secret film a day, the same for everyone. You start with only the decade and ask an AI up to 10 yes/no questions ("Is it animated?", "Is Tom Hanks in it?"), with a hint after five, then get three guesses. Spoiler-free sharing, optional streaks and a friends leaderboard. English and Spanish. Free, no ads, no sign-up needed. Published on December 9, 2026
+
 # [Batter Hurry!](https://webgamesdaily.com/batter-hurry)
 - [Batter Hurry!](https://webgamesdaily.com/batter-hurry) Free daily browser trivia: type answers to five questions before the pancakes burn. Faster correct answers save more pancakes. The shared round resets at midnight New York time. No account required.
 
