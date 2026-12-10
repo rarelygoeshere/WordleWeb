@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Streetle](https://streetle.app/?utm_source=wordleweb)
+- [Streetle](https://streetle.app/?utm_source=wordleweb) make Wordle, Connections, crossword and Strands puzzles with your own words and share them with friends or family. You can leave a note for when they've solved them all, so it works well for a birthday surprise, a challenge between friends or a quiz for your class. If you'd rather just play, there are ready-made puzzles too, and it's all free with no account needed.
+
 # [Movie Chat](https://moviechat.es)
 - [Movie Chat](https://moviechat.es) a daily movie guessing game: one secret film a day, the same for everyone. You start with only the decade and ask an AI up to 10 yes/no questions ("Is it animated?", "Is Tom Hanks in it?"), with a hint after five, then get three guesses. Spoiler-free sharing, optional streaks and a friends leaderboard. English and Spanish. Free, no ads, no sign-up needed. Published on December 9, 2026
 
