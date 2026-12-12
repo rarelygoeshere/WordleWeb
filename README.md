@@ -1013,6 +1013,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 [Yeardle](https://histordle.com/yeardle/) - Guess the year some historic events happened
 
+# [Quorbit](https://iquorbit.com/)
+- [Quorbit](https://iquorbit.com/) Eight daily India & world trivia questions including Syzygy, plus a separate Rings connections puzzle. Free, browser-only, no sign-up.
+
 # Games with inconclusive creator attribution
 Wordle Games where any and all information about the creator was unable to be found.
 - [Shople](https://playshople.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=launch) A daily Spotle-style guessing game for brands and companies
