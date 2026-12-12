@@ -63,6 +63,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [hungerillion](https://hungerillion.net/)
 - [hungerillion](https://hungerillion.net/) Seven daily clues about the Hunger Games books and films. Name a valid answer in 25 seconds per clue. Rarer answers score more. The daily round is shared, and Unlimited mode draws from the full question bank.
 
+# [Demigodillion](https://demigodillion.org/)
+- [Demigodillion](https://demigodillion.org/) An unofficial daily quiz about the Percy Jackson books. Type an answer to each of seven questions in 25 seconds. Rarer correct answers take you deeper, and the results show the book references.
+
 # [playmixy](https://playmixy.com/)
 - [Volcano Climb](https://playmixy.com/volcano-krillion) Original rare-answer volcano trivia game with 60 curated packs (420 prompts), 25-second timer, and free Daily + Unlimited modes.
 - [Krillion Unlimited](https://playmixy.com/krillion-unlimited) Free unlimited 7-prompt rare-answer trivia practice with no login.
