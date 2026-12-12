@@ -6,6 +6,11 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Guess the Song](https://guessthesong.games/?src=wordleweb)
+- [Guess the Song Daily](https://guessthesong.games/daily?ref=wordleweb) a daily song guessing game: five short song clips a day, the same five for everyone. Clips start at 1 second and get longer if you skip or miss; name the song, then share your score grid. Free, no sign-up. Published on November 16, 2026
+- [Music Krillion](https://guessthesong.games/music-krillion?ref=wordleweb) a daily music take on Krillion: seven prompts about artists (a band from Sweden, a band formed in the 1980s). Name one that fits; the rarer your answer, the more points. Free, no sign-up.
+- [Christmas Music Quiz](https://guessthesong.games/christmas-music-quiz?ref=wordleweb) 30 Christmas songs in 3 rounds: hear a clip and pick the song from 4 choices. Play solo or host it for a group, with printable team sheets and an answer key. Free, no sign-up.
+
 # [Movie Chat](https://moviechat.es)
 - [Movie Chat](https://moviechat.es) a daily movie guessing game: one secret film a day, the same for everyone. You start with only the decade and ask an AI up to 10 yes/no questions ("Is it animated?", "Is Tom Hanks in it?"), with a hint after five, then get three guesses. Spoiler-free sharing, optional streaks and a friends leaderboard. English and Spanish. Free, no ads, no sign-up needed. Published on December 9, 2026
 
