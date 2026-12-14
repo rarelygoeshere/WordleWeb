@@ -67,6 +67,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Volcano Climb](https://playmixy.com/volcano-krillion) Original rare-answer volcano trivia game with 60 curated packs (420 prompts), 25-second timer, and free Daily + Unlimited modes.
 - [Krillion Unlimited](https://playmixy.com/krillion-unlimited) Free unlimited 7-prompt rare-answer trivia practice with no login.
 
+# [BibleKrillion](https://biblekrillion.net/)
+- [BibleKrillion](https://biblekrillion.net/) Seven daily questions from the 66 books of the World English Bible. Type one English answer in 25 seconds. Rarer accepted answers score more. Daily Dive resets at midnight New York time, and Unlimited practice is scored separately. Free, no account.
+
 # [Outlier: Unlimited Krillion Game](https://playkrillion.net/)
 - [Outlier](https://playkrillion.net/) Free unlimited Krillion-style rare-answer word game, no daily cap: answer open prompts and score more the rarer your answer is. Free, no login.
 
