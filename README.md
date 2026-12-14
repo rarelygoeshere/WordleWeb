@@ -154,6 +154,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Krillion UFC](https://krillionufc.org/)
 - [Krillion UFC](https://krillionufc.org/) Free daily MMA history trivia. Name a fighter for each of seven clues, with 30 seconds per clue and more points for rarer correct answers. Unlimited and Practice modes are available. Plays in a browser without an account. An independent fan game.
 
+# [Dckrillion](https://dckrillion.org/)
+- [Dckrillion](https://dckrillion.org/) Independent fan game. Seven daily DC Universe questions on comics, teams, cities, live action and animation. Type one English answer in 25 seconds. Rarer accepted answers score more. Daily resets at midnight New York time, and Unlimited practice is scored separately. Free, no account.
+
 # [Kegillion](https://kegillion.org/)
 - [Kegillion](https://kegillion.org/) Daily campus trivia with seven prompts and 25 seconds to answer each. Find a valid, less obvious answer to score more, or play repeatable random practice. This independent adaptation was inspired by Kegillion.io and uses its own question bank and scoring.
 
