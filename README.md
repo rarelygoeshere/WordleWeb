@@ -239,6 +239,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Enginillion](https://enginillion.org/)
 - [Enginillion](https://enginillion.org/) Everyone gets the same seven engineering questions each day. Type an answer within 25 seconds. Rarer accepted answers score more and take you deeper into a pixel-art lab. Free to play in a browser without an account.
 
+# [Star Wars Krillion](https://starwarskrillion.org/)
+- [Star Wars Krillion](https://starwarskrillion.org/) A daily fan quiz about Star Wars characters, planets, ships and droids. Type one answer per question in 25 seconds. Rarer correct answers score more. Free to play without an account.
+
 # [Terraday](https://terraday.io/)
 - [Terraday](https://terraday.io/) Free daily country-guessing game with outline and distance clues, plus five-minute interactive geography warm-ups. Free to play in your browser without an account.
 
