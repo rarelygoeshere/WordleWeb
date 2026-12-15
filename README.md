@@ -212,6 +212,15 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Think in Odds](https://thinkinodds.com/)
 - [Think in Odds](https://thinkinodds.com/) Free daily probability puzzle: reason through a short scenario, submit an answer, use optional hints and explore a worked explanation. One shared puzzle at 8 p.m. America/New_York, with a free released archive. No account required. Development and explanations are AI-assisted; the archive includes adaptations of classic probability problems.
 
+# [Krillion Math](https://krillionmath.org/)
+- [Krillion Math](https://krillionmath.org/) Seven daily maths puzzles with more than one solution. Find a factor, a prime or a fraction that fits the clue. You have 25 seconds per round, and less obvious solutions take your diver deeper.
+
+# [Swervle](https://swervlegame.org/)
+- [Swervle](https://swervlegame.org/) A daily 3D time trial. Drive through three checkpoints in order and reach the last one within two minutes. The course changes at midnight UTC, and all 14 tracks are open for practice.
+
+# [Krillion Farflung](https://krillionfarflung.org/)
+- [Krillion Farflung](https://krillionfarflung.org/) Five daily geography clues. Pick a country on the map or use the search box. Several countries can fit, so a less obvious choice can earn more points.
+
 # [GeoTap](https://geotap.io)
 - [GeoTap](https://geotap.io/geotap/daily) Free daily geography games, no signup required: You get a place on a globe, tap to where you think it is, and get scored based on how close you are. Think you know the world?
 - [StreetTap](https://geotap.io/streettap/daily) Free daily geography games, no signup required: You're dropped on a real street and guess where in the world you're standing.
