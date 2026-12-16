@@ -233,6 +233,15 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Angledle.org](https://angledle.org/)
 - [Angledle.org](https://angledle.org/) Estimate one angle, draw two target angles and compare five pairs. Is the second angle smaller, equal or larger? Each of the three games is worth up to ten points.
 
+# [Chartered](https://charteredgame.net/)
+- [Chartered](https://charteredgame.net/) Pin four historical events on a map and guess when each happened. You get 75 seconds per event, with up to 60 points for the location and 40 for the year.
+
+# [Enclose Horse](https://enclosehorse.org/)
+- [Enclose Horse](https://enclosehorse.org/) Place a limited number of fences to keep a horse from reaching the edge of the meadow. Tap the horse to check its route. Submit a successful enclosure to unlock the Orchard round.
+
+# [Daily Holes Game](https://dailyholesgame.org/)
+- [Daily Holes Game](https://dailyholesgame.org/) Choose a club, check the wind and lock in your aim. Time your swing to set the power. Play all nine holes or take the shorter Wild Three course.
+
 # [GeoTap](https://geotap.io)
 - [GeoTap](https://geotap.io/geotap/daily) Free daily geography games, no signup required: You get a place on a globe, tap to where you think it is, and get scored based on how close you are. Think you know the world?
 - [StreetTap](https://geotap.io/streettap/daily) Free daily geography games, no signup required: You're dropped on a real street and guess where in the world you're standing.
