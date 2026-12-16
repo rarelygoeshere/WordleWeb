@@ -443,6 +443,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [GLOBLE: LEAGUES](https://globle-leagues.com/) Multiplayer version of Globle.
 - [GLOBLE: CAPITALS](https://globle-capitals.com/) Daily capital city-guessing challenge with proximity hints.​
 - [GLOBLE](https://globle-game.com/)/[Github](https://github.com/the-abe-train/globle) Daily country-guessing challenge based on proximity feedback. Published on January 18, 2022
+  - [Globle Atlas Country Finder](https://globle.cc/tools/country-finder/) An unofficial helper for Globle. Filter by continent, a neighbouring country or up to three distance ranges. Distances are estimates from Natural Earth map data.
 
 # [Paint Swirl Games](https://paintswirlgames.com/)
 - [Paint Swirl Game](https://paintswirlgames.com/) Free daily color mixing puzzle — drop colors on a canvas, swirl and blend them, and match the daily target pattern. No account, no download.
