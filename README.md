@@ -167,6 +167,12 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Bookkrillion.org](https://bookkrillion.org/)
 - [Bookkrillion.org](https://bookkrillion.org/) Pick one of six literary clues and type an answer in 25 seconds. After seven questions, check the answer key to see which other books, authors and characters would have earned you pages.
 
+# [Moon Juego](https://moonjuego.org/)
+- [Moon Juego](https://moonjuego.org/) Answer seven questions about Spanish culture to launch a rocket. Less obvious answers carry it higher. Play in six languages or revisit a mission in the archive.
+
+# [Harry Potter Krillion](https://harrypotterkrillion.org/)
+- [Harry Potter Krillion](https://harrypotterkrillion.org/) In this unofficial fan quiz, answer seven daily clues about the books and films. Each correct answer raises your Seeker by 1,000 metres.
+
 # [MapGuesser](https://mapguesser.fr/en)
 - [Countryle](https://mapguesser.fr/en/game/countryle/daily?utm_source=wordleweb) Daily mystery country game: everyone gets the same country to find each day. You can guess as many times as you need, and each guess tells you how the answer compares on population, area, GDP and continent. It has a daily leaderboard and streaks, and is available in English, French, Portuguese, Italian and German. Free, no login.
 
