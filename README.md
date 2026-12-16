@@ -176,6 +176,18 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [golfkrillion.org](https://golfkrillion.org/)
 - [golfkrillion.org](https://golfkrillion.org/) Play seven shots of golf trivia. Each shot travels 100 metres, even on a miss. Can you think of a less obvious answer for a higher score?
 
+# [Minellion.net](https://minellion.net/)
+- [Minellion.net](https://minellion.net/) Name a block, item or other answer that fits each of seven Minecraft clues. You have 20 seconds apiece, and your daily score depends on the percentage of other players who gave the same answer. An unofficial fan quiz.
+
+# [MEDRARE](https://medraregame.org/)
+- [MEDRARE](https://medraregame.org/) Try seven questions about anatomy, physiology and nutrition. Each gives you 30 seconds to type an answer. Check the source after a question to see why an answer fits.
+
+# [Krillion Country](https://krillioncountry.org/)
+- [Krillion Country](https://krillioncountry.org/) Name a country that fits a clue about geography or spelling. A less common correct answer takes your plane higher. See how far you can climb in seven rounds.
+
+# [Krillion Flag](https://krillionflag.org/)
+- [Krillion Flag](https://krillionflag.org/) Which countries have a particular colour, shape or symbol on their flag? Type one country per clue, then use the atlas to compare the flags.
+
 # [MapGuesser](https://mapguesser.fr/en)
 - [Countryle](https://mapguesser.fr/en/game/countryle/daily?utm_source=wordleweb) Daily mystery country game: everyone gets the same country to find each day. You can guess as many times as you need, and each guess tells you how the answer compares on population, area, GDP and continent. It has a daily leaderboard and streaks, and is available in English, French, Portuguese, Italian and German. Free, no login.
 
