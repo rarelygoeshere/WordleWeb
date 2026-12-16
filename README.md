@@ -173,6 +173,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Harry Potter Krillion](https://harrypotterkrillion.org/)
 - [Harry Potter Krillion](https://harrypotterkrillion.org/) In this unofficial fan quiz, answer seven daily clues about the books and films. Each correct answer raises your Seeker by 1,000 metres.
 
+# [golfkrillion.org](https://golfkrillion.org/)
+- [golfkrillion.org](https://golfkrillion.org/) Play seven shots of golf trivia. Each shot travels 100 metres, even on a miss. Can you think of a less obvious answer for a higher score?
+
 # [MapGuesser](https://mapguesser.fr/en)
 - [Countryle](https://mapguesser.fr/en/game/countryle/daily?utm_source=wordleweb) Daily mystery country game: everyone gets the same country to find each day. You can guess as many times as you need, and each guess tells you how the answer compares on population, area, GDP and continent. It has a daily leaderboard and streaks, and is available in English, French, Portuguese, Italian and German. Free, no login.
 
