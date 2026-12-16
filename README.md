@@ -230,6 +230,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Rap Draft](https://raptrillion.com/draft/)
 - [Rap Draft](https://raptrillion.com/draft/) Book five hip-hop acts for a festival with a budget of 100 credits. Pair acts from the day’s encore playlist for bonus points, then choose a headliner for your poster.
 
+# [Angledle.org](https://angledle.org/)
+- [Angledle.org](https://angledle.org/) Estimate one angle, draw two target angles and compare five pairs. Is the second angle smaller, equal or larger? Each of the three games is worth up to ten points.
+
 # [GeoTap](https://geotap.io)
 - [GeoTap](https://geotap.io/geotap/daily) Free daily geography games, no signup required: You get a place on a globe, tap to where you think it is, and get scored based on how close you are. Think you know the world?
 - [StreetTap](https://geotap.io/streettap/daily) Free daily geography games, no signup required: You're dropped on a real street and guess where in the world you're standing.
