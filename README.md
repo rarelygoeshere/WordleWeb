@@ -242,6 +242,10 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Daily Holes Game](https://dailyholesgame.org/)
 - [Daily Holes Game](https://dailyholesgame.org/) Choose a club, check the wind and lock in your aim. Time your swing to set the power. Play all nine holes or take the shorter Wild Three course.
 
+# Unofficial puzzle tools
+- [Cliffle Score Planner](https://clifflegame.org/score-planner/) An unofficial calculator for kfudaman’s Cliffle. Enter the ranks you know to see your running total and the lowest and highest scores still possible across seven lists.
+- [Erstwhile Companion](https://erstwhile.cc/tools/) An unofficial planning tool for Erstwhile. Allocate ten chips across the game’s assets, check for duplicate picks and compare a finished run with its benchmark. You enter the figures yourself.
+
 # [GeoTap](https://geotap.io)
 - [GeoTap](https://geotap.io/geotap/daily) Free daily geography games, no signup required: You get a place on a globe, tap to where you think it is, and get scored based on how close you are. Think you know the world?
 - [StreetTap](https://geotap.io/streettap/daily) Free daily geography games, no signup required: You're dropped on a real street and guess where in the world you're standing.
