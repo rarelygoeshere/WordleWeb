@@ -224,8 +224,10 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Borderflip](https://bestdailygames.org/borderflip)
 - [Borderflip](https://bestdailygames.org/borderflip) Plot a route through neighbouring countries on a world map. The rule changes after every crossing, and you must reach the destination on the last move.
 
-# [Wild Balance](https://wildillion.org/balance)
+# Wildillion
 - [Wild Balance](https://wildillion.org/balance) Pick up to three animals to get as close as possible to the day’s target weight without going over.
+- [Expedition](https://wildillion.org/expedition) You have two minutes to assign four of six animals to stops along a route. Each stop rewards a different pair of traits.
+- [Animal Quiz](https://wildillion.org/quiz) Answer seven timed questions about animals. Five questions have one correct choice and two ask you to pick several. Speed earns no extra points.
 
 # [Rap Draft](https://raptrillion.com/draft/)
 - [Rap Draft](https://raptrillion.com/draft/) Book five hip-hop acts for a festival with a budget of 100 credits. Pair acts from the day’s encore playlist for bonus points, then choose a headliner for your poster.
