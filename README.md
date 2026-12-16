@@ -250,6 +250,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [DinoFort](https://webgamesdaily.com/dinofort)
 - [DinoFort](https://webgamesdaily.com/dinofort) Fence in a dinosaur on a daily 12 × 12 map. A tight pen keeps it safe, but leaving more room inside scores more points. Watch for escape routes that change with the habitat.
 
+# [Water Duel](https://webgamesdaily.com/water-duel)
+- [Water Duel](https://webgamesdaily.com/water-duel) Hold to pour, then decide when to stop after a curtain hides the water. The daily challenge rotates the order of three glass shapes. Your best fill counts, and a spill scores zero for that glass.
+
 # [Rap Trivia](https://raptrillion.com/trivia/)
 - [Rap Trivia](https://raptrillion.com/trivia/) Answer eight daily hip-hop questions to make a beat. Each answer shapes one bar. Pick from a list on six questions and type your own answers on bars four and eight. Play the finished track or download it as a WAV file.
 
