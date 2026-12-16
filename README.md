@@ -221,6 +221,15 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Krillion Farflung](https://krillionfarflung.org/)
 - [Krillion Farflung](https://krillionfarflung.org/) Five daily geography clues. Pick a country on the map or use the search box. Several countries can fit, so a less obvious choice can earn more points.
 
+# [Borderflip](https://bestdailygames.org/borderflip)
+- [Borderflip](https://bestdailygames.org/borderflip) Plot a route through neighbouring countries on a world map. The rule changes after every crossing, and you must reach the destination on the last move.
+
+# [Wild Balance](https://wildillion.org/balance)
+- [Wild Balance](https://wildillion.org/balance) Pick up to three animals to get as close as possible to the day’s target weight without going over.
+
+# [Rap Draft](https://raptrillion.com/draft/)
+- [Rap Draft](https://raptrillion.com/draft/) Book five hip-hop acts for a festival with a budget of 100 credits. Pair acts from the day’s encore playlist for bonus points, then choose a headliner for your poster.
+
 # [GeoTap](https://geotap.io)
 - [GeoTap](https://geotap.io/geotap/daily) Free daily geography games, no signup required: You get a place on a globe, tap to where you think it is, and get scored based on how close you are. Think you know the world?
 - [StreetTap](https://geotap.io/streettap/daily) Free daily geography games, no signup required: You're dropped on a real street and guess where in the world you're standing.
