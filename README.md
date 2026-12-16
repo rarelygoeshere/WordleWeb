@@ -154,6 +154,18 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [playseldom.org](https://playseldom.org/)
 - [playseldom.org](https://playseldom.org/) Find three different answers to one daily question. Each earns 1 to 10 points based on how familiar the editors expect it to be. Aim for the lowest total.
 
+# [Kabloom Game](https://kabloomgame.org/)
+- [Kabloom Game](https://kabloomgame.org/) Climb a volcano by answering seven clues. You can use each answer only once, so it pays to save a versatile answer for later.
+
+# [Doomscrillion](https://doomscrilliongame.org/)
+- [Doomscrillion](https://doomscrilliongame.org/) Answer five prompts, including a picture clue, in 35 seconds each. Choose one answer to score double.
+
+# [Squillion Game](https://squilliongame.org/)
+- [Squillion Game](https://squilliongame.org/) Help a squirrel climb Today’s Tree. Less common answers take it higher, and you can try another guess if one is rejected while the clock is running.
+
+# [hopdown.org](https://hopdown.org/)
+- [hopdown.org](https://hopdown.org/) In Daily Dig, help a rabbit burrow as far as possible in seven questions. Each accepted answer adds 25 to 240 metres, depending on its rarity.
+
 # [Globe Party](https://globeparty.twograins.app)
 - [Globe Party](https://globeparty.twograins.app) Daily  game, three countries a day, one per round: name a country from its flag, find one on a 3D globe where every guess glows warmer the closer it gets, and crack one from clues like continent, hemisphere and population. Play and compete with friends: as a Discord Activity everyone plays the same puzzle together and races up the server leaderboard, and on iPhone you can add friends and see who's ahead. Free, no login needed in the browser.
 
