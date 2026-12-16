@@ -148,6 +148,12 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Tide Relay](https://strandedgame.org/)
 - [Tide Relay](https://strandedgame.org/) Link three coastal stations with five units of charge in a daily word puzzle. A correct word costs two units. Choose the harder route and match the ending too to spend just one.
 
+# [Crowdle Game](https://crowdlegame.org/)
+- [Crowdle Game](https://crowdlegame.org/) Guess the four answers the editors picked for an everyday question. Close guesses go on a separate list. Stuck on the last word? Each of your three hints reveals a letter.
+
+# [playseldom.org](https://playseldom.org/)
+- [playseldom.org](https://playseldom.org/) Find three different answers to one daily question. Each earns 1 to 10 points based on how familiar the editors expect it to be. Aim for the lowest total.
+
 # [Globe Party](https://globeparty.twograins.app)
 - [Globe Party](https://globeparty.twograins.app) Daily  game, three countries a day, one per round: name a country from its flag, find one on a 3D globe where every guess glows warmer the closer it gets, and crack one from clues like continent, hemisphere and population. Play and compete with friends: as a Discord Activity everyone plays the same puzzle together and races up the server leaderboard, and on iPhone you can add friends and see who's ahead. Free, no login needed in the browser.
 
