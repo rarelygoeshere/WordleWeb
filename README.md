@@ -242,6 +242,15 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Daily Holes Game](https://dailyholesgame.org/)
 - [Daily Holes Game](https://dailyholesgame.org/) Choose a club, check the wind and lock in your aim. Time your swing to set the power. Play all nine holes or take the shorter Wild Three course.
 
+# [1in8b Play](https://1in8bplay.com/daily/)
+- [1in8b Play](https://1in8bplay.com/daily/) Each UTC day, everyone starts with the same fictional life. Make choices about school, work and relationships. After finishing a life, revisit a key decision and compare how the two paths turn out.
+
+# [DinoFort](https://webgamesdaily.com/dinofort)
+- [DinoFort](https://webgamesdaily.com/dinofort) Fence in a dinosaur on a daily 12 × 12 map. A tight pen keeps it safe, but leaving more room inside scores more points. Watch for escape routes that change with the habitat.
+
+# [Rap Trivia](https://raptrillion.com/trivia/)
+- [Rap Trivia](https://raptrillion.com/trivia/) Answer eight daily hip-hop questions to make a beat. Each answer shapes one bar. Pick from a list on six questions and type your own answers on bars four and eight. Play the finished track or download it as a WAV file.
+
 # Unofficial puzzle tools
 - [Cliffle Score Planner](https://clifflegame.org/score-planner/) An unofficial calculator for kfudaman’s Cliffle. Enter the ranks you know to see your running total and the lowest and highest scores still possible across seven lists.
 - [Erstwhile Companion](https://erstwhile.cc/tools/) An unofficial planning tool for Erstwhile. Allocate ten chips across the game’s assets, check for duplicate picks and compare a finished run with its benchmark. You enter the figures yourself.
