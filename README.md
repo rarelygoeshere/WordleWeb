@@ -218,6 +218,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Bingedle](https://bingedle.com/)
 - [Bingedle](https://bingedle.com/) Loldle-style daily character guessing games for 390+ TV shows, anime and video games: guess a character and each guess shows which clues match. Includes Friends, The Office, League of Legends and Pokémon. Free, no login.
 
+# [GotKrillion](https://gotkrillion.org/)
+- [GotKrillion](https://gotkrillion.org/) A daily Game of Thrones fan quiz. Type one answer to each of seven questions. Rarer correct answers send your raven farther north. Contains spoilers for all eight seasons.
+
 # [Pips Hints](https://pipshints.org/)
 - [Pips Hints](https://pipshints.org/) Daily hints and answers for the NYT Pips domino puzzle (Easy, Medium, Hard) with spoiler-free tap-to-reveal, plus Pips Unlimited: free endless domino logic puzzles in the browser. Free, no login.
 
