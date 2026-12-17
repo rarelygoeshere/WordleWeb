@@ -13,8 +13,19 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Brain](https://quizebra.com/brain/) eight daily brain games: picture logic, number and spatial puzzles, a sudoku with shapes, Number Grid, Crack the Code, See Through and Pour the Colors. Four a day decide the Daily BrainWhiz.
 - [Club quizzes](https://quizebra.com/football/clubs/) and [country quizzes](https://quizebra.com/geography/countries/): one-off quizzes about a single football club or country, with no timer.
 
-The same puzzles for everyone each day, a leaderboard for every game, unlimited extra rounds, and a Weekly and Monthly Whiz in every topic.
+# [Guess the Song](https://guessthesong.games/?src=wordleweb)
+- [Guess the Song Daily](https://guessthesong.games/daily?ref=wordleweb) a daily song guessing game: five short song clips a day, the same five for everyone. Clips start at 1 second and get longer if you skip or miss; name the song, then share your score grid. Free, no sign-up. Published on November 16, 2026
+- [Music Krillion](https://guessthesong.games/music-krillion?ref=wordleweb) a daily music take on Krillion: seven prompts about artists (a band from Sweden, a band formed in the 1980s). Name one that fits; the rarer your answer, the more points. Free, no sign-up.
+- [Christmas Music Quiz](https://guessthesong.games/christmas-music-quiz?ref=wordleweb) 30 Christmas songs in 3 rounds: hear a clip and pick the song from 4 choices. Play solo or host it for a group, with printable team sheets and an answer key. Free, no sign-up.
 
+# [FarsiBazi](https://farsibazi.com)
+- [FarsiBazi Daily](https://farsibazi.com/daily/) Free daily Farsi (Persian) word game, no signup required: five quick rounds (what a word means, what it literally says, its Finglish, an English word that came from Farsi, and how it's spelled), graded out of 20. Made for people who speak Farsi at home but can't read it yet. A new one every day!
+
+# [Streetle](https://streetle.app/?utm_source=wordleweb)
+- [Streetle](https://streetle.app/?utm_source=wordleweb) make Wordle, Connections, crossword and Strands puzzles with your own words and share them with friends or family. You can leave a note for when they've solved them all, so it works well for a birthday surprise, a challenge between friends or a quiz for your class. If you'd rather just play, there are ready-made puzzles too, and it's all free with no account needed.
+
+# [Ant Games](https://antgames.ai/)
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) A daily railway bridge physics puzzle: each day offers a shared terrain and budget challenge where you engineer a bridge and run a train across it. Also includes 60 campaign levels, a Sandbox mode, and a Custom Editor. Free to play in the browser with no downloads or account required.
 
 # [Movie Chat](https://moviechat.es)
 - [Movie Chat](https://moviechat.es) a daily movie guessing game: one secret film a day, the same for everyone. You start with only the decade and ask an AI up to 10 yes/no questions ("Is it animated?", "Is Tom Hanks in it?"), with a hint after five, then get three guesses. Spoiler-free sharing, optional streaks and a friends leaderboard. English and Spanish. Free, no ads, no sign-up needed. Published on December 9, 2026
@@ -29,7 +40,6 @@ The same puzzles for everyone each day, a leaderboard for every game, unlimited 
 
 # [Thing Rush](https://thingrush.com)
 - [Thing Rush](https://thingrush.com/?utm_source=wordleweb) Daily photo hunt: the same 3 busy photos for everyone each day, 25 seconds each. Type every thing you spot; obvious finds score 10, legendary ones 100, and quick finds in a row build combos. Earn a rank and collect a painted card each day. Free, no sign-up. Published on December 3, 2026
-
 
 
 # [Guess the Creator](https://famemetric.com/en/guess?via=fm-wordleweb-creator)
@@ -72,6 +82,9 @@ The same puzzles for everyone each day, a leaderboard for every game, unlimited 
 
 # [hungerillion](https://hungerillion.net/)
 - [hungerillion](https://hungerillion.net/) Seven daily clues about the Hunger Games books and films. Name a valid answer in 25 seconds per clue. Rarer answers score more. The daily round is shared, and Unlimited mode draws from the full question bank.
+
+# [Demigodillion](https://demigodillion.org/)
+- [Demigodillion](https://demigodillion.org/) An unofficial daily quiz about the Percy Jackson books. Type an answer to each of seven questions in 25 seconds. Rarer correct answers take you deeper, and the results show the book references.
 
 # [playmixy](https://playmixy.com/)
 - [Volcano Climb](https://playmixy.com/volcano-krillion) Original rare-answer volcano trivia game with 60 curated packs (420 prompts), 25-second timer, and free Daily + Unlimited modes.
