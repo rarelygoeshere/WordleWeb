@@ -6,6 +6,10 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [BeeCue](https://beecue.net/)
+- [BeeCue](https://beecue.net/) A companion to the daily NYT Spelling Bee. Type the words you’ve found to see what’s left by first letter and length. If you’re stuck, uncover one letter or a clue for a single word. Free, no login.
+
+
 # [TimeTurtle](https://timeturtle.org/?ref=wordleweb)
 - [TimeTurtle](https://timeturtle.org/?ref=wordleweb) a daily history game: five moments from history a day, the same for everyone, and you drag the turtle along one timeline from AD 1 to today to guess the year each one happened. One guess per moment, scored by how close it lands. A second daily mode, What Came First?, shows two moments at a time and gives you 10 seconds to tap the earlier one. Free, no sign-up, works on phone and desktop.
   
