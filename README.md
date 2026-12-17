@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Ant Games](https://antgames.ai/)
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) A daily railway bridge physics puzzle: each day offers a shared terrain and budget challenge where you engineer a bridge and run a train across it. Also includes 60 campaign levels, a Sandbox mode, and a Custom Editor. Free to play in the browser with no downloads or account required.
+
 # [Movie Chat](https://moviechat.es)
 - [Movie Chat](https://moviechat.es) a daily movie guessing game: one secret film a day, the same for everyone. You start with only the decade and ask an AI up to 10 yes/no questions ("Is it animated?", "Is Tom Hanks in it?"), with a hint after five, then get three guesses. Spoiler-free sharing, optional streaks and a friends leaderboard. English and Spanish. Free, no ads, no sign-up needed. Published on December 9, 2026
 
@@ -19,7 +22,6 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Thing Rush](https://thingrush.com)
 - [Thing Rush](https://thingrush.com/?utm_source=wordleweb) Daily photo hunt: the same 3 busy photos for everyone each day, 25 seconds each. Type every thing you spot; obvious finds score 10, legendary ones 100, and quick finds in a row build combos. Earn a rank and collect a painted card each day. Free, no sign-up. Published on December 3, 2026
-
 
 
 # [Guess the Creator](https://famemetric.com/en/guess?via=fm-wordleweb-creator)
