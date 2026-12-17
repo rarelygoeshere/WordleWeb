@@ -6,6 +6,13 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Quizebra](https://quizebra.com)
+- [Geography](https://quizebra.com/geography/) eight daily geography games: name the flag from a zoomed-in close-up, name the country from its outline, restore a flag's colors, find the hidden country from clues, order and match countries by population, area and more, pick countries that add up to a target, and pin cities on a blank map. Each day four of the eight are the GeoWhiz games, and the best average place across them makes you the Daily GeoWhiz.
+- [Football](https://quizebra.com/football/) eight daily football games: guess the club from its former players, guess the player from his clubs, name all ten on a top 10 list, fill a 3x3 grid, pick who has more, and more. Four a day decide the Daily FootyWhiz.
+- [Chess](https://quizebra.com/chess/) eight daily chess games: mate in one, two and three, dodge the mate, brilliant or blunder, win a piece, plus a real endgame and Horde against the computer. Four a day decide the Daily ChessWhiz.
+- [Brain](https://quizebra.com/brain/) eight daily brain games: picture logic, number and spatial puzzles, a sudoku with shapes, Number Grid, Crack the Code, See Through and Pour the Colors. Four a day decide the Daily BrainWhiz.
+- [Club quizzes](https://quizebra.com/football/clubs/) and [country quizzes](https://quizebra.com/geography/countries/): one-off quizzes about a single football club or country, with no timer.
+
 # [Guess the Song](https://guessthesong.games/?src=wordleweb)
 - [Guess the Song Daily](https://guessthesong.games/daily?ref=wordleweb) a daily song guessing game: five short song clips a day, the same five for everyone. Clips start at 1 second and get longer if you skip or miss; name the song, then share your score grid. Free, no sign-up. Published on November 16, 2026
 - [Music Krillion](https://guessthesong.games/music-krillion?ref=wordleweb) a daily music take on Krillion: seven prompts about artists (a band from Sweden, a band formed in the 1980s). Name one that fits; the rarer your answer, the more points. Free, no sign-up.
