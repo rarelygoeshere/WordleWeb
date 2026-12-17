@@ -210,6 +210,33 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Trick Shot Cinema](https://trickshotcinema.com)
 - [Trick Shot Cinema](https://trickshotcinema.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=listing) Daily movie-link puzzle: get from the Start film to the End film through the Trick Shot film in the middle. Each link is a person who worked on both films (actor, director, writer, composer), named from memory with no cast list on screen. Same three films for everyone each day, with 1v1 challenges and group rooms. Free, no sign-up for the Daily.
 
+# [DisneyKrillion](https://disneykrillion.org/)
+- [DisneyKrillion](https://disneykrillion.org/) A daily Disney and Pixar fan quiz with seven questions. Type one answer per question in 25 seconds. Rarer correct answers score more. Check your answers and their sources after the round.
+
+# [Bookkrillion.org](https://bookkrillion.org/)
+- [Bookkrillion.org](https://bookkrillion.org/) Pick one of six literary clues and type an answer in 25 seconds. After seven questions, check the answer key to see which other books, authors and characters would have earned you pages.
+
+# [Moon Juego](https://moonjuego.org/)
+- [Moon Juego](https://moonjuego.org/) Answer seven questions about Spanish culture to launch a rocket. Less obvious answers carry it higher. Play in six languages or revisit a mission in the archive.
+
+# [Harry Potter Krillion](https://harrypotterkrillion.org/)
+- [Harry Potter Krillion](https://harrypotterkrillion.org/) In this unofficial fan quiz, answer seven daily clues about the books and films. Each correct answer raises your Seeker by 1,000 metres.
+
+# [golfkrillion.org](https://golfkrillion.org/)
+- [golfkrillion.org](https://golfkrillion.org/) Play seven shots of golf trivia. Each shot travels 100 metres, even on a miss. Can you think of a less obvious answer for a higher score?
+
+# [Minellion.net](https://minellion.net/)
+- [Minellion.net](https://minellion.net/) Name a block, item or other answer that fits each of seven Minecraft clues. You have 20 seconds apiece, and your daily score depends on the percentage of other players who gave the same answer. An unofficial fan quiz.
+
+# [MEDRARE](https://medraregame.org/)
+- [MEDRARE](https://medraregame.org/) Try seven questions about anatomy, physiology and nutrition. Each gives you 30 seconds to type an answer. Check the source after a question to see why an answer fits.
+
+# [Krillion Country](https://krillioncountry.org/)
+- [Krillion Country](https://krillioncountry.org/) Name a country that fits a clue about geography or spelling. A less common correct answer takes your plane higher. See how far you can climb in seven rounds.
+
+# [Krillion Flag](https://krillionflag.org/)
+- [Krillion Flag](https://krillionflag.org/) Which countries have a particular colour, shape or symbol on their flag? Type one country per clue, then use the atlas to compare the flags.
+
 # [MapGuesser](https://mapguesser.fr/en)
 - [Countryle](https://mapguesser.fr/en/game/countryle/daily?utm_source=wordleweb) Daily mystery country game: everyone gets the same country to find each day. You can guess as many times as you need, and each guess tells you how the answer compares on population, area, GDP and continent. It has a daily leaderboard and streaks, and is available in English, French, Portuguese, Italian and German. Free, no login.
 
