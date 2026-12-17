@@ -5,6 +5,19 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+ 
+# [Brellick — NFL Wordle](https://brellick.com/)
+- [Brellick](https://brellick.com/) is a free daily NFL player mystery. Identify one hidden player in six guesses, starting with a sourced career-story clue and unlocking more specific clues after incorrect guesses. Player-attribute feedback helps narrow the field. One shared puzzle each day, with [past editions](https://brellick.com/archive) available for practice. Works in mobile and desktop browsers; no account or download required.
+
+# [Matinee](https://matineegame.com/)
+- [Matinee](https://matineegame.com/) a daily movie game: six films a day, the same for everyone. You see the title, the director and the stars, and you have 20 seconds to type the year it came out. Each guess is rated out of 10: the exact year is a 10, one year off 8.5, two off 7.5. Share your result as six coloured squares that give nothing away. Free, no ads, no sign-up.
+- [Matinee: Hidden Gems](https://matineegame.com/gems/) a daily film prompt game: five prompts a day, 30 seconds each. Name any film that fits; the fewer players who named the same film, the further you go, from home movies to Oscar night. Under 1% is a Hidden gem. Free, no ads, no sign-up.
+
+# [Slicewise · Paper Pivot](https://sjouheim.com/slicewise/paper-pivot/)
+- [Slicewise · Paper Pivot](https://sjouheim.com/slicewise/paper-pivot/) rotate a straight cut around a fixed pin and see how close you get to dividing a paper animal into equal areas. Everyone gets the same new board each day at 00:00 UTC and the boards can be replayed as they unlock. Free on mobile and desktop browsers without an account. Some artwork was made with generative AI assistance; the optional Android app is linked separately and has ads and optional purchases.
+
+# [Minecraft Krillion](https://minecraftkrillion.net/)
+- [Minecraft Krillion](https://minecraftkrillion.net/) A free daily browser trivia game for Minecraft fans: seven shared prompts about blocks, mobs, biomes and more. Rarer correct answers let you dig farther toward bedrock. Unlimited practice mode, and an optional account for syncing progress. Independent fan project, unaffiliated with Mojang or Microsoft.
 
 # [Night Owl Puzzles](https://nightowlpuzzles.com/)
 - [Who Stood Where](https://nightowlpuzzles.com/who-stood-where/) a daily detective logic puzzle: put each witness back on a small town map so every testimony is true, then name the thief. One case a day, the same for everyone, harder from Monday to Saturday, and on Sunday one witness lies. One answer, no guessing. Archive of past cases and an endless mode. English and Japanese. Free, no login. Published on December 15, 2026
@@ -12,7 +25,6 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [BeeCue](https://beecue.net/)
 - [BeeCue](https://beecue.net/) A companion to the daily NYT Spelling Bee. Type the words you’ve found to see what’s left by first letter and length. If you’re stuck, uncover one letter or a clue for a single word. Free, no login.
-
 
 # [TimeTurtle](https://timeturtle.org/?ref=wordleweb)
 - [TimeTurtle](https://timeturtle.org/?ref=wordleweb) a daily history game: five moments from history a day, the same for everyone, and you drag the turtle along one timeline from AD 1 to today to guess the year each one happened. One guess per moment, scored by how close it lands. A second daily mode, What Came First?, shows two moments at a time and gives you 10 seconds to tap the earlier one. Free, no sign-up, works on phone and desktop.
