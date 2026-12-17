@@ -318,6 +318,58 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Think in Odds](https://thinkinodds.com/)
 - [Think in Odds](https://thinkinodds.com/) Free daily probability puzzle: reason through a short scenario, submit an answer, use optional hints and explore a worked explanation. One shared puzzle at 8 p.m. America/New_York, with a free released archive. No account required. Development and explanations are AI-assisted; the archive includes adaptations of classic probability problems.
 
+# [Krillion Math](https://krillionmath.org/)
+- [Krillion Math](https://krillionmath.org/) Seven daily maths puzzles with more than one solution. Find a factor, a prime or a fraction that fits the clue. You have 25 seconds per round, and less obvious solutions take your diver deeper.
+
+# [Swervle](https://swervlegame.org/)
+- [Swervle](https://swervlegame.org/) A daily 3D time trial. Drive through three checkpoints in order and reach the last one within two minutes. The course changes at midnight UTC, and all 14 tracks are open for practice.
+
+# [Krillion Farflung](https://krillionfarflung.org/)
+- [Krillion Farflung](https://krillionfarflung.org/) Five daily geography clues. Pick a country on the map or use the search box. Several countries can fit, so a less obvious choice can earn more points.
+
+# [Borderflip](https://bestdailygames.org/borderflip)
+- [Borderflip](https://bestdailygames.org/borderflip) Plot a route through neighbouring countries on a world map. The rule changes after every crossing, and you must reach the destination on the last move.
+
+# Basketball and general trivia at Best Daily Games
+- [Curryillion](https://bestdailygames.org/curryillion) An unofficial basketball quiz with its own daily set of seven NBA prompts. You have 24 seconds to name a player or team for each one. Answers have fixed point values.
+- [KRILLION](https://bestdailygames.org/krillion) An unofficial version with its own daily questions on geography, science and other topics. You get 25 seconds per clue. Each correct answer adds to your diving depth according to its scoring tier.
+
+# Wildillion
+- [Wild Balance](https://wildillion.org/balance) Pick up to three animals to get as close as possible to the day’s target weight without going over.
+- [Expedition](https://wildillion.org/expedition) You have two minutes to assign four of six animals to stops along a route. Each stop rewards a different pair of traits.
+- [Animal Quiz](https://wildillion.org/quiz) Answer seven timed questions about animals. Five questions have one correct choice and two ask you to pick several. Speed earns no extra points.
+
+# [Rap Draft](https://raptrillion.com/draft/)
+- [Rap Draft](https://raptrillion.com/draft/) Book five hip-hop acts for a festival with a budget of 100 credits. Pair acts from the day’s encore playlist for bonus points, then choose a headliner for your poster.
+
+# [Angledle.org](https://angledle.org/)
+- [Angledle.org](https://angledle.org/) Estimate one angle, draw two target angles and compare five pairs. Is the second angle smaller, equal or larger? Each of the three games is worth up to ten points.
+
+# [Chartered](https://charteredgame.net/)
+- [Chartered](https://charteredgame.net/) Pin four historical events on a map and guess when each happened. You get 75 seconds per event, with up to 60 points for the location and 40 for the year.
+
+# [Enclose Horse](https://enclosehorse.org/)
+- [Enclose Horse](https://enclosehorse.org/) Place a limited number of fences to keep a horse from reaching the edge of the meadow. Tap the horse to check its route. Submit a successful enclosure to unlock the Orchard round.
+
+# [Daily Holes Game](https://dailyholesgame.org/)
+- [Daily Holes Game](https://dailyholesgame.org/) Choose a club, check the wind and lock in your aim. Time your swing to set the power. Play all nine holes or take the shorter Wild Three course.
+
+# [1in8b Play](https://1in8bplay.com/daily/)
+- [1in8b Play](https://1in8bplay.com/daily/) Each UTC day, everyone starts with the same fictional life. Make choices about school, work and relationships. After finishing a life, revisit a key decision and compare how the two paths turn out.
+
+# [DinoFort](https://webgamesdaily.com/dinofort)
+- [DinoFort](https://webgamesdaily.com/dinofort) Fence in a dinosaur on a daily 12 × 12 map. A tight pen keeps it safe, but leaving more room inside scores more points. Watch for escape routes that change with the habitat.
+
+# [Water Duel](https://webgamesdaily.com/water-duel)
+- [Water Duel](https://webgamesdaily.com/water-duel) Hold to pour, then decide when to stop after a curtain hides the water. The daily challenge rotates the order of three glass shapes. Your best fill counts, and a spill scores zero for that glass.
+
+# [Rap Trivia](https://raptrillion.com/trivia/)
+- [Rap Trivia](https://raptrillion.com/trivia/) Answer eight daily hip-hop questions to make a beat. Each answer shapes one bar. Pick from a list on six questions and type your own answers on bars four and eight. Play the finished track or download it as a WAV file.
+
+# Unofficial puzzle tools
+- [Cliffle Score Planner](https://clifflegame.org/score-planner/) An unofficial calculator for kfudaman’s Cliffle. Enter the ranks you know to see your running total and the lowest and highest scores still possible across seven lists.
+- [Erstwhile Companion](https://erstwhile.cc/tools/) An unofficial planning tool for Erstwhile. Allocate ten chips across the game’s assets, check for duplicate picks and compare a finished run with its benchmark. You enter the figures yourself.
+
 # [GeoTap](https://geotap.io)
 - [GeoTap](https://geotap.io/geotap/daily) Free daily geography games, no signup required: You get a place on a globe, tap to where you think it is, and get scored based on how close you are. Think you know the world?
 - [StreetTap](https://geotap.io/streettap/daily) Free daily geography games, no signup required: You're dropped on a real street and guess where in the world you're standing.
@@ -522,6 +574,8 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [GLOBLE: LEAGUES](https://globle-leagues.com/) Multiplayer version of Globle.
 - [GLOBLE: CAPITALS](https://globle-capitals.com/) Daily capital city-guessing challenge with proximity hints.​
 - [GLOBLE](https://globle-game.com/)/[Github](https://github.com/the-abe-train/globle) Daily country-guessing challenge based on proximity feedback. Published on January 18, 2022
+  - [Globle at Best Daily Games](https://bestdailygames.org/globle) An unofficial version with its own daily country. Each guess shows the approximate distance between borders. Practice rounds let you reveal the answer without affecting your daily streak.
+  - [Globle Atlas Country Finder](https://globle.cc/tools/country-finder/) An unofficial helper for Globle. Filter by continent, a neighbouring country or up to three distance ranges. Distances are estimates from Natural Earth map data.
 
 # [Paint Swirl Games](https://paintswirlgames.com/)
 - [Paint Swirl Game](https://paintswirlgames.com/) Free daily color mixing puzzle — drop colors on a canvas, swirl and blend them, and match the daily target pattern. No account, no download.
