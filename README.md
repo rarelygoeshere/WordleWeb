@@ -1086,38 +1086,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [DailyFoot](https://dailyfoot.live/)
 - [DailyFoot](https://dailyfoot.live/) A free daily football grid: fill a 3×3 grid where each cell needs an international footballer from the row's national team who also fits the column clue. Each player can be used once, three mistakes end the day, and a perfect grid scores 900. The same grid runs for everyone each day, with 12 editions (ten national teams, World Cup, and General), seven interface languages, and no account needed. Created by Eliott Gandiolle.
 
-[Brdl](https://brdl.alex.gd/) - Guess daily bird banding code.
-
-
-[Canuckle](https://www.canucklegame.ca/) - Wordle with Canadian words.
-
-[Cemantle](https://cemantle.certitudes.org/) - Wordle but you're given temperature of closeness to the chosen word.
-
-
-[Colordle](https://colordle.com/) - Wordle but you have to guess the color hex value.
-
-[Crosswordle](https://crosswordle.vercel.app/?daily=1) - Wordle but idk, couldn't understand.
-
 [Diffudle](http://diffudle.com/) - A Mix of Wordle, Wheel Of Fortune and Stable Diffusion. Users are given an AI generated image by the "hidden" prompt. They have to try to guess the prompt from the image.
-
-[Doggle](https://doggle.app/) - Guess breeds of mix breed dogs.
-
-[DontWordle](https://dontwordle.com/) - A complete opposite of Wordle.
-
-[Duotrigordle](https://duotrigordle.com/#) - Wordle but you have to guess 32 words in 37 tries.
-
-[Equatle](http://www.equatle.com/) - Wordle but you have to guess math equations.
-
-[EvilWordle](https://swag.github.io/evil-wordle/) - Wordle but system works against you.
-
-
-[FourWordGrid](https://fourwordgrid.web.app/#/) - Wordle but words form both horizontally and vertically.
-
-[Futbolle](https://futbolle.com) - 18 daily football puzzles: guess the mystery player, the missing XI, the grid, and more.
-
-[Geodle](https://geodle.me/) - Wordle with countries
-
-[DailyFoot](https://dailyfoot.live) - The daily football grid
 
 [DailyGeo](https://dailygeo.live) - The daily capital and country game
 
