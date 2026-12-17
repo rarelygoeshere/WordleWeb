@@ -169,6 +169,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Tiltsies](https://tiltsies.dev/) - Tilt the world to roll a hamster to the goal.
 - [Trackdle](https://trackdle.dev/) - Drift around a new track and beat your best lap.
 - [Worthsies](https://worthsies.dev/) - Guess what a past purchase is worth today.
+- [Docksies](https://dleclub.com/docksies/) - Slide boats aside to clear a path out of five harbors.
+- [Spotsies](https://dleclub.com/spotsies/) - Memorize each table and put the objects back in place.
+- [Parksies](https://dleclub.com/parksies/) - Park a car in five increasingly tight spaces.
 
 # [Collagedle](https://collagedle.com/)
 - [Collagedle](https://collagedle.com/) - Make a collage for the daily prompt.
