@@ -6,6 +6,10 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Night Owl Puzzles](https://nightowlpuzzles.com/)
+- [Who Stood Where](https://nightowlpuzzles.com/who-stood-where/) a daily detective logic puzzle: put each witness back on a small town map so every testimony is true, then name the thief. One case a day, the same for everyone, harder from Monday to Saturday, and on Sunday one witness lies. One answer, no guessing. Archive of past cases and an endless mode. English and Japanese. Free, no login. Published on December 15, 2026
+- [Owl Line](https://nightowlpuzzles.com/owl-line/) a daily train tracks logic puzzle: lay one railway line from IN to OUT, match the track count in every row and column, and pass the numbered stations in order. 6×6 on Monday up to 9×9 on Saturday; on Sunday two numbers are hidden. One solution, with a hint button that explains the next step. Archive and endless mode. English and Japanese. Free, no login. Published on December 15, 2026
+
 # [BeeCue](https://beecue.net/)
 - [BeeCue](https://beecue.net/) A companion to the daily NYT Spelling Bee. Type the words you’ve found to see what’s left by first letter and length. If you’re stuck, uncover one letter or a clue for a single word. Free, no login.
 
