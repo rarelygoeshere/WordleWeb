@@ -6,9 +6,13 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Guess the Song](https://guessthesong.games/?src=wordleweb)
+- [Guess the Song Daily](https://guessthesong.games/daily?ref=wordleweb) a daily song guessing game: five short song clips a day, the same five for everyone. Clips start at 1 second and get longer if you skip or miss; name the song, then share your score grid. Free, no sign-up. Published on November 16, 2026
+- [Music Krillion](https://guessthesong.games/music-krillion?ref=wordleweb) a daily music take on Krillion: seven prompts about artists (a band from Sweden, a band formed in the 1980s). Name one that fits; the rarer your answer, the more points. Free, no sign-up.
+- [Christmas Music Quiz](https://guessthesong.games/christmas-music-quiz?ref=wordleweb) 30 Christmas songs in 3 rounds: hear a clip and pick the song from 4 choices. Play solo or host it for a group, with printable team sheets and an answer key. Free, no sign-up.
+
 # [FarsiBazi](https://farsibazi.com)
 - [FarsiBazi Daily](https://farsibazi.com/daily/) Free daily Farsi (Persian) word game, no signup required: five quick rounds (what a word means, what it literally says, its Finglish, an English word that came from Farsi, and how it's spelled), graded out of 20. Made for people who speak Farsi at home but can't read it yet. A new one every day!
-
 
 # [Streetle](https://streetle.app/?utm_source=wordleweb)
 - [Streetle](https://streetle.app/?utm_source=wordleweb) make Wordle, Connections, crossword and Strands puzzles with your own words and share them with friends or family. You can leave a note for when they've solved them all, so it works well for a birthday surprise, a challenge between friends or a quiz for your class. If you'd rather just play, there are ready-made puzzles too, and it's all free with no account needed.
