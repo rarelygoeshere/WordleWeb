@@ -10,6 +10,34 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Who Stood Where](https://nightowlpuzzles.com/who-stood-where/) a daily detective logic puzzle: put each witness back on a small town map so every testimony is true, then name the thief. One case a day, the same for everyone, harder from Monday to Saturday, and on Sunday one witness lies. One answer, no guessing. Archive of past cases and an endless mode. English and Japanese. Free, no login. Published on December 15, 2026
 - [Owl Line](https://nightowlpuzzles.com/owl-line/) a daily train tracks logic puzzle: lay one railway line from IN to OUT, match the track count in every row and column, and pass the numbered stations in order. 6×6 on Monday up to 9×9 on Saturday; on Sunday two numbers are hidden. One solution, with a hint button that explains the next step. Archive and endless mode. English and Japanese. Free, no login. Published on December 15, 2026
 
+# [BeeCue](https://beecue.net/)
+- [BeeCue](https://beecue.net/) A companion to the daily NYT Spelling Bee. Type the words you’ve found to see what’s left by first letter and length. If you’re stuck, uncover one letter or a clue for a single word. Free, no login.
+
+
+# [TimeTurtle](https://timeturtle.org/?ref=wordleweb)
+- [TimeTurtle](https://timeturtle.org/?ref=wordleweb) a daily history game: five moments from history a day, the same for everyone, and you drag the turtle along one timeline from AD 1 to today to guess the year each one happened. One guess per moment, scored by how close it lands. A second daily mode, What Came First?, shows two moments at a time and gives you 10 seconds to tap the earlier one. Free, no sign-up, works on phone and desktop.
+  
+# [Quizebra](https://quizebra.com)
+- [Geography](https://quizebra.com/geography/) eight daily geography games: name the flag from a zoomed-in close-up, name the country from its outline, restore a flag's colors, find the hidden country from clues, order and match countries by population, area and more, pick countries that add up to a target, and pin cities on a blank map. Each day four of the eight are the GeoWhiz games, and the best average place across them makes you the Daily GeoWhiz.
+- [Football](https://quizebra.com/football/) eight daily football games: guess the club from its former players, guess the player from his clubs, name all ten on a top 10 list, fill a 3x3 grid, pick who has more, and more. Four a day decide the Daily FootyWhiz.
+- [Chess](https://quizebra.com/chess/) eight daily chess games: mate in one, two and three, dodge the mate, brilliant or blunder, win a piece, plus a real endgame and Horde against the computer. Four a day decide the Daily ChessWhiz.
+- [Brain](https://quizebra.com/brain/) eight daily brain games: picture logic, number and spatial puzzles, a sudoku with shapes, Number Grid, Crack the Code, See Through and Pour the Colors. Four a day decide the Daily BrainWhiz.
+- [Club quizzes](https://quizebra.com/football/clubs/) and [country quizzes](https://quizebra.com/geography/countries/): one-off quizzes about a single football club or country, with no timer.
+
+# [Guess the Song](https://guessthesong.games/?src=wordleweb)
+- [Guess the Song Daily](https://guessthesong.games/daily?ref=wordleweb) a daily song guessing game: five short song clips a day, the same five for everyone. Clips start at 1 second and get longer if you skip or miss; name the song, then share your score grid. Free, no sign-up. Published on November 16, 2026
+- [Music Krillion](https://guessthesong.games/music-krillion?ref=wordleweb) a daily music take on Krillion: seven prompts about artists (a band from Sweden, a band formed in the 1980s). Name one that fits; the rarer your answer, the more points. Free, no sign-up.
+- [Christmas Music Quiz](https://guessthesong.games/christmas-music-quiz?ref=wordleweb) 30 Christmas songs in 3 rounds: hear a clip and pick the song from 4 choices. Play solo or host it for a group, with printable team sheets and an answer key. Free, no sign-up.
+
+# [FarsiBazi](https://farsibazi.com)
+- [FarsiBazi Daily](https://farsibazi.com/daily/) Free daily Farsi (Persian) word game, no signup required: five quick rounds (what a word means, what it literally says, its Finglish, an English word that came from Farsi, and how it's spelled), graded out of 20. Made for people who speak Farsi at home but can't read it yet. A new one every day!
+
+# [Streetle](https://streetle.app/?utm_source=wordleweb)
+- [Streetle](https://streetle.app/?utm_source=wordleweb) make Wordle, Connections, crossword and Strands puzzles with your own words and share them with friends or family. You can leave a note for when they've solved them all, so it works well for a birthday surprise, a challenge between friends or a quiz for your class. If you'd rather just play, there are ready-made puzzles too, and it's all free with no account needed.
+
+# [Ant Games](https://antgames.ai/)
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) A daily railway bridge physics puzzle: each day offers a shared terrain and budget challenge where you engineer a bridge and run a train across it. Also includes 60 campaign levels, a Sandbox mode, and a Custom Editor. Free to play in the browser with no downloads or account required.
+
 # [Movie Chat](https://moviechat.es)
 - [Movie Chat](https://moviechat.es) a daily movie guessing game: one secret film a day, the same for everyone. You start with only the decade and ask an AI up to 10 yes/no questions ("Is it animated?", "Is Tom Hanks in it?"), with a hint after five, then get three guesses. Spoiler-free sharing, optional streaks and a friends leaderboard. English and Spanish. Free, no ads, no sign-up needed. Published on December 9, 2026
 
@@ -23,7 +51,6 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Thing Rush](https://thingrush.com)
 - [Thing Rush](https://thingrush.com/?utm_source=wordleweb) Daily photo hunt: the same 3 busy photos for everyone each day, 25 seconds each. Type every thing you spot; obvious finds score 10, legendary ones 100, and quick finds in a row build combos. Earn a rank and collect a painted card each day. Free, no sign-up. Published on December 3, 2026
-
 
 
 # [Guess the Creator](https://famemetric.com/en/guess?via=fm-wordleweb-creator)
@@ -67,9 +94,15 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [hungerillion](https://hungerillion.net/)
 - [hungerillion](https://hungerillion.net/) Seven daily clues about the Hunger Games books and films. Name a valid answer in 25 seconds per clue. Rarer answers score more. The daily round is shared, and Unlimited mode draws from the full question bank.
 
+# [Demigodillion](https://demigodillion.org/)
+- [Demigodillion](https://demigodillion.org/) An unofficial daily quiz about the Percy Jackson books. Type an answer to each of seven questions in 25 seconds. Rarer correct answers take you deeper, and the results show the book references.
+
 # [playmixy](https://playmixy.com/)
 - [Volcano Climb](https://playmixy.com/volcano-krillion) Original rare-answer volcano trivia game with 60 curated packs (420 prompts), 25-second timer, and free Daily + Unlimited modes.
 - [Krillion Unlimited](https://playmixy.com/krillion-unlimited) Free unlimited 7-prompt rare-answer trivia practice with no login.
+
+# [BibleKrillion](https://biblekrillion.net/)
+- [BibleKrillion](https://biblekrillion.net/) Seven daily questions from the 66 books of the World English Bible. Type one English answer in 25 seconds. Rarer accepted answers score more. Daily Dive resets at midnight New York time, and Unlimited practice is scored separately. Free, no account.
 
 # [Outlier: Unlimited Krillion Game](https://playkrillion.net/)
 - [Outlier](https://playkrillion.net/) Free unlimited Krillion-style rare-answer word game, no daily cap: answer open prompts and score more the rarer your answer is. Free, no login.
@@ -143,6 +176,33 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [judexuhs](https://github.com/judexuhs)
 - [The Rung](https://pooplepractice.com/) Change one letter at a time to turn a four-letter word into POOP. After a round, you can go back to your first detour and try a shorter route.
 
+# [Feetle Game](https://feetlegame.org/)
+- [Feetle Game](https://feetlegame.org/) A daily word ladder. Turn one four-letter English word into another by changing one letter per step. Every step has to be a word. Try to find the shortest route.
+
+# [Daily Word Links](https://hiddenlayerlabs.org/)
+- [Daily Word Links](https://hiddenlayerlabs.org/) Split nine words into three groups of three. For each group, find one more word that forms a compound with all three. A new board each day.
+
+# [Tide Relay](https://strandedgame.org/)
+- [Tide Relay](https://strandedgame.org/) Link three coastal stations with five units of charge in a daily word puzzle. A correct word costs two units. Choose the harder route and match the ending too to spend just one.
+
+# [Crowdle Game](https://crowdlegame.org/)
+- [Crowdle Game](https://crowdlegame.org/) Guess the four answers the editors picked for an everyday question. Close guesses go on a separate list. Stuck on the last word? Each of your three hints reveals a letter.
+
+# [playseldom.org](https://playseldom.org/)
+- [playseldom.org](https://playseldom.org/) Find three different answers to one daily question. Each earns 1 to 10 points based on how familiar the editors expect it to be. Aim for the lowest total.
+
+# [Kabloom Game](https://kabloomgame.org/)
+- [Kabloom Game](https://kabloomgame.org/) Climb a volcano by answering seven clues. You can use each answer only once, so it pays to save a versatile answer for later.
+
+# [Doomscrillion](https://doomscrilliongame.org/)
+- [Doomscrillion](https://doomscrilliongame.org/) Answer five prompts, including a picture clue, in 35 seconds each. Choose one answer to score double.
+
+# [Squillion Game](https://squilliongame.org/)
+- [Squillion Game](https://squilliongame.org/) Help a squirrel climb Today’s Tree. Less common answers take it higher, and you can try another guess if one is rejected while the clock is running.
+
+# [hopdown.org](https://hopdown.org/)
+- [hopdown.org](https://hopdown.org/) In Daily Dig, help a rabbit burrow as far as possible in seven questions. Each accepted answer adds 25 to 240 metres, depending on its rarity.
+
 # [Globe Party](https://globeparty.twograins.app)
 - [Globe Party](https://globeparty.twograins.app) Daily  game, three countries a day, one per round: name a country from its flag, find one on a 3D globe where every guess glows warmer the closer it gets, and crack one from clues like continent, hemisphere and population. Play and compete with friends: as a Discord Activity everyone plays the same puzzle together and races up the server leaderboard, and on iPhone you can add friends and see who's ahead. Free, no login needed in the browser.
 
@@ -158,12 +218,55 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Krillion UFC](https://krillionufc.org/)
 - [Krillion UFC](https://krillionufc.org/) Free daily MMA history trivia. Name a fighter for each of seven clues, with 30 seconds per clue and more points for rarer correct answers. Unlimited and Practice modes are available. Plays in a browser without an account. An independent fan game.
 
+# [Dckrillion](https://dckrillion.org/)
+- [Dckrillion](https://dckrillion.org/) Independent fan game. Seven daily DC Universe questions on comics, teams, cities, live action and animation. Type one English answer in 25 seconds. Rarer accepted answers score more. Daily resets at midnight New York time, and Unlimited practice is scored separately. Free, no account.
+
+# Games, anime and car trivia
+- [Fortillion](https://fortilliongame.org/) Answer seven Fortnite questions in this fan quiz. Every point lifts your balloon bus ten metres above the island.
+- [Krillion Anime](https://krillionanime.org/) Solve all seven anime clues in this fan quiz to unlock a dated result card. You can replace an unrecognised answer before time runs out.
+- [Krillion GTA](https://krilliongta.org/) Each correct answer in this Grand Theft Auto fan quiz moves the car one stage. Get all seven right to reach the garage and earn a golden key.
+- [Krillion Car](https://krillioncar.org/) Name a model, make or motoring term to drive a pixel truck around a seven-kilometre waterfront circuit.
+
+# Sports and number trivia
+- [Krillion NBA](https://krillionnba.com/) Beat the 25-second shot clock by naming a player or team for each clue in a basketball history chapter. The current daily series runs through December 25, 2026.
+- [Krillion NFL](https://krillionnfl.org/) Check the years in each clue before you name a player, team or coach. In this unofficial NFL quiz, a less obvious answer earns more points and speed earns no bonus.
+- [Scorillion](https://scorillion.org/) Dive ten metres for every point you earn on seven questions about sports ranging from tennis to Formula 1 and soccer.
+- [mlbkrillion.org](https://mlbkrillion.org/) Try the same diving format with a baseball question set. Test your knowledge of pitchers, ballparks and postseason history, then review the accepted answers.
+- [Plain Unlimited](https://playplainunlimited.org/) Pick the closest match to a target or type a number. This independent edition draws on NBA records, Studio Ghibli films, Formula 1 and Bundesliga statistics.
+
 # [Kegillion](https://kegillion.org/)
 - [Kegillion](https://kegillion.org/) Daily campus trivia with seven prompts and 25 seconds to answer each. Find a valid, less obvious answer to score more, or play repeatable random practice. This independent adaptation was inspired by Kegillion.io and uses its own question bank and scoring.
 
 
 # [Trick Shot Cinema](https://trickshotcinema.com)
 - [Trick Shot Cinema](https://trickshotcinema.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=listing) Daily movie-link puzzle: get from the Start film to the End film through the Trick Shot film in the middle. Each link is a person who worked on both films (actor, director, writer, composer), named from memory with no cast list on screen. Same three films for everyone each day, with 1v1 challenges and group rooms. Free, no sign-up for the Daily.
+
+# [DisneyKrillion](https://disneykrillion.org/)
+- [DisneyKrillion](https://disneykrillion.org/) A daily Disney and Pixar fan quiz with seven questions. Type one answer per question in 25 seconds. Rarer correct answers score more. Check your answers and their sources after the round.
+
+# [Bookkrillion.org](https://bookkrillion.org/)
+- [Bookkrillion.org](https://bookkrillion.org/) Pick one of six literary clues and type an answer in 25 seconds. After seven questions, check the answer key to see which other books, authors and characters would have earned you pages.
+
+# [Moon Juego](https://moonjuego.org/)
+- [Moon Juego](https://moonjuego.org/) Answer seven questions about Spanish culture to launch a rocket. Less obvious answers carry it higher. Play in six languages or revisit a mission in the archive.
+
+# [Harry Potter Krillion](https://harrypotterkrillion.org/)
+- [Harry Potter Krillion](https://harrypotterkrillion.org/) In this unofficial fan quiz, answer seven daily clues about the books and films. Each correct answer raises your Seeker by 1,000 metres.
+
+# [golfkrillion.org](https://golfkrillion.org/)
+- [golfkrillion.org](https://golfkrillion.org/) Play seven shots of golf trivia. Each shot travels 100 metres, even on a miss. Can you think of a less obvious answer for a higher score?
+
+# [Minellion.net](https://minellion.net/)
+- [Minellion.net](https://minellion.net/) Name a block, item or other answer that fits each of seven Minecraft clues. You have 20 seconds apiece, and your daily score depends on the percentage of other players who gave the same answer. An unofficial fan quiz.
+
+# [MEDRARE](https://medraregame.org/)
+- [MEDRARE](https://medraregame.org/) Try seven questions about anatomy, physiology and nutrition. Each gives you 30 seconds to type an answer. Check the source after a question to see why an answer fits.
+
+# [Krillion Country](https://krillioncountry.org/)
+- [Krillion Country](https://krillioncountry.org/) Name a country that fits a clue about geography or spelling. A less common correct answer takes your plane higher. See how far you can climb in seven rounds.
+
+# [Krillion Flag](https://krillionflag.org/)
+- [Krillion Flag](https://krillionflag.org/) Which countries have a particular colour, shape or symbol on their flag? Type one country per clue, then use the atlas to compare the flags.
 
 # [MapGuesser](https://mapguesser.fr/en)
 - [Countryle](https://mapguesser.fr/en/game/countryle/daily?utm_source=wordleweb) Daily mystery country game: everyone gets the same country to find each day. You can guess as many times as you need, and each guess tells you how the answer compares on population, area, GDP and continent. It has a daily leaderboard and streaks, and is available in English, French, Portuguese, Italian and German. Free, no login.
@@ -176,6 +279,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Bingedle](https://bingedle.com/)
 - [Bingedle](https://bingedle.com/) Loldle-style daily character guessing games for 390+ TV shows, anime and video games: guess a character and each guess shows which clues match. Includes Friends, The Office, League of Legends and Pokémon. Free, no login.
+
+# [GotKrillion](https://gotkrillion.org/)
+- [GotKrillion](https://gotkrillion.org/) A daily Game of Thrones fan quiz. Type one answer to each of seven questions. Rarer correct answers send your raven farther north. Contains spoilers for all eight seasons.
 
 # [Pips Hints](https://pipshints.org/)
 - [Pips Hints](https://pipshints.org/) Daily hints and answers for the NYT Pips domino puzzle (Easy, Medium, Hard) with spoiler-free tap-to-reveal, plus Pips Unlimited: free endless domino logic puzzles in the browser. Free, no login.
@@ -216,6 +322,58 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Think in Odds](https://thinkinodds.com/)
 - [Think in Odds](https://thinkinodds.com/) Free daily probability puzzle: reason through a short scenario, submit an answer, use optional hints and explore a worked explanation. One shared puzzle at 8 p.m. America/New_York, with a free released archive. No account required. Development and explanations are AI-assisted; the archive includes adaptations of classic probability problems.
 
+# [Krillion Math](https://krillionmath.org/)
+- [Krillion Math](https://krillionmath.org/) Seven daily maths puzzles with more than one solution. Find a factor, a prime or a fraction that fits the clue. You have 25 seconds per round, and less obvious solutions take your diver deeper.
+
+# [Swervle](https://swervlegame.org/)
+- [Swervle](https://swervlegame.org/) A daily 3D time trial. Drive through three checkpoints in order and reach the last one within two minutes. The course changes at midnight UTC, and all 14 tracks are open for practice.
+
+# [Krillion Farflung](https://krillionfarflung.org/)
+- [Krillion Farflung](https://krillionfarflung.org/) Five daily geography clues. Pick a country on the map or use the search box. Several countries can fit, so a less obvious choice can earn more points.
+
+# [Borderflip](https://bestdailygames.org/borderflip)
+- [Borderflip](https://bestdailygames.org/borderflip) Plot a route through neighbouring countries on a world map. The rule changes after every crossing, and you must reach the destination on the last move.
+
+# Basketball and general trivia at Best Daily Games
+- [Curryillion](https://bestdailygames.org/curryillion) An unofficial basketball quiz with its own daily set of seven NBA prompts. You have 24 seconds to name a player or team for each one. Answers have fixed point values.
+- [KRILLION](https://bestdailygames.org/krillion) An unofficial version with its own daily questions on geography, science and other topics. You get 25 seconds per clue. Each correct answer adds to your diving depth according to its scoring tier.
+
+# Wildillion
+- [Wild Balance](https://wildillion.org/balance) Pick up to three animals to get as close as possible to the day’s target weight without going over.
+- [Expedition](https://wildillion.org/expedition) You have two minutes to assign four of six animals to stops along a route. Each stop rewards a different pair of traits.
+- [Animal Quiz](https://wildillion.org/quiz) Answer seven timed questions about animals. Five questions have one correct choice and two ask you to pick several. Speed earns no extra points.
+
+# [Rap Draft](https://raptrillion.com/draft/)
+- [Rap Draft](https://raptrillion.com/draft/) Book five hip-hop acts for a festival with a budget of 100 credits. Pair acts from the day’s encore playlist for bonus points, then choose a headliner for your poster.
+
+# [Angledle.org](https://angledle.org/)
+- [Angledle.org](https://angledle.org/) Estimate one angle, draw two target angles and compare five pairs. Is the second angle smaller, equal or larger? Each of the three games is worth up to ten points.
+
+# [Chartered](https://charteredgame.net/)
+- [Chartered](https://charteredgame.net/) Pin four historical events on a map and guess when each happened. You get 75 seconds per event, with up to 60 points for the location and 40 for the year.
+
+# [Enclose Horse](https://enclosehorse.org/)
+- [Enclose Horse](https://enclosehorse.org/) Place a limited number of fences to keep a horse from reaching the edge of the meadow. Tap the horse to check its route. Submit a successful enclosure to unlock the Orchard round.
+
+# [Daily Holes Game](https://dailyholesgame.org/)
+- [Daily Holes Game](https://dailyholesgame.org/) Choose a club, check the wind and lock in your aim. Time your swing to set the power. Play all nine holes or take the shorter Wild Three course.
+
+# [1in8b Play](https://1in8bplay.com/daily/)
+- [1in8b Play](https://1in8bplay.com/daily/) Each UTC day, everyone starts with the same fictional life. Make choices about school, work and relationships. After finishing a life, revisit a key decision and compare how the two paths turn out.
+
+# [DinoFort](https://webgamesdaily.com/dinofort)
+- [DinoFort](https://webgamesdaily.com/dinofort) Fence in a dinosaur on a daily 12 × 12 map. A tight pen keeps it safe, but leaving more room inside scores more points. Watch for escape routes that change with the habitat.
+
+# [Water Duel](https://webgamesdaily.com/water-duel)
+- [Water Duel](https://webgamesdaily.com/water-duel) Hold to pour, then decide when to stop after a curtain hides the water. The daily challenge rotates the order of three glass shapes. Your best fill counts, and a spill scores zero for that glass.
+
+# [Rap Trivia](https://raptrillion.com/trivia/)
+- [Rap Trivia](https://raptrillion.com/trivia/) Answer eight daily hip-hop questions to make a beat. Each answer shapes one bar. Pick from a list on six questions and type your own answers on bars four and eight. Play the finished track or download it as a WAV file.
+
+# Unofficial puzzle tools
+- [Cliffle Score Planner](https://clifflegame.org/score-planner/) An unofficial calculator for kfudaman’s Cliffle. Enter the ranks you know to see your running total and the lowest and highest scores still possible across seven lists.
+- [Erstwhile Companion](https://erstwhile.cc/tools/) An unofficial planning tool for Erstwhile. Allocate ten chips across the game’s assets, check for duplicate picks and compare a finished run with its benchmark. You enter the figures yourself.
+
 # [GeoTap](https://geotap.io)
 - [GeoTap](https://geotap.io/geotap/daily) Free daily geography games, no signup required: You get a place on a globe, tap to where you think it is, and get scored based on how close you are. Think you know the world?
 - [StreetTap](https://geotap.io/streettap/daily) Free daily geography games, no signup required: You're dropped on a real street and guess where in the world you're standing.
@@ -242,6 +400,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Enginillion](https://enginillion.org/)
 - [Enginillion](https://enginillion.org/) Everyone gets the same seven engineering questions each day. Type an answer within 25 seconds. Rarer accepted answers score more and take you deeper into a pixel-art lab. Free to play in a browser without an account.
+
+# [Star Wars Krillion](https://starwarskrillion.org/)
+- [Star Wars Krillion](https://starwarskrillion.org/) A daily fan quiz about Star Wars characters, planets, ships and droids. Type one answer per question in 25 seconds. Rarer correct answers score more. Free to play without an account.
 
 # [Terraday](https://terraday.io/)
 - [Terraday](https://terraday.io/) Free daily country-guessing game with outline and distance clues, plus five-minute interactive geography warm-ups. Free to play in your browser without an account.
@@ -417,6 +578,8 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [GLOBLE: LEAGUES](https://globle-leagues.com/) Multiplayer version of Globle.
 - [GLOBLE: CAPITALS](https://globle-capitals.com/) Daily capital city-guessing challenge with proximity hints.​
 - [GLOBLE](https://globle-game.com/)/[Github](https://github.com/the-abe-train/globle) Daily country-guessing challenge based on proximity feedback. Published on January 18, 2022
+  - [Globle at Best Daily Games](https://bestdailygames.org/globle) An unofficial version with its own daily country. Each guess shows the approximate distance between borders. Practice rounds let you reveal the answer without affecting your daily streak.
+  - [Globle Atlas Country Finder](https://globle.cc/tools/country-finder/) An unofficial helper for Globle. Filter by continent, a neighbouring country or up to three distance ranges. Distances are estimates from Natural Earth map data.
 
 # [Paint Swirl Games](https://paintswirlgames.com/)
 - [Paint Swirl Game](https://paintswirlgames.com/) Free daily color mixing puzzle — drop colors on a canvas, swirl and blend them, and match the daily target pattern. No account, no download.
