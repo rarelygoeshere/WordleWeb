@@ -183,6 +183,22 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Krillion UFC](https://krillionufc.org/)
 - [Krillion UFC](https://krillionufc.org/) Free daily MMA history trivia. Name a fighter for each of seven clues, with 30 seconds per clue and more points for rarer correct answers. Unlimited and Practice modes are available. Plays in a browser without an account. An independent fan game.
 
+# [Dckrillion](https://dckrillion.org/)
+- [Dckrillion](https://dckrillion.org/) Independent fan game. Seven daily DC Universe questions on comics, teams, cities, live action and animation. Type one English answer in 25 seconds. Rarer accepted answers score more. Daily resets at midnight New York time, and Unlimited practice is scored separately. Free, no account.
+
+# Games, anime and car trivia
+- [Fortillion](https://fortilliongame.org/) Answer seven Fortnite questions in this fan quiz. Every point lifts your balloon bus ten metres above the island.
+- [Krillion Anime](https://krillionanime.org/) Solve all seven anime clues in this fan quiz to unlock a dated result card. You can replace an unrecognised answer before time runs out.
+- [Krillion GTA](https://krilliongta.org/) Each correct answer in this Grand Theft Auto fan quiz moves the car one stage. Get all seven right to reach the garage and earn a golden key.
+- [Krillion Car](https://krillioncar.org/) Name a model, make or motoring term to drive a pixel truck around a seven-kilometre waterfront circuit.
+
+# Sports and number trivia
+- [Krillion NBA](https://krillionnba.com/) Beat the 25-second shot clock by naming a player or team for each clue in a basketball history chapter. The current daily series runs through December 25, 2026.
+- [Krillion NFL](https://krillionnfl.org/) Check the years in each clue before you name a player, team or coach. In this unofficial NFL quiz, a less obvious answer earns more points and speed earns no bonus.
+- [Scorillion](https://scorillion.org/) Dive ten metres for every point you earn on seven questions about sports ranging from tennis to Formula 1 and soccer.
+- [mlbkrillion.org](https://mlbkrillion.org/) Try the same diving format with a baseball question set. Test your knowledge of pitchers, ballparks and postseason history, then review the accepted answers.
+- [Plain Unlimited](https://playplainunlimited.org/) Pick the closest match to a target or type a number. This independent edition draws on NBA records, Studio Ghibli films, Formula 1 and Bundesliga statistics.
+
 # [Kegillion](https://kegillion.org/)
 - [Kegillion](https://kegillion.org/) Daily campus trivia with seven prompts and 25 seconds to answer each. Find a valid, less obvious answer to score more, or play repeatable random practice. This independent adaptation was inspired by Kegillion.io and uses its own question bank and scoring.
 
