@@ -1039,12 +1039,57 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Bardle](https://shakespearegeek.github.io/bardle/) Wordle with Shakespeare Quotes.
 
 # [foilmanGames](https://x.com/foilmanGames)
-- [Bookli](https://bookli.co.uk/) Guess Book lines.
+- [Bookli](https://bookli.co.uk/) Guess the words that make up a piece of text from a classic novel. You get up to 12 guesses for each word, and failing any word ends the run. A new Bookli puzzle is available daily.
+
+# [BRDL](https://brdl.alex.gd/)
+- [BRDL](https://brdl.alex.gd/) Guess the daily four-letter bird banding code in six tries. Every guess must be a valid bird banding code, and the green, yellow, and gray tiles show how close your guess is.
+
+# [Canuckle](https://www.canucklegame.ca/)
+- [Canuckle](https://www.canucklegame.ca/) A daily Canadian word game: guess the hidden five-letter word in six tries. A new puzzle is available each day.
+
+# [Cemantle](https://cemantle.certitudes.org/)
+- [Cemantle](https://cemantle.certitudes.org/) Find the daily secret word by guessing words and getting as semantically close as possible. Each guess gets a 0–1000 closeness score (1000 is the answer), a ranked list of nearby words, and a sortable history; there is a new word every day.
+
+# [Colordle](https://colordle.com/)
+- [Colordle](https://colordle.com/) A daily color Wordle: work out the six-character hex code of the color shown at the top in six tries. Every guess must be a valid hex code, and tile colors show which characters are in the right spot, present elsewhere, or absent.
+
+# [Crosswordle](https://crosswordle.vercel.app/?daily=1)
+- [Crosswordle](https://crosswordle.vercel.app/?daily=1) Sudoku meets Wordle: rebuild a valid Wordle grid from its final row and color-coded tiles. Every row must be a valid five-letter word, rows cannot reuse letters eliminated in earlier rows, and regular Wordle rules apply.
+
+# [Doggle](https://doggle.app/)
+- [Doggle](https://doggle.app/) Guess the breed of the dog in five attempts, with Single Breed and Mixed Breed modes. Includes a daily puzzle, practice mode, stats, streaks, and a Daily Fact after each game, plus a shareable score.
+
+# [Don't Wordle](https://dontwordle.com/)
+- [Don't Wordle](https://dontwordle.com/) A reverse Wordle: you get six tries, but the goal is to avoid guessing the hidden word. Green, yellow, and gray clues help you eliminate possibilities while keeping as many valid words in play as you can. One puzzle daily, with limited undos, stats, and shareable results.
+
+# [Duotrigordle](https://duotrigordle.com/#)
+- [Duotrigordle](https://duotrigordle.com/#) Solve thirty-two Wordles at once in 37 guesses. A new Duotrigordle puzzle is available every day.
+
+# [Equatle](https://www.equatle.com/)
+- [Equatle](https://www.equatle.com/) Guess the daily math equation in five tries. A new puzzle is available each day; created by Mario Toledo and based on Wordle.
+
+# [Evil Wordle](https://swag.github.io/evil-wordle/)
+- [Evil Wordle](https://swag.github.io/evil-wordle/) An adversarial Wordle with no fixed answer: after each guess, it picks the color pattern that leaves the most possible words and tries to drag the puzzle out as long as it can. Choose 5–8 letter words, toggle evil mode on or off, and play in standard or timed mode. Created by [@ravisparikh](https://twitter.com/ravisparikh).
+
+# [Flagle Game](https://flagle-game.com/)
+- [Flagle Game](https://flagle-game.com/) Guess the hidden flag in six tries in this flag Wordle, with daily and unlimited modes covering every country in the world. Each guess reveals the overlapping pixels between your flag and the answer, scaled to the same aspect ratio, so shape and layout matter.
+
+# [Four Word Grid](https://fourwordgrid.web.app/#/)
+- [Four Word Grid](https://fourwordgrid.web.app/#/) Arrange the scrambled letters to form four valid words in 15 swaps, with each row and its matching column spelling the same word. Yellow tiles show letters that belong in the row but not the column, and green marks a letter in the right place. Includes a daily 4-Word Grid, weekly 5-Word Grid, and practice grids.
+
+# [Futbolle](https://futbolle.com/)
+- [Futbolle](https://futbolle.com/) A daily football (soccer) puzzle hub with 19 daily games and 28 free games and quizzes in total: guess the mystery player, fill the Missing XI, take on the grid, and play Rare Answer, Hat-Trick Bingo, Squad Builder, Pyramid, Football Top 10, Football Logo Quiz, and more. Track streaks, play multiplayer or leagues, and use it in seven languages, with no sign-up.
+
+# [Geodle](https://geodle.me/)
+- [Geodle](https://geodle.me/) Geography Wordle: identify the daily mystery country from Wordle-style feedback on demographics such as population, temperature, and religion. You get seven guesses for the daily puzzle, plus unlimited practice in Quick Play. Created by [muhashi](https://muhashi.com/).
+
+# [DailyFoot](https://dailyfoot.live/)
+- [DailyFoot](https://dailyfoot.live/) A free daily football grid: fill a 3×3 grid where each cell needs an international footballer from the row's national team who also fits the column clue. Each player can be used once, three mistakes end the day, and a perfect grid scores 900. The same grid runs for everyone each day, with 12 editions (ten national teams, World Cup, and General), seven interface languages, and no account needed. Created by Eliott Gandiolle.
 
 [Brdl](https://brdl.alex.gd/) - Guess daily bird banding code.
 
 
-[Canukle](https://www.canucklegame.ca/) - Wordle with Canadian words.
+[Canuckle](https://www.canucklegame.ca/) - Wordle with Canadian words.
 
 [Cemantle](https://cemantle.certitudes.org/) - Wordle but you're given temperature of closeness to the chosen word.
 
@@ -1059,29 +1104,14 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 [DontWordle](https://dontwordle.com/) - A complete opposite of Wordle.
 
-[Dont wordle pro](https://www.dontwordle.top/) - Reverse Wordle with cleaner interaction, a larger word bank, and more varied play.
-
 [Duotrigordle](https://duotrigordle.com/#) - Wordle but you have to guess 32 words in 37 tries.
 
 [Equatle](http://www.equatle.com/) - Wordle but you have to guess math equations.
 
 [EvilWordle](https://swag.github.io/evil-wordle/) - Wordle but system works against you.
 
-[EvilWurldle](https://areiche2.github.io/evil-wurdle/) - Wordle but system works against you. Part 2
-
-[Factle](https://factle.app/) - Wordle but you have to guess facts.
-
-[Flagle](https://www.flagle.io/) - Guess the flag.
-
-[Flagle-game](https://flagle-game.com/) - Guess the flag2. 
-
-[Foodle](https://food-le.co/) - Wordle for foods.
-
-[Footballdle](https://footballdle.com/) - Wordle but you have to guess Football players
 
 [FourWordGrid](https://fourwordgrid.web.app/#/) - Wordle but words form both horizontally and vertically.
-
-[Framed](https://framed.wtf/) - Wordle with movie frames 
 
 [Futbolle](https://futbolle.com) - 18 daily football puzzles: guess the mystery player, the missing XI, the grid, and more.
 
