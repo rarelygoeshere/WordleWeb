@@ -224,6 +224,10 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Borderflip](https://bestdailygames.org/borderflip)
 - [Borderflip](https://bestdailygames.org/borderflip) Plot a route through neighbouring countries on a world map. The rule changes after every crossing, and you must reach the destination on the last move.
 
+# Basketball and general trivia at Best Daily Games
+- [Curryillion](https://bestdailygames.org/curryillion) An unofficial basketball quiz with its own daily set of seven NBA prompts. You have 24 seconds to name a player or team for each one. Answers have fixed point values.
+- [KRILLION](https://bestdailygames.org/krillion) An unofficial version with its own daily questions on geography, science and other topics. You get 25 seconds per clue. Each correct answer adds to your diving depth according to its scoring tier.
+
 # Wildillion
 - [Wild Balance](https://wildillion.org/balance) Pick up to three animals to get as close as possible to the day’s target weight without going over.
 - [Expedition](https://wildillion.org/expedition) You have two minutes to assign four of six animals to stops along a route. Each stop rewards a different pair of traits.
@@ -461,6 +465,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [GLOBLE: LEAGUES](https://globle-leagues.com/) Multiplayer version of Globle.
 - [GLOBLE: CAPITALS](https://globle-capitals.com/) Daily capital city-guessing challenge with proximity hints.​
 - [GLOBLE](https://globle-game.com/)/[Github](https://github.com/the-abe-train/globle) Daily country-guessing challenge based on proximity feedback. Published on January 18, 2022
+  - [Globle at Best Daily Games](https://bestdailygames.org/globle) An unofficial version with its own daily country. Each guess shows the approximate distance between borders. Practice rounds let you reveal the answer without affecting your daily streak.
   - [Globle Atlas Country Finder](https://globle.cc/tools/country-finder/) An unofficial helper for Globle. Filter by continent, a neighbouring country or up to three distance ranges. Distances are estimates from Natural Earth map data.
 
 # [Paint Swirl Games](https://paintswirlgames.com/)
