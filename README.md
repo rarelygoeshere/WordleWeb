@@ -172,6 +172,33 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [judexuhs](https://github.com/judexuhs)
 - [The Rung](https://pooplepractice.com/) Change one letter at a time to turn a four-letter word into POOP. After a round, you can go back to your first detour and try a shorter route.
 
+# [Feetle Game](https://feetlegame.org/)
+- [Feetle Game](https://feetlegame.org/) A daily word ladder. Turn one four-letter English word into another by changing one letter per step. Every step has to be a word. Try to find the shortest route.
+
+# [Daily Word Links](https://hiddenlayerlabs.org/)
+- [Daily Word Links](https://hiddenlayerlabs.org/) Split nine words into three groups of three. For each group, find one more word that forms a compound with all three. A new board each day.
+
+# [Tide Relay](https://strandedgame.org/)
+- [Tide Relay](https://strandedgame.org/) Link three coastal stations with five units of charge in a daily word puzzle. A correct word costs two units. Choose the harder route and match the ending too to spend just one.
+
+# [Crowdle Game](https://crowdlegame.org/)
+- [Crowdle Game](https://crowdlegame.org/) Guess the four answers the editors picked for an everyday question. Close guesses go on a separate list. Stuck on the last word? Each of your three hints reveals a letter.
+
+# [playseldom.org](https://playseldom.org/)
+- [playseldom.org](https://playseldom.org/) Find three different answers to one daily question. Each earns 1 to 10 points based on how familiar the editors expect it to be. Aim for the lowest total.
+
+# [Kabloom Game](https://kabloomgame.org/)
+- [Kabloom Game](https://kabloomgame.org/) Climb a volcano by answering seven clues. You can use each answer only once, so it pays to save a versatile answer for later.
+
+# [Doomscrillion](https://doomscrilliongame.org/)
+- [Doomscrillion](https://doomscrilliongame.org/) Answer five prompts, including a picture clue, in 35 seconds each. Choose one answer to score double.
+
+# [Squillion Game](https://squilliongame.org/)
+- [Squillion Game](https://squilliongame.org/) Help a squirrel climb Today’s Tree. Less common answers take it higher, and you can try another guess if one is rejected while the clock is running.
+
+# [hopdown.org](https://hopdown.org/)
+- [hopdown.org](https://hopdown.org/) In Daily Dig, help a rabbit burrow as far as possible in seven questions. Each accepted answer adds 25 to 240 metres, depending on its rarity.
+
 # [Globe Party](https://globeparty.twograins.app)
 - [Globe Party](https://globeparty.twograins.app) Daily  game, three countries a day, one per round: name a country from its flag, find one on a 3D globe where every guess glows warmer the closer it gets, and crack one from clues like continent, hemisphere and population. Play and compete with friends: as a Discord Activity everyone plays the same puzzle together and races up the server leaderboard, and on iPhone you can add friends and see who's ahead. Free, no login needed in the browser.
 
