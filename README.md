@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
  
+# [Blitzillion](https://blitzillion.io/)
+- [Blitzillion](https://blitzillion.io/) a free daily NFL rarity quiz: seven prompts a day (like "Name an NFL player, past or present" or "Name an NFL team"), 25 seconds each. Name any valid answer; obvious ones score 10, rare ones score up to 100. One shared puzzle each day with an archive of past puzzles. Free, ad-supported, no account. Published on December 15, 2026
+
 # [Brellick — NFL Wordle](https://brellick.com/)
 - [Brellick](https://brellick.com/) is a free daily NFL player mystery. Identify one hidden player in six guesses, starting with a sourced career-story clue and unlocking more specific clues after incorrect guesses. Player-attribute feedback helps narrow the field. One shared puzzle each day, with [past editions](https://brellick.com/archive) available for practice. Works in mobile and desktop browsers; no account or download required.
 
