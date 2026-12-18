@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
  
+# [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
+- [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) is a free daily 5-tin Japanese tea kanji reading challenge. Decode real Japanese tea packaging terms — origin prefectures, cultivars, harvest flushes, steaming levels, and Reiwa era dates — on the same daily set for everyone, with a spoiler-free share grid, daily streaks, a 10-tin mastery run, and head-to-head challenge links. Works on mobile and desktop browsers with no login or paywall.
+
 # [Brellick — NFL Wordle](https://brellick.com/)
 - [Brellick](https://brellick.com/) is a free daily NFL player mystery. Identify one hidden player in six guesses, starting with a sourced career-story clue and unlocking more specific clues after incorrect guesses. Player-attribute feedback helps narrow the field. One shared puzzle each day, with [past editions](https://brellick.com/archive) available for practice. Works in mobile and desktop browsers; no account or download required.
 
