@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
  
+# [Melodillion](https://melodillion.io)
+- [Melodillion](https://melodillion.io) A free daily music quiz: seven prompts like "Name a British rock band" or "Name a song that made the Billboard Hot 100", with 25 seconds each. Any correct answer counts, but rarer picks score more (10 to 100 points each, 700 max). New puzzle every day, plus Unlimited and Archive modes. No account needed.
+
 # [Brellick — NFL Wordle](https://brellick.com/)
 - [Brellick](https://brellick.com/) is a free daily NFL player mystery. Identify one hidden player in six guesses, starting with a sourced career-story clue and unlocking more specific clues after incorrect guesses. Player-attribute feedback helps narrow the field. One shared puzzle each day, with [past editions](https://brellick.com/archive) available for practice. Works in mobile and desktop browsers; no account or download required.
 
