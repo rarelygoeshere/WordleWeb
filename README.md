@@ -5,6 +5,15 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Crosswordle](https://crosswordle.serializer.ca/)
+- [Crosswordle](https://crosswordle.serializer.ca/) is a daily word puzzle by Robert Flack where two related words cross at exactly one shared letter. Each guess must be two valid dictionary words; green, yellow, and orange clues show where letters belong, with optional hints and hard mode. It supports English, Dutch, French, and Spanish, plus custom puzzles and an archive. The original flackr.github.io/crosswordle/ link redirects here. (This is distinct from the Wordle-grid Crosswordle also listed in this directory.)
+
+# [Lordle of the Rings](https://lordle.digitaltolkien.com/)
+- [Lordle of the Rings](https://lordle.digitaltolkien.com/) is a Lord of the Rings-themed Wordle built on vue-wordle. Guess a five-letter word or name from the main text of The Lord of the Rings in six tries; proper nouns such as Frodo, Bilbo, and Shire are valid. The original GitHub Pages link now redirects here.
+
+# [Weddle](https://www.weddlegame.com/)
+- [Weddle](https://www.weddlegame.com/) is a daily NFL player guessing game with eight guesses to identify the mystery player. Color-coded clues cover team, division, position, height, age, and jersey number. It now offers Daily and Unlimited play, Classic, Hard, Pro Bowl, and team-specific modes, plus Grids, Scramble, Two Minute Drill, and Film Room spin-offs.
+
 # [Flaggle](https://www.flaggle.net/)
 - [Flaggle](https://www.flaggle.net/) is a daily flag-guessing game inspired by Wordle. Guess a country or territory's flag in as few tries as possible; after each guess, a similarity flag shows which portions of your guess share a colour with the answer, using a reduced palette of ten common colours. There is also a Free Play mode. Made by Duc Vu.
 
@@ -1314,12 +1323,13 @@ Wordga - https://wordga.com
 - https://siwei.io/en/resolve-wordle/
 - https://slate.com/culture/2022/03/wordle-multiple-languages-lemot-termo-chengyu.html
 - https://nypost.com/2022/02/18/8-wordle-spinoffs-to-play-from-subwaydle-to-nerdle/
-- https://nypost.com/2022/04/18/from-foodle-to-framed-wordle-has-some-game-competition-now/
 - https://www.producthunt.com/collections/wordle-like-games
-- https://github.com/idanzur/el-solver Look through this link for more games
 - https://www.reddit.com/r/northernlion/comments/1p27odx/dles_megathread/
 
 ## Sources sorted
 - https://x.com/thunderdle/status/1664149982306349057 Twitter thread for Wordle games
+- https://nypost.com/2022/04/18/from-foodle-to-framed-wordle-has-some-game-competition-now/
+- https://github.com/idanzur/el-solver
+
 
 - [Color Mixing Game](https://paintswirlonline.com/) a free daily subtractive color mixing game powered by a Kubelka-Munk pigment model: drop ten real paint pigments into a ceramic bowl, swirl by hand, and match three daily target colors with CIEDE2000 accuracy scoring, plus Endless mode, 3D Glaze Match, and a Photo-to-Paint Mixing Calculator. Free, no account, works on desktop and mobile. Published on December 19, 2026
