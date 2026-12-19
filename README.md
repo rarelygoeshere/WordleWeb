@@ -1281,3 +1281,5 @@ Wordga - https://wordga.com
 ## Sources sorted
 - https://x.com/thunderdle/status/1664149982306349057 Twitter thread for Wordle games
 
+# [Color Mixing Game](https://paintswirlonline.com/)
+- [Color Mixing Game](https://paintswirlonline.com/) a free daily subtractive color mixing game powered by a Kubelka-Munk pigment model: drop ten real paint pigments into a ceramic bowl, swirl by hand, and match three daily target colors with CIEDE2000 accuracy scoring, plus Endless mode, 3D Glaze Match, and a Photo-to-Paint Mixing Calculator. Free, no account, works on desktop and mobile. Published on December 19, 2026
