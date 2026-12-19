@@ -5,6 +5,13 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [DleCentral](https://dlecentral.com/)
+- [Gumivoo](https://dlecentral.com/play/gumivoo) a daily jelly-slice polyomino puzzle: cut a jelly shape into two pieces and reassemble them into a perfect square without rotating across three daily rounds, plus practice mode. Free in the browser, no sign-up.
+- [Spoilers Ahead](https://dlecentral.com/play/spoilers-ahead) a daily movie plot deduction quiz: random words from a famous film plot unlock step by step and you guess the movie in up to six tries, plus practice mode. Free, no login.
+- [ClueGrid Spies](https://dlecentral.com/play/cluegrid-spies) a daily visual Spymaster clue puzzle: read a one-word clue to pick 2–3 matching visual cards on a 3×3 spy board while avoiding the hidden trap. Free, no account.
+- [Telemoji Daily](https://dlecentral.com/play/telemoji-daily) a daily TV show emoji guessing game: deduce the iconic series from up to six progressive emoji clues plus decade and genre hints, with unlimited practice mode. Free, no login.
+- [CourtCut Daily](https://dlecentral.com/play/courtcut-daily) a daily basketball Keep 4 Cut 4 challenge: pick four legends to keep from an eight-player themed room, hit the GM target, and compare against consensus picks. Free, no sign-up.
+
  
 # [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
 - [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) is a free daily 5-tin Japanese tea kanji reading challenge. Decode real Japanese tea packaging terms — origin prefectures, cultivars, harvest flushes, steaming levels, and Reiwa era dates — on the same daily set for everyone, with a spoiler-free share grid, daily streaks, a 10-tin mastery run, and head-to-head challenge links. Works on mobile and desktop browsers with no login or paywall.
