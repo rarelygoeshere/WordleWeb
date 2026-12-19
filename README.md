@@ -30,6 +30,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Undergroundle](https://www.undergroundle.co.uk/) is a daily London Underground station guessing game by Jamie Clarkson. You have six guesses to identify the station; after each guess, clues show how many stops away it is, whether its zone matches, and its line information. Includes an easy mode with station-name autocomplete, statistics and streaks, and a shareable result grid.
 
 # [Color Mixing Game](https://paintswirlonline.com/)
+- [Color Mixing Game](https://paintswirlonline.com/) a free daily subtractive color mixing game powered by a Kubelka-Munk pigment model: drop ten real paint pigments into a ceramic bowl, swirl by hand, and match three daily target colors with CIEDE2000 accuracy scoring, plus Endless mode, 3D Glaze Match, and a Photo-to-Paint Mixing Calculator. Free, no account, works on desktop and mobile. Published on December 19, 2026
 
 # [DleCentral](https://dlecentral.com/)
 - [Gumivoo](https://dlecentral.com/play/gumivoo) a daily jelly-slice polyomino puzzle: cut a jelly shape into two pieces and reassemble them into a perfect square without rotating across three daily rounds, plus practice mode. Free in the browser, no sign-up.
@@ -1332,4 +1333,3 @@ Wordga - https://wordga.com
 - https://github.com/idanzur/el-solver
 
 
-- [Color Mixing Game](https://paintswirlonline.com/) a free daily subtractive color mixing game powered by a Kubelka-Munk pigment model: drop ten real paint pigments into a ceramic bowl, swirl by hand, and match three daily target colors with CIEDE2000 accuracy scoring, plus Endless mode, 3D Glaze Match, and a Photo-to-Paint Mixing Calculator. Free, no account, works on desktop and mobile. Published on December 19, 2026
