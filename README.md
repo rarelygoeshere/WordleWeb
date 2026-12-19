@@ -1245,6 +1245,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 [Yeardle](https://histordle.com/yeardle/) - Guess the year some historic events happened
 
+# [TimeHuntr](https://timehuntr.com)
+- [TimeHuntr](https://timehuntr.com) Daily year-guessing game: you are shown a real image (a painting, photograph, map, document or building from a museum or archive collection) and guess the year it was made. One shared daily board with a single try, the same for everyone, plus solo packs, party rooms over a room code, 1v1 duels and a ranked ladder. Free in the browser. Published on July 14, 2026
+
 # Games with inconclusive creator attribution
 Wordle Games where any and all information about the creator was unable to be found.
 - [Shople](https://playshople.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=launch) A daily Spotle-style guessing game for brands and companies
