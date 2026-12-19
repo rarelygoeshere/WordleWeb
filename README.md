@@ -545,6 +545,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Luke Lyons](https://github.com/llyons151)
 - [SoulsDoku](https://www.soulsdoku.com) Daily FromSoftware boss guessing games: a 3x3 category grid plus classic-clue, silhouette, lore and arena modes across Dark Souls, Elden Ring, Bloodborne and Sekiro. Published on June 29, 2026
+- [Soulsillion](https://www.soulsillion.com/) A daily rare-answer trivia game for FromSoftware fans: seven prompts about Elden Ring, Dark Souls, Bloodborne and Sekiro bosses, weapons, spells and places, 30 seconds each. Name any correct answer; the fewer players who gave it, the more it scores. Same seven prompts for everyone, reset at midnight UTC, with a free archive and an unlimited mode. Free, no sign-up. Published on December 17, 2026
 
 # [u/die_back](https://www.reddit.com/user/die_back/)
 - [Wormle](https://www.wormle.com/) / [Reddit release post](https://www.reddit.com/r/WebGames/comments/1e2vcn0/wormle_a_daily_word_game_that_combines_elements/) A daily word game combining word association and spacial reasoning. Published on July 14, 2024 
