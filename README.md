@@ -5,6 +5,23 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Flaggle](https://www.flaggle.net/)
+- [Flaggle](https://www.flaggle.net/) is a daily flag-guessing game inspired by Wordle. Guess a country or territory's flag in as few tries as possible; after each guess, a similarity flag shows which portions of your guess share a colour with the answer, using a reduced palette of ten common colours. There is also a Free Play mode. Made by Duc Vu.
+
+# [GridWords](https://gridgames.app/gridwords/)
+- [GridWords](https://gridgames.app/gridwords/) is a daily five-letter word game with six guesses, available in 13 languages, including English, German, Spanish, French, Italian, Polish, Portuguese, Russian, Turkish, and Ukrainian. The German Wordle.at game launched by puzzle maker Philipp Hübner in early 2022 now redirects here.
+
+# [Meduyeket](https://www.haaretz.co.il/riddles/ty-page/meduyeket/index.html)
+- [Meduyeket](https://www.haaretz.co.il/riddles/ty-page/meduyeket/index.html) is a daily Hebrew Wordle created by mathematician and software developer Amir Livne Bar-on. Launched on January 15, 2022, it now lives on Haaretz; guess a five-letter Hebrew word in six tries with green, yellow, and gray letter feedback, plus normal and hard difficulty settings.
+
+# [5 Letters](https://www.haaretz.co.il/riddles/5-letters)
+- [5 Letters](https://www.haaretz.co.il/riddles/5-letters) is Haaretz's newer Hebrew Wordle, developed by Moriz Studio. It offers six daily guesses, statistics and streaks, and a shareable results grid. Free registration is required to keep playing, and previous days' puzzles are limited to subscribers.
+
+# [Undergroundle](https://www.undergroundle.co.uk/)
+- [Undergroundle](https://www.undergroundle.co.uk/) is a daily London Underground station guessing game by Jamie Clarkson. You have six guesses to identify the station; after each guess, clues show how many stops away it is, whether its zone matches, and its line information. Includes an easy mode with station-name autocomplete, statistics and streaks, and a shareable result grid.
+
+# [Color Mixing Game](https://paintswirlonline.com/)
+
 # [DleCentral](https://dlecentral.com/)
 - [Gumivoo](https://dlecentral.com/play/gumivoo) a daily jelly-slice polyomino puzzle: cut a jelly shape into two pieces and reassemble them into a perfect square without rotating across three daily rounds, plus practice mode. Free in the browser, no sign-up.
 - [Spoilers Ahead](https://dlecentral.com/play/spoilers-ahead) a daily movie plot deduction quiz: random words from a famous film plot unlock step by step and you guess the movie in up to six tries, plus practice mode. Free, no login.
@@ -1305,5 +1322,4 @@ Wordga - https://wordga.com
 ## Sources sorted
 - https://x.com/thunderdle/status/1664149982306349057 Twitter thread for Wordle games
 
-# [Color Mixing Game](https://paintswirlonline.com/)
 - [Color Mixing Game](https://paintswirlonline.com/) a free daily subtractive color mixing game powered by a Kubelka-Munk pigment model: drop ten real paint pigments into a ceramic bowl, swirl by hand, and match three daily target colors with CIEDE2000 accuracy scoring, plus Endless mode, 3D Glaze Match, and a Photo-to-Paint Mixing Calculator. Free, no account, works on desktop and mobile. Published on December 19, 2026
