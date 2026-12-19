@@ -13,6 +13,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [CourtCut Daily](https://dlecentral.com/play/courtcut-daily) a daily basketball Keep 4 Cut 4 challenge: pick four legends to keep from an eight-player themed room, hit the GM target, and compare against consensus picks. Free, no sign-up.
 
  
+# [Kpopillion](https://kpopillion.io)
+- [Kpopillion](https://kpopillion.io) A free daily K-pop rarity quiz: name groups, idols and songs across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day, plus Unlimited and Archive modes. No account needed.
+
 # [Blitzillion](https://blitzillion.io/)
 - [Blitzillion](https://blitzillion.io/) a free daily NFL rarity quiz: seven prompts a day (like "Name an NFL player, past or present" or "Name an NFL team"), 25 seconds each. Name any valid answer; obvious ones score 10, rare ones score up to 100. One shared puzzle each day with an archive of past puzzles. Free, ad-supported, no account. Published on December 15, 2026
 
