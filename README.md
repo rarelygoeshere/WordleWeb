@@ -5,9 +5,26 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [DleCentral](https://dlecentral.com/)
+- [Gumivoo](https://dlecentral.com/play/gumivoo) a daily jelly-slice polyomino puzzle: cut a jelly shape into two pieces and reassemble them into a perfect square without rotating across three daily rounds, plus practice mode. Free in the browser, no sign-up.
+- [Spoilers Ahead](https://dlecentral.com/play/spoilers-ahead) a daily movie plot deduction quiz: random words from a famous film plot unlock step by step and you guess the movie in up to six tries, plus practice mode. Free, no login.
+- [ClueGrid Spies](https://dlecentral.com/play/cluegrid-spies) a daily visual Spymaster clue puzzle: read a one-word clue to pick 2–3 matching visual cards on a 3×3 spy board while avoiding the hidden trap. Free, no account.
+- [Telemoji Daily](https://dlecentral.com/play/telemoji-daily) a daily TV show emoji guessing game: deduce the iconic series from up to six progressive emoji clues plus decade and genre hints, with unlimited practice mode. Free, no login.
+- [CourtCut Daily](https://dlecentral.com/play/courtcut-daily) a daily basketball Keep 4 Cut 4 challenge: pick four legends to keep from an eight-player themed room, hit the GM target, and compare against consensus picks. Free, no sign-up.
+
  
 # [Kpopillion](https://kpopillion.io)
 - [Kpopillion](https://kpopillion.io) A free daily K-pop rarity quiz: name groups, idols and songs across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day, plus Unlimited and Archive modes. No account needed.
+
+# [Blitzillion](https://blitzillion.io/)
+- [Blitzillion](https://blitzillion.io/) a free daily NFL rarity quiz: seven prompts a day (like "Name an NFL player, past or present" or "Name an NFL team"), 25 seconds each. Name any valid answer; obvious ones score 10, rare ones score up to 100. One shared puzzle each day with an archive of past puzzles. Free, ad-supported, no account. Published on December 15, 2026
+
+# [Melodillion](https://melodillion.io)
+- [Melodillion](https://melodillion.io) A free daily music quiz: seven prompts like "Name a British rock band" or "Name a song that made the Billboard Hot 100", with 25 seconds each. Any correct answer counts, but rarer picks score more (10 to 100 points each, 700 max). New puzzle every day, plus Unlimited and Archive modes. No account needed.
+
+
+# [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
+- [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) is a free daily 5-tin Japanese tea kanji reading challenge. Decode real Japanese tea packaging terms — origin prefectures, cultivars, harvest flushes, steaming levels, and Reiwa era dates — on the same daily set for everyone, with a spoiler-free share grid, daily streaks, a 10-tin mastery run, and head-to-head challenge links. Works on mobile and desktop browsers with no login or paywall.
 
 # [Brellick — NFL Wordle](https://brellick.com/)
 - [Brellick](https://brellick.com/) is a free daily NFL player mystery. Identify one hidden player in six guesses, starting with a sourced career-story clue and unlocking more specific clues after incorrect guesses. Player-attribute feedback helps narrow the field. One shared puzzle each day, with [past editions](https://brellick.com/archive) available for practice. Works in mobile and desktop browsers; no account or download required.
@@ -273,6 +290,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [golfkrillion.org](https://golfkrillion.org/)
 - [golfkrillion.org](https://golfkrillion.org/) Play seven shots of golf trivia. Each shot travels 100 metres, even on a miss. Can you think of a less obvious answer for a higher score?
+
+# [GymKrillion](https://gymkrillion.org/)
+- [GymKrillion](https://gymkrillion.org/) Answer seven daily gym trivia questions, with 25 seconds for each. Rarer answers earn heavier plates for your final lift. How close can you get to a 700 lb lift?
 
 # [Minellion.net](https://minellion.net/)
 - [Minellion.net](https://minellion.net/) Name a block, item or other answer that fits each of seven Minecraft clues. You have 20 seconds apiece, and your daily score depends on the percentage of other players who gave the same answer. An unofficial fan quiz.
@@ -542,6 +562,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Luke Lyons](https://github.com/llyons151)
 - [SoulsDoku](https://www.soulsdoku.com) Daily FromSoftware boss guessing games: a 3x3 category grid plus classic-clue, silhouette, lore and arena modes across Dark Souls, Elden Ring, Bloodborne and Sekiro. Published on June 29, 2026
+- [Soulsillion](https://www.soulsillion.com/) A daily rare-answer trivia game for FromSoftware fans: seven prompts about Elden Ring, Dark Souls, Bloodborne and Sekiro bosses, weapons, spells and places, 30 seconds each. Name any correct answer; the fewer players who gave it, the more it scores. Same seven prompts for everyone, reset at midnight UTC, with a free archive and an unlimited mode. Free, no sign-up. Published on December 17, 2026
 
 # [u/die_back](https://www.reddit.com/user/die_back/)
 - [Wormle](https://www.wormle.com/) / [Reddit release post](https://www.reddit.com/r/WebGames/comments/1e2vcn0/wormle_a_daily_word_game_that_combines_elements/) A daily word game combining word association and spacial reasoning. Published on July 14, 2024 
