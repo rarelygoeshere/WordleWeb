@@ -1188,6 +1188,8 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 [PopCultured](https://histordle.com/popcultured/) - Guess the year books/movies/songs were released
 
+[Poople](https://poople.io/) - The game where you turn words into poop! New game every day. Can you find the shortest path?
+
 [Pokle](https://poklegame.com/) - Wordle but you have to guess poker board cards
 
 [Primel](https://converged.yt/primel/) - Wordle with Prime Numbers.
