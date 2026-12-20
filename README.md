@@ -160,6 +160,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Earshot](https://earshot.wtf/?utm_source=wordleweb)
 - [Earshot](https://earshot.wtf/?utm_source=wordleweb) a daily sound game: one strange real-world sound a day (an animal, a machine, an instrument, sometimes something from space), the same for everyone. You hear half a second and each guess unlocks more, up to 16 seconds; six guesses to name what made it. Spoiler-free sharing, an archive and an endless mode. Free, no account. Published on November 25, 2026
 
+# [Morse Relay](https://www.blackravenai.com/apps/circuit-quest/morse/relay/?utm_source=wordleweb)
+- [Morse Relay](https://www.blackravenai.com/apps/circuit-quest/morse/relay/?utm_source=wordleweb) is a daily Morse code puzzle. Decode three two-letter messages by ear or read the dots and dashes with the letter key. In the last round all three answers have the same dots and dashes. Only the pause gives it away.
+
 # [hungerillion](https://hungerillion.net/)
 - [hungerillion](https://hungerillion.net/) Seven daily clues about the Hunger Games books and films. Name a valid answer in 25 seconds per clue. Rarer answers score more. The daily round is shared, and Unlimited mode draws from the full question bank.
 
