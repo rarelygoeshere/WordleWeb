@@ -5,6 +5,16 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Woardle](https://www.woardle.com/)
+- [Woardle](https://www.woardle.com/) is a daily Arabic Wordle launched in January 2022 by Habibi Games. Guess a five-letter Arabic word in six tries with a right-to-left interface; free, no account, with a new word each day. It also offers Four Words mode with four boards in ten attempts, and an optional Woardle Plus subscription with an ad-free experience, detailed stats, and a playable archive.
+
+# [Thwordle](https://thwordle.vercel.app/)
+- [Thwordle](https://thwordle.vercel.app/)/[Github](https://github.com/narze/thwordle) A Thai Wordle by narze. Guess the daily five-character Thai word in six tries; the game groups Thai vowels and tone marks with their base consonants, auto-fills middle marks revealed as green or yellow, and offers Kedmanee, Manoonchai, and ก-ฮ keyboard layouts. Includes Daily, Unlimited, and Special modes.
+
+# [Aidan Pine](https://aidanpine.ca/)/[Github](https://github.com/roedoejet)
+- [Not Wordle - Gitksan](https://gitksan-wordle.mothertongues.org/)/[Github](https://github.com/roedoejet/AnyLanguage-Wordle) A Gitksan adaptation of Wordle by linguist Aidan Pine, built with the open-source AnyLanguage-Wordle code. Guess a five-letter Gitksan word in six tries, with words sourced from the UBC Gitksan Dictionary Project. Launched in January 2022
+- [Not Wordle - SENĆOŦEN](https://sencoten-wordle.mothertongues.org/) A SENĆOŦEN Wordle adapted by Aidan Pine and PEPAḴIYE Ashley Cooper. Guess a five-letter word in six tries, with words from the Tim Montler Dictionary and on-screen keyboard support for SENĆOŦEN orthography. Launched in January 2022
+
 # [Crosswordle](https://crosswordle.serializer.ca/)
 - [Crosswordle](https://crosswordle.serializer.ca/) is a daily word puzzle by Robert Flack where two related words cross at exactly one shared letter. Each guess must be two valid dictionary words; green, yellow, and orange clues show where letters belong, with optional hints and hard mode. It supports English, Dutch, French, and Spanish, plus custom puzzles and an archive. The original flackr.github.io/crosswordle/ link redirects here. (This is distinct from the Wordle-grid Crosswordle also listed in this directory.)
 
@@ -762,7 +772,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Ubahndle](https://ubahndle.hangzhi.de/)/[Github](https://github.com/Hnagzhi/subwaydle-berlin) Subwaydle-inspired spinoff for Berlin U-Bahn/S-Bahn routes. Published on May 29, 2022
 
 # [Chee Aun](https://cheeaun.com/)/[Github](https://github.com/cheeaun)/[Twitter](https://x.com/cheeaun)/[Bluesky](https://bsky.app/profile/cheeaun.com)/[Mastodon](https://mastodon.social/@cheeaun)
-- [Chengyu Wordle](https://cheeaun.github.io/chengyu-wordle/)/[Github](https://github.com/cheeaun/chengyu-wordle)/[Twitter release post](https://x.com/cheeaun/status/1486655277516480527)/[Sixth Tone article](https://www.sixthtone.com/news/1009586) Wordle for Chinese idioms, where players fill in blanks using available characters. Published on January 27, 2022
+- [Chengyu Wordle](https://cheeaun.github.io/chengyu-wordle/)/[Github](https://github.com/cheeaun/chengyu-wordle)/[Twitter release post](https://x.com/cheeaun/status/1486655277516480527)/[Sixth Tone article](https://www.sixthtone.com/news/1009586) Wordle for Chinese idioms, using four Chinese character slots instead of five; players fill in blanks using available characters. Published on January 27, 2022
 
 # [Anthony Fu](https://antfu.me/)/[Github](https://github.com/antfu)/[Bluesky](https://bsky.app/profile/antfu.me)/[Twitter](https://x.com/antfu7) and [Inès](https://twitter.com/iiiiiiines_____)
 - [汉兜 (Hàn dōu)](https://handle.antfu.me/)/[Github](https://github.com/antfu/handle)/[Twitter release post](https://x.com/antfu7/status/1487459883037634563) A Chinese version of Wordle where players guess a four-character word using pinyin and pronunciation tones as hints. Published on January 29, 2022
@@ -890,7 +900,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Contexto (contexto.us.com)](https://www.contexto.us.com) Independent daily semantic word game (not affiliated with contexto.me, different daily word): every guess is ranked by closeness in meaning out of 70,000 words. Hints that reveal nearby words rather than the answer, a playable archive of every past puzzle, Unlimited practice, and custom puzzles shared as a link. English, Spanish, Portuguese, French and German, each with its own word list. Free, no login. First puzzle. Published on August 1, 2026
 
 # [Fernando Serboncini](https://fserb.com/)/[Github](https://github.com/fserb)
-- [Termo](https://term.ooo/)/[Wikipedia paeg](https://pt.wikipedia.org/wiki/Term.ooo) Daily Portuguese-language word-guessing game inspired by Wordle.​ Published on January 2022
+- [Termo](https://term.ooo/)/[Wikipedia page](https://pt.wikipedia.org/wiki/Term.ooo) Daily Brazilian Portuguese word-guessing game inspired by Wordle. Published in January 2022
 
 # [u/ThatnewJosh](https://www.reddit.com/user/thatnewjosh/)
 - [Thebossdle](https://thebossdle.playpass.games/a) / [Release Post](https://www.reddit.com/r/BruceSpringsteen/comments/vqwsqq/i_made_a_bruce_springsteen_heardle_thebossdle/) Bruce Springsteen heardle, based on the Beatles game (Beadle.gg)
@@ -1328,7 +1338,6 @@ Wordga - https://wordga.com
 - https://www.numerama.com/politique/1649280-les-clones-de-wordle-risquent-de-disparaitre.html
 - https://github.com/cheeaun/chengyu-wordle#other-similar-attempts Sort these out for Chinese Wordle clones
 - https://siwei.io/en/resolve-wordle/
-- https://slate.com/culture/2022/03/wordle-multiple-languages-lemot-termo-chengyu.html
 - https://www.producthunt.com/collections/wordle-like-games
 - https://www.reddit.com/r/northernlion/comments/1p27odx/dles_megathread/
 
@@ -1337,5 +1346,6 @@ Wordga - https://wordga.com
 - https://nypost.com/2022/04/18/from-foodle-to-framed-wordle-has-some-game-competition-now/
 - https://nypost.com/2022/02/18/8-wordle-spinoffs-to-play-from-subwaydle-to-nerdle/
 - https://github.com/idanzur/el-solver
+- https://slate.com/culture/2022/03/wordle-multiple-languages-lemot-termo-chengyu.html
 
 
