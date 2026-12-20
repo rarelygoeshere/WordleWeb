@@ -321,6 +321,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [GymKrillion](https://gymkrillion.org/)
 - [GymKrillion](https://gymkrillion.org/) Answer seven daily gym trivia questions, with 25 seconds for each. Rarer answers earn heavier plates for your final lift. How close can you get to a 700 lb lift?
 
+# [SiegeKrillion](https://siegekrillion.org/)
+- [SiegeKrillion](https://siegekrillion.org/) is a daily Rainbow Six Siege fan quiz. Name operators, maps and gear across seven timed questions. Less obvious answers take your diver deeper.
+
 # [Minellion.net](https://minellion.net/)
 - [Minellion.net](https://minellion.net/) Name a block, item or other answer that fits each of seven Minecraft clues. You have 20 seconds apiece, and your daily score depends on the percentage of other players who gave the same answer. An unofficial fan quiz.
 
