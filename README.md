@@ -661,13 +661,13 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Musicle](https://musicle.app/atlas)/[Official Twitter](https://x.com/musicleapp)/[Product Hunt](https://www.producthunt.com/products/musicle) Daily music-guessing game where you guess a country by its national anthem. Published on May 16, 2022
 
 # [Nerdlegame](https://x.com/nerdlegame)
-- [Nerdle](https://nerdlegame.com/)/[Wikipedia](https://en.wikipedia.org/wiki/Nerdle) - Wordle-inspired daily math equation guessing game with color-coded feedback. Published on January 2022
+- [Nerdle](https://nerdlegame.com/)/[Wikipedia](https://en.wikipedia.org/wiki/Nerdle) - Wordle-inspired daily math equation guessing game with color-coded feedback. Build a valid equation using addition, subtraction, multiplication, or division on eight tiles in six or fewer guesses; standard order of operations and an equals sign apply. Published on January 2022
 
 # [Niklbird](https://x.com/niklbird)
 - [Flagle](https://flagle.de/)/[Twitter release post](https://x.com/niklbird/status/1521800215673688064) An adaptation to Worldle where players guess flags instead of country borders. Published on May 4, 2022
 
 # [Freddie Meyer](https://www.fmeyer.com/)
-- [Quordle](https://www.merriam-webster.com/games/quordle/)/[Wikipedia](https://en.wikipedia.org/wiki/Quordle) - A simultaneous four-word puzzle challenge with color-coded feedback, similar to Wordle—but with the twist that you must solve four puzzles at once. Published on February 2022
+- [Quordle](https://www.merriam-webster.com/games/quordle/)/[Wikipedia](https://en.wikipedia.org/wiki/Quordle) - A simultaneous four-word puzzle challenge with color-coded feedback, similar to Wordle—but with the twist that you must solve four five-letter puzzles at once in nine total guesses. Includes a practice mode. Published on February 2022
 
 # [Zaratustra](https://zaratustra.itch.io/)
 - [Plusdle](https://zaratustra.itch.io/plusdle) Wordle spinoff where you deduce a hidden sum instead of a word. Published on August 30, 2022
@@ -753,7 +753,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Sunny Ng](https://sunny.ng/)/[Twitter](https://x.com/_blahblahblah)/[Github](https://github.com/blahblahblah-)
 - [Roundle](https://london.subwaydle.com/)/[Github](https://github.com/blahblahblah-/subwaydle-london)/[Twitter release post](https://x.com/_blahblahblah/status/1529114497234964480) Daily London Underground route Wordle puzzle. Published on May 24, 2022
 - [MTRdle](https://hk.subwaydle.com/)/[Github](https://github.com/blahblahblah-/subwaydle-hk)/[Twitter release post](https://x.com/_blahblahblah/status/1525666557564801024) Daily Hong Kong MTR route Wordle puzzle. Published on May 15, 2022
-- [Subwaydle](https://www.subwaydle.com/)/[Github](https://github.com/blahblahblah-/subwaydle)/[Official Automated Stats Twitter](https://x.com/subwaydle)/[Kotaku article](https://kotaku.com/games-like-wordle-subwaydle-nyct-mta-best-routes-1848461481) Daily NYC subway route Wordle puzzle. Published on January 29, 2022
+- [Subwaydle](https://www.subwaydle.com/)/[Github](https://github.com/blahblahblah-/subwaydle)/[Official Automated Stats Twitter](https://x.com/subwaydle)/[Kotaku article](https://kotaku.com/games-like-wordle-subwaydle-nyct-mta-best-routes-1848461481) Daily NYC subway route Wordle puzzle with six guesses to connect two stations via a three-part route using two transfers, choosing from NYC subway lines including the Staten Island Railway and shuttle services. Published on January 29, 2022
 
 # [Madeleine Barowsky](https://github.com/madeleine-b)
 - [MBTAdle](https://www.mbtadle.com/)/[Github](https://github.com/madeleine-b/mbtadle)/[GBH Article](https://www.wgbh.org/news/local/2023-11-30/boston-finally-has-its-own-subwaydle) Subwaydle-inspired spinoff for Boston MBTA routes.​ Published on November 29, 2023
@@ -781,7 +781,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Robert Brignall](https://rbrignall.github.io/)/[Academia Website](https://www.rbrignall.org.uk/)/[Bluesky](https://bsky.app/profile/rbrignall.bsky.social)/[Github](https://github.com/rbrignall)/[Twitter](https://x.com/rbrignall)
 - [Susie](https://susie.rbrignall.org.uk/)/[Github](https://github.com/rbrignall/susie)/[Twitter release post](https://x.com/rbrignall/status/1514692620819251202) A daily word-guessing game blending Wordle and Countdown - solve using consonant/vowel pattern hints. Published on April 15, 2022
 - [Numble](https://rbrignall.github.io/numble/)/[Github](https://github.com/rbrignall/numble)/[Twitter release post](https://x.com/rbrignall/status/1485400347925532678) A mathematically-themed version of Wordle. Published on January 24, 2022
-- [Byrdle](https://www.byrdle.net/)/[Github](https://github.com/rbrignall/open-byrdle)/[Old Github](https://github.com/rbrignall/byrdle)/[Twitter release post](https://x.com/QuireMemes/status/1481205826601771010) Wordle for choral music. Published on January 12, 2022
+- [Byrdle](https://www.byrdle.net/)/[Github](https://github.com/rbrignall/open-byrdle)/[Old Github](https://github.com/rbrignall/byrdle)/[Twitter release post](https://x.com/QuireMemes/status/1481205826601771010) Wordle for choral music, named for 16th-century English composer William Byrd. Answers include Renaissance music terms such as "psalm" and "quire", plus proper nouns, plurals, and musical terms from other languages. Published on January 12, 2022
 
 # [Itamar Shefi](https://www.ishefi.com/)/[Twitter](https://x.com/shefi89)/[Github](https://github.com/ishefi)
 - [Degle](https://degle.ishefi.com/)/[Github](https://github.com/ishefi/degle) Worldle-inspired game where you guess a country's flag. Published on May 16, 2022
@@ -1329,13 +1329,13 @@ Wordga - https://wordga.com
 - https://github.com/cheeaun/chengyu-wordle#other-similar-attempts Sort these out for Chinese Wordle clones
 - https://siwei.io/en/resolve-wordle/
 - https://slate.com/culture/2022/03/wordle-multiple-languages-lemot-termo-chengyu.html
-- https://nypost.com/2022/02/18/8-wordle-spinoffs-to-play-from-subwaydle-to-nerdle/
 - https://www.producthunt.com/collections/wordle-like-games
 - https://www.reddit.com/r/northernlion/comments/1p27odx/dles_megathread/
 
 ## Sources sorted
 - https://x.com/thunderdle/status/1664149982306349057 Twitter thread for Wordle games
 - https://nypost.com/2022/04/18/from-foodle-to-framed-wordle-has-some-game-competition-now/
+- https://nypost.com/2022/02/18/8-wordle-spinoffs-to-play-from-subwaydle-to-nerdle/
 - https://github.com/idanzur/el-solver
 
 
