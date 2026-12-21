@@ -1261,6 +1261,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [TimeHuntr](https://timehuntr.com)
 - [TimeHuntr](https://timehuntr.com) Daily year-guessing game: you are shown a real image (a painting, photograph, map, document or building from a museum or archive collection) and guess the year it was made. One shared daily board with a single try, the same for everyone, plus solo packs, party rooms over a room code, 1v1 duels and a ranked ladder. Free in the browser. Published on July 14, 2026
 
+# [Escapele](https://escapele.com/)
+- [Escapele](https://escapele.com/) A daily escape-room lock instead of a word: one new lock a day, the same for everyone. Each panel shows its rule (codes, ciphers, dials, bolts, lights, pipes, sliding tiles and more), so it is solved by logic in as few moves as possible; results are shared as a spoiler-free emoji grid. Free in the browser in 8 languages, no account; optional paid story episodes. Published on December 20, 2026
+
 # Games with inconclusive creator attribution
 Wordle Games where any and all information about the creator was unable to be found.
 - [Shople](https://playshople.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=launch) A daily Spotle-style guessing game for brands and companies
