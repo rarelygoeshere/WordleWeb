@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
+- [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
+
 # [Woardle](https://www.woardle.com/)
 - [Woardle](https://www.woardle.com/) is a daily Arabic Wordle launched in January 2022 by Habibi Games. Guess a five-letter Arabic word in six tries with a right-to-left interface; free, no account, with a new word each day. It also offers Four Words mode with four boards in ten attempts, and an optional Woardle Plus subscription with an ad-free experience, detailed stats, and a playable archive.
 
