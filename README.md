@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Where Did I Land?](https://esim.feivora.com/en/play/?ref=wordleweb)
+- [Where Did I Land?](https://esim.feivora.com/en/play/?ref=wordleweb) is a free daily travel geography guessing game: a phone has just landed somewhere, and you start with three clues (what the wall sockets look like, the time difference, and what 10GB of mobile data costs there). You get six guesses; each one shows whether 10GB costs more or less at the answer, the time gap, how much the plug types overlap, and the direction and distance to the answer. One puzzle a day for everyone, spoiler-free sharing, practice rounds, no sign-up; also in Chinese and Spanish. Made by Feivora eSIM, a travel eSIM shop (the site also sells eSIMs).
+
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
 
