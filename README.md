@@ -251,6 +251,13 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Docksies](https://dleclub.com/docksies/) - Slide boats aside to clear a path out of five harbors.
 - [Spotsies](https://dleclub.com/spotsies/) - Memorize each table and put the objects back in place.
 - [Parksies](https://dleclub.com/parksies/) - Park a car in five increasingly tight spaces.
+- [Puzzle Pack](https://dleclub.com/pack/) - Play one board from each of seven daily puzzle games for a combined score.
+- [Beesies](https://dleclub.com/beesies/) - Find the shortest route through a meadow of flowers.
+- [Herdsies](https://dleclub.com/herdsies/) - Guide animals into a pen with as few barks as possible.
+- [Mowsies](https://dleclub.com/mowsies/) - Mow the whole lawn in one continuous run with as few turns as possible.
+- [Ditchsies](https://dleclub.com/ditchsies/) - Dig channels from a well to water every crop in as few digs as possible.
+- [Dropsies](https://dleclub.com/dropsies/) - Place pieces on a pegboard to guide five falling balls.
+- [Snipsies](https://dleclub.com/snipsies/) - Fold and cut paper to match a target pattern.
 
 # [Collagedle](https://collagedle.com/)
 - [Collagedle](https://collagedle.com/) - Make a collage for the daily prompt.
