@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Spot the broken program](https://ericfinland.github.io/rattle-llm-eval/)
+- [Spot the broken program](https://ericfinland.github.io/rattle-llm-eval/)/[Github](https://github.com/EricFinland/rattle-llm-eval) is a free daily code-reading puzzle. Players see five short programs, each with a promise about what it does, and decide whether the program keeps it or breaks it. Everyone gets the same five on a given date, with no account needed.
+
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
 
