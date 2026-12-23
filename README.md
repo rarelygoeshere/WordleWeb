@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Melbees Daily Challenge](https://daily.melbees.games/?utm_source=wordleweb&utm_medium=directory)
+- [Melbees Daily Challenge](https://daily.melbees.games/?utm_source=wordleweb&utm_medium=directory) is a daily word puzzle on a honeycomb. Match or discard the letters hidden in the hexes; each number counts the right letters around it, as in Minesweeper. Uncover the secret words, as in Hangman, before your petals run out. A new board every day at 00:00 UTC. Free, no login, in English, Portuguese, Spanish and French.
+
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
 
