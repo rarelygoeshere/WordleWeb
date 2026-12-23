@@ -12,6 +12,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Numble](https://playdlegames.com/play/numble) is a daily four-digit number-guessing game inspired by Wordle and Mastermind. Players have five tries to crack a secret code from 0000 to 9999, with leading zeros and repeated digits allowed, using either a keyboard or an on-screen numeric keypad. It resets daily at 00:00 UTC with no login required, tracks local streaks, and includes an Unlimited Practice mode and spoiler-free friend challenge links.
 
 
+# [Monstillion](https://monstillion.io)
+- [Monstillion](https://monstillion.io) A free daily Pokémon rarity quiz: name Pokémon, moves, trainers, places and games across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day at 00:00 UTC, plus Unlimited and Archive modes. No account needed. Unofficial fan game, not affiliated with Nintendo, Game Freak or The Pokémon Company.
+
 # [Woardle](https://www.woardle.com/)
 - [Woardle](https://www.woardle.com/) is a daily Arabic Wordle launched in January 2022 by Habibi Games. Guess a five-letter Arabic word in six tries with a right-to-left interface; free, no account, with a new word each day. It also offers Four Words mode with four boards in ten attempts, and an optional Woardle Plus subscription with an ad-free experience, detailed stats, and a playable archive.
 
