@@ -57,6 +57,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [CourtCut Daily](https://dlecentral.com/play/courtcut-daily) a daily basketball Keep 4 Cut 4 challenge: pick four legends to keep from an eight-player themed room, hit the GM target, and compare against consensus picks. Free, no sign-up.
 
  
+# [Dramillion](https://dramillion.io/?utm_source=wordleweb&utm_medium=directory)
+- [Dramillion](https://dramillion.io/?utm_source=wordleweb&utm_medium=directory) A free daily K-drama rarity quiz: name dramas, actors, OSTs, writers and directors across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). Same puzzle for everyone each UTC day, plus Unlimited practice and an Archive. No account needed. Independent fan game.
+
 # [Kpopillion](https://kpopillion.io)
 - [Kpopillion](https://kpopillion.io) A free daily K-pop rarity quiz: name groups, idols and songs across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day, plus Unlimited and Archive modes. No account needed.
 
