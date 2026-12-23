@@ -5,6 +5,13 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Dagspellen](https://dagspellen.nl/omtrek?van=wordleweb)
+- [Omtrek](https://dagspellen.nl/omtrek?van=wordleweb) is a daily game in Dutch: guess the municipality in the Netherlands from its outline in six tries. After each guess you see the distance and direction, and there are two hints. Free, no account, with ten practice puzzles.
+- [Tussenstop](https://dagspellen.nl/raad-het-station?van=wordleweb) is a daily game in Dutch: find the missing station on a real Dutch train line in six tries. After each guess you see the distance, the direction and the number of changes by train. Free, no account.
+
+# [34-0](https://34nul.nl/?van=wordleweb)
+- [34-0](https://34nul.nl/?van=wordleweb) is a football game in Dutch with a daily game and unlimited free play: make five picks from 35 years of Dutch football and see if your team can win all 34 matches of the season. Free, no account.
+
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
 
