@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [WordJump](https://wordjump.fun/)
+- [WordJump](https://wordjump.fun/) is a free daily word ladder game: change one letter at a time to climb from a start word to a target word. It offers a new daily puzzle plus unlimited practice, a word ladder solver, and printable worksheets, playable in the browser with no account required.
+
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
 
