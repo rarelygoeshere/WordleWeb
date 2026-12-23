@@ -67,6 +67,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Melodillion](https://melodillion.io) A free daily music quiz: seven prompts like "Name a British rock band" or "Name a song that made the Billboard Hot 100", with 25 seconds each. Any correct answer counts, but rarer picks score more (10 to 100 points each, 700 max). New puzzle every day, plus Unlimited and Archive modes. No account needed.
 
 
+# [Teyvillion](https://teyvillion.io)
+- [Teyvillion](https://teyvillion.io) A free daily Genshin Impact rarity quiz: name characters, weapons, regions and more across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day at 00:00 UTC, plus Unlimited and Archive modes. No account needed. Unofficial fan game, not affiliated with HoYoverse.
+
 # [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
 - [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) is a free daily 5-tin Japanese tea kanji reading challenge. Decode real Japanese tea packaging terms — origin prefectures, cultivars, harvest flushes, steaming levels, and Reiwa era dates — on the same daily set for everyone, with a spoiler-free share grid, daily streaks, a 10-tin mastery run, and head-to-head challenge links. Works on mobile and desktop browsers with no login or paywall.
 
