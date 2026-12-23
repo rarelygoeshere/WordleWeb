@@ -13,7 +13,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 
 # [Monstillion](https://monstillion.io)
-- [Monstillion](https://monstillion.io) A free daily Pokémon rarity quiz: name Pokémon, moves, trainers, places and games across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day at 00:00 UTC, plus Unlimited and Archive modes. No account needed. Unofficial fan game, not affiliated with Nintendo, Game Freak or The Pokémon Company.
+- [Monstillion](https://monstillion.io) A free daily Pokémon rarity quiz: name Pokémon, moves, trainers, places and games across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). Daily set resets at 00:00 UTC, plus Unlimited and Archive modes. No account needed. Unofficial fan game, not affiliated with Nintendo, Game Freak or The Pokémon Company.
 
 # [Woardle](https://www.woardle.com/)
 - [Woardle](https://www.woardle.com/) is a daily Arabic Wordle launched in January 2022 by Habibi Games. Guess a five-letter Arabic word in six tries with a right-to-left interface; free, no account, with a new word each day. It also offers Four Words mode with four boards in ten attempts, and an optional Woardle Plus subscription with an ad-free experience, detailed stats, and a playable archive.
