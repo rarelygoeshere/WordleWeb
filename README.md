@@ -303,6 +303,13 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Dckrillion](https://dckrillion.org/)
 - [Dckrillion](https://dckrillion.org/) Independent fan game. Seven daily DC Universe questions on comics, teams, cities, live action and animation. Type one English answer in 25 seconds. Rarer accepted answers score more. Daily resets at midnight New York time, and Unlimited practice is scored separately. Free, no account.
 
+# Daily quizzes on Islamic culture, Warcraft and SpongeBob
+Each game has seven questions a day. You get 25 seconds to type one answer per question. Less common correct answers score more.
+
+- [MuslimKrillion](https://muslimkrillion.org/) Name a month in the Hijri calendar or a feature of a mosque in this Islamic culture quiz.
+- [WoWKrillion](https://wowkrillion.org/) Which classes can tank? Which bosses appear in Molten Core? A World of Warcraft fan quiz.
+- [SpongeBobKrillion](https://spongebobkrillion.org/) Identify episodes, Bikini Bottom landmarks and Krabby Patty ingredients in this SpongeBob SquarePants fan quiz.
+
 # Games, anime and car trivia
 - [Fortillion](https://fortilliongame.org/) Answer seven Fortnite questions in this fan quiz. Every point lifts your balloon bus ten metres above the island.
 - [Krillion Anime](https://krillionanime.org/) Solve all seven anime clues in this fan quiz to unlock a dated result card. You can replace an unrecognised answer before time runs out.
