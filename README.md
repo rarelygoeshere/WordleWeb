@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [FoodGuessr Unlimited](https://foodguessrunlimited.com/)
+- [FoodGuessr Unlimited](https://foodguessrunlimited.com/) is a free browser-based culinary geography guessing game featuring 181 world dishes across 116 countries. Play unlimited 5-course tasting rounds or the shared daily menu with visual ingredient clues, no login required, and spoiler-free score cards.
+
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
 
