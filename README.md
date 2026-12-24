@@ -458,7 +458,8 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Rap Trivia](https://raptrillion.com/trivia/)
 - [Rap Trivia](https://raptrillion.com/trivia/) Answer eight daily hip-hop questions to make a beat. Each answer shapes one bar. Pick from a list on six questions and type your own answers on bars four and eight. Play the finished track or download it as a WAV file.
 
-# Unofficial puzzle tools
+# # Unofficial puzzle tools
+- [Spelling Bee Answers Today](https://spellingbeeanswerstoday.com/) is a free daily Spelling Bee answers, hints and pangram site with a free solver for the NYT Spelling Bee.
 - [Cliffle Score Planner](https://clifflegame.org/score-planner/) An unofficial calculator for kfudaman’s Cliffle. Enter the ranks you know to see your running total and the lowest and highest scores still possible across seven lists.
 - [Erstwhile Companion](https://erstwhile.cc/tools/) An unofficial planning tool for Erstwhile. Allocate ten chips across the game’s assets, check for duplicate picks and compare a finished run with its benchmark. You enter the figures yourself.
 
