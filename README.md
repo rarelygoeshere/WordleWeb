@@ -183,6 +183,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [BibleKrillion](https://biblekrillion.net/)
 - [BibleKrillion](https://biblekrillion.net/) Seven daily questions from the 66 books of the World English Bible. Type one English answer in 25 seconds. Rarer accepted answers score more. Daily Dive resets at midnight New York time, and Unlimited practice is scored separately. Free, no account.
 
+# Pondercade
+- [Pondercade](https://pondercade.com/) Everyone gets the same seven general knowledge questions each day. You have 25 seconds per question to type an answer. The first accepted answer locks in your score, so it can pay to think twice. On the sample planet question, Earth earns 10 points and Uranus earns 100.
+
 # [Outlier: Unlimited Krillion Game](https://playkrillion.net/)
 - [Outlier](https://playkrillion.net/) Free unlimited Krillion-style rare-answer word game, no daily cap: answer open prompts and score more the rarer your answer is. Free, no login.
 
