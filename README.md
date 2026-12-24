@@ -314,6 +314,8 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Krillion NFL](https://krillionnfl.org/) Check the years in each clue before you name a player, team or coach. In this unofficial NFL quiz, a less obvious answer earns more points and speed earns no bonus.
 - [Scorillion](https://scorillion.org/) Dive ten metres for every point you earn on seven questions about sports ranging from tennis to Formula 1 and soccer.
 - [mlbkrillion.org](https://mlbkrillion.org/) Try the same diving format with a baseball question set. Test your knowledge of pitchers, ballparks and postseason history, then review the accepted answers.
+- [Dimes Game](https://dimesgame.net/) Name a team or player that fits each sports clue. You have 25 seconds per question, and a rarer correct answer scores more.
+- [Closest to the Pin](https://closesttothepin.net/) Estimate two NBA stats, two NFL stats and two MLB stats, then finish with a golf question. Each exact guess earns 100 points, with partial credit for near misses.
 - [Plain Unlimited](https://playplainunlimited.org/) Pick the closest match to a target or type a number. This independent edition draws on NBA records, Studio Ghibli films, Formula 1 and Bundesliga statistics.
 
 # [Kegillion](https://kegillion.org/)
