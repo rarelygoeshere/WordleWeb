@@ -371,6 +371,12 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [GotKrillion](https://gotkrillion.org/)
 - [GotKrillion](https://gotkrillion.org/) A daily Game of Thrones fan quiz. Type one answer to each of seven questions. Rarer correct answers send your raven farther north. Contains spoilers for all eight seasons.
 
+# [WWE Krillion](https://wwekrillion.org/)
+- [WWE Krillion](https://wwekrillion.org/) Answer seven daily pro-wrestling clues in 25 seconds each, covering WWE matchups, Royal Rumble entrants, host cities and title history. Less obvious accepted answers earn deeper dives, with Unlimited practice and Party rooms. An independent fan quiz.
+
+# [Backwards Krillion](https://backwardskrillion.org/)
+- [Backwards Krillion](https://backwardskrillion.org/) Type an everyday answer in 25 seconds across seven daily prompts on food, home, nature, travel and daily objects. Unlike rarity trivia, matching the #1 crowd pick earns 100 points, while obscure valid answers score 10.
+
 # [Pips Hints](https://pipshints.org/)
 - [Pips Hints](https://pipshints.org/) Daily hints and answers for the NYT Pips domino puzzle (Easy, Medium, Hard) with spoiler-free tap-to-reveal, plus Pips Unlimited: free endless domino logic puzzles in the browser. Free, no login.
 
