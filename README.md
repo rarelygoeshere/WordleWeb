@@ -8,6 +8,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
 
+# [CastleMap](https://thecastlemap.com)
+- [Pin the Castle](https://thecastlemap.com/guess/?utm_source=wordleweb) Map game about castles: you see one photograph of a castle, fortress or palace and tap the world map where you think it stands. Each round is scored by distance, up to 5,000 points, from the 500 most famous on Earth. No daily limit: play as many rounds as you like. Free, no login, in eight languages.
+
 # [Numble](https://playdlegames.com/play/numble)
 - [Numble](https://playdlegames.com/play/numble) is a daily four-digit number-guessing game inspired by Wordle and Mastermind. Players have five tries to crack a secret code from 0000 to 9999, with leading zeros and repeated digits allowed, using either a keyboard or an on-screen numeric keypad. It resets daily at 00:00 UTC with no login required, tracks local streaks, and includes an Unlimited Practice mode and spoiler-free friend challenge links.
 
