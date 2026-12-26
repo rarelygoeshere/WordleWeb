@@ -6,7 +6,7 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 # [Otakillion](https://otakillion.io)
-- [Otakillion](https://otakillion.io) A free daily anime and manga rarity quiz: name series, characters, manga, studios and films across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day at 00:00 UTC, plus Unlimited and Archive modes. No account needed.
+- [Otakillion](https://otakillion.io) A free daily anime and manga rarity quiz: name series, characters, manga, studios and films across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). Shared daily quiz plus Unlimited and Archive modes; reviewed sets can repeat. No account needed.
 
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
