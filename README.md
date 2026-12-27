@@ -5,6 +5,8 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Movie Scene Map](https://moviescenemap.com)
+- [Pin the Filming Location](https://moviescenemap.com/guess/?utm_source=wordleweb) Daily map game about filming locations: five films, series, games or anime a day, the same five for everyone, and you click the world map where you think each one was shot (games and anime: where they are set). Each round shows how far off you were; share the emoji grid, or keep going in endless mode. Free, no login, in nine languages.
 
 # [Dagspellen](https://dagspellen.nl/omtrek?van=wordleweb)
 - [Omtrek](https://dagspellen.nl/omtrek?van=wordleweb) is a daily game in Dutch: guess the municipality in the Netherlands from its outline in six tries. After each guess you see the distance and direction, and there are two hints. Free, no account, with ten practice puzzles.
