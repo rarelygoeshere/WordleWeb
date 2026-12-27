@@ -344,6 +344,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [SiegeKrillion](https://siegekrillion.org/)
 - [SiegeKrillion](https://siegekrillion.org/) is a daily Rainbow Six Siege fan quiz. Name operators, maps and gear across seven timed questions. Less obvious answers take your diver deeper.
 
+# [Stanillion](https://stanillion.org/)
+- [Stanillion](https://stanillion.org/) Daily pop culture quiz. Seven questions on songs, idols and screen stars. Read each prompt for 3 seconds, then answer in 25 seconds. Rarer answers score more. Daily resets at midnight New York, and unlimited practice is separate. Free, no account. An independent fan quiz, not affiliated with stanillion.com.
+
 # [Minellion.net](https://minellion.net/)
 - [Minellion.net](https://minellion.net/) Name a block, item or other answer that fits each of seven Minecraft clues. You have 20 seconds apiece, and your daily score depends on the percentage of other players who gave the same answer. An unofficial fan quiz.
 
