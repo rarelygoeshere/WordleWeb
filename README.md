@@ -188,7 +188,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Flight Party](https://pondercade.com/party) lets a group race through seven questions or take turns passing a feather by giving different answers to the same clue.
 
 <details>
-<summary>26 daily quizzes by topic, plus 11 practice games</summary>
+<summary>27 daily quizzes by topic, plus 11 practice games</summary>
 
 Each daily topic has its own questions, streak and leaderboard. The practice games can be played at any time.
 
@@ -196,7 +196,7 @@ Each daily topic has its own questions, streak and leaderboard. The practice gam
 - **Film and fiction** — [Hungerillion](https://pondercade.com/hungerillion), [Marvel Krillion](https://pondercade.com/marvel-krillion), [Harry Potter Krillion](https://pondercade.com/harry-potter-krillion), [Star Wars Krillion](https://pondercade.com/star-wars-krillion), [DC Krillion](https://pondercade.com/dc-krillion), [Disney Krillion](https://pondercade.com/disney-krillion), [Movies Krillion](https://pondercade.com/movies-krillion).
 - **Video games** — [Minecraft Krillion](https://pondercade.com/minecraft-krillion), [Fortnite Krillion](https://pondercade.com/fortnite-krillion), [GD Krillion](https://pondercade.com/gd-krillion).
 - **Geography, history and science** — [Krillion Country](https://pondercade.com/geography-krillion), [Chartered](https://pondercade.com/chartered), [Medical Krillion](https://pondercade.com/medical-krillion).
-- **Words, music and mixed trivia** — [Kegillion](https://pondercade.com/kegillion), [Kabloom](https://pondercade.com/kabloom), [Squillion](https://pondercade.com/squillion), [Music Krillion](https://pondercade.com/music-krillion), [Christmas Krillion](https://pondercade.com/christmas-krillion).
+- **Words, music and mixed trivia** — [Kegillion](https://pondercade.com/kegillion), [Kabloom](https://pondercade.com/kabloom), [Squillion](https://pondercade.com/squillion), [Music Krillion](https://pondercade.com/music-krillion), [Drake Krillion](https://pondercade.com/drake-krillion), [Christmas Krillion](https://pondercade.com/christmas-krillion).
 - **Practice only** — [Unkrillion · Reverse Trivia](https://pondercade.com/unkrillion), [Science · Elements](https://pondercade.com/science-krillion), [Men’s World Cup](https://pondercade.com/world-cup-krillion), [Women’s World Cup](https://pondercade.com/womens-world-cup-krillion), [Premier League](https://pondercade.com/premier-league-krillion), [Champions League & Europa League](https://pondercade.com/champions-league-krillion), [NHL Hockey](https://pondercade.com/nhl-krillion), [Formula 1](https://pondercade.com/f1-krillion), [Grand Slam Tennis](https://pondercade.com/tennis-krillion), [Golf Majors](https://pondercade.com/golf-krillion), [Summer & Winter Olympics](https://pondercade.com/olympics-krillion).
 
 </details>
