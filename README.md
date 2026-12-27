@@ -8,12 +8,44 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Melbees Daily Challenge](https://daily.melbees.games/?utm_source=wordleweb&utm_medium=directory)
 - [Melbees Daily Challenge](https://daily.melbees.games/?utm_source=wordleweb&utm_medium=directory) is a daily word puzzle on a honeycomb. Match or discard the letters hidden in the hexes; each number counts the right letters around it, as in Minesweeper. Uncover the secret words, as in Hangman, before your petals run out. A new board every day at 00:00 UTC. Free, no login, in English, Portuguese, Spanish and French.
 
+# [Bookillion](https://bookillion.io)
+- [Bookillion](https://bookillion.io) A free daily books and reading rarity quiz: 7 prompts (25 seconds each) across authors, books, characters, fantasy/romance series, screen adaptations, and reader life; rarer valid answers score more (10 to 100 points each, 700 max). Resets at 00:00 UTC, with Archive and Unlimited practice modes. No account needed.
+
+# [Otakillion](https://otakillion.io)
+- [Otakillion](https://otakillion.io) A free daily anime and manga rarity quiz: name series, characters, manga, studios and films across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). Shared daily quiz plus Unlimited and Archive modes; reviewed sets can repeat. No account needed.
+
+# [Movie Scene Map](https://moviescenemap.com)
+- [Pin the Filming Location](https://moviescenemap.com/guess/?utm_source=wordleweb) Daily map game about filming locations: five films, series, games or anime a day, the same five for everyone, and you click the world map where you think each one was shot (games and anime: where they are set). Each round shows how far off you were; share the emoji grid, or keep going in endless mode. Free, no login, in nine languages.
+
+# [Dagspellen](https://dagspellen.nl/omtrek?van=wordleweb)
+- [Omtrek](https://dagspellen.nl/omtrek?van=wordleweb) is a daily game in Dutch: guess the municipality in the Netherlands from its outline in six tries. After each guess you see the distance and direction, and there are two hints. Free, no account, with ten practice puzzles.
+- [Tussenstop](https://dagspellen.nl/raad-het-station?van=wordleweb) is a daily game in Dutch: find the missing station on a real Dutch train line in six tries. After each guess you see the distance, the direction and the number of changes by train. Free, no account.
+
+# [34-0](https://34nul.nl/?van=wordleweb)
+- [34-0](https://34nul.nl/?van=wordleweb) is a football game in Dutch with a daily game and unlimited free play: make five picks from 35 years of Dutch football and see if your team can win all 34 matches of the season. Free, no account.
+
+# [Spot the broken program](https://ericfinland.github.io/rattle-llm-eval/)
+- [Spot the broken program](https://ericfinland.github.io/rattle-llm-eval/)/[Github](https://github.com/EricFinland/rattle-llm-eval) is a free daily code-reading puzzle. Players see five short programs, each with a promise about what it does, and decide whether the program keeps it or breaks it. Everyone gets the same five on a given date, with no account needed.
+
+# [WordJump](https://wordjump.fun/)
+- [WordJump](https://wordjump.fun/) is a free daily word ladder game: change one letter at a time to climb from a start word to a target word. It offers a new daily puzzle plus unlimited practice, a word ladder solver, and printable worksheets, playable in the browser with no account required.
+
+# [Where Did I Land?](https://esim.feivora.com/en/play/?ref=wordleweb)
+- [Where Did I Land?](https://esim.feivora.com/en/play/?ref=wordleweb) is a free daily travel geography guessing game: a phone has just landed somewhere, and you start with three clues (what the wall sockets look like, the time difference, and what 10GB of mobile data costs there). You get six guesses; each one shows whether 10GB costs more or less at the answer, the time gap, how much the plug types overlap, and the direction and distance to the answer. One puzzle a day for everyone, spoiler-free sharing, practice rounds, no sign-up; also in Chinese and Spanish. Made by Feivora eSIM, a travel eSIM shop (the site also sells eSIMs).
+
+# [Minellion Games](https://minelliongames.com/)
+- [Minellion Games](https://minelliongames.com/) is a free, ad-free, no-login daily browser trivia game covering 851 verified Minecraft 1.21–26.4 blocks, mobs, items, biomes, enchantments, and structures. Players get seven shared prompts each day at 00:00 UTC (25s per turn), digging deeper toward Bedrock (Y-64) with rarer valid answers, plus a free [Unlimited Mode](https://minelliongames.com/unlimited) and a 5-bot local party mode ([Creeper Party](https://minelliongames.com/creeper-party)). Independent fan project, not affiliated with Mojang AB, Microsoft, HydroMC, or minellion.io.
+
+
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
 
 # [Numble](https://playdlegames.com/play/numble)
 - [Numble](https://playdlegames.com/play/numble) is a daily four-digit number-guessing game inspired by Wordle and Mastermind. Players have five tries to crack a secret code from 0000 to 9999, with leading zeros and repeated digits allowed, using either a keyboard or an on-screen numeric keypad. It resets daily at 00:00 UTC with no login required, tracks local streaks, and includes an Unlimited Practice mode and spoiler-free friend challenge links.
 
+
+# [Monstillion](https://monstillion.io)
+- [Monstillion](https://monstillion.io) A free daily Pokémon rarity quiz: name Pokémon, moves, trainers, places and games across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). Daily set resets at 00:00 UTC, plus Unlimited and Archive modes. No account needed. Unofficial fan game, not affiliated with Nintendo, Game Freak or The Pokémon Company.
 
 # [Woardle](https://www.woardle.com/)
 - [Woardle](https://www.woardle.com/) is a daily Arabic Wordle launched in January 2022 by Habibi Games. Guess a five-letter Arabic word in six tries with a right-to-left interface; free, no account, with a new word each day. It also offers Four Words mode with four boards in ten attempts, and an optional Woardle Plus subscription with an ad-free experience, detailed stats, and a playable archive.
@@ -60,8 +92,14 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [CourtCut Daily](https://dlecentral.com/play/courtcut-daily) a daily basketball Keep 4 Cut 4 challenge: pick four legends to keep from an eight-player themed room, hit the GM target, and compare against consensus picks. Free, no sign-up.
 
  
+# [Dramillion](https://dramillion.io/?utm_source=wordleweb&utm_medium=directory)
+- [Dramillion](https://dramillion.io/?utm_source=wordleweb&utm_medium=directory) A free daily K-drama rarity quiz: name dramas, actors, OSTs, writers and directors across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). Same puzzle for everyone each UTC day, plus Unlimited practice and an Archive. No account needed. Independent fan game.
+
 # [Kpopillion](https://kpopillion.io)
 - [Kpopillion](https://kpopillion.io) A free daily K-pop rarity quiz: name groups, idols and songs across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day, plus Unlimited and Archive modes. No account needed.
+
+# [Swiftillion](https://swiftillion.io/?utm_source=wordleweb&utm_medium=listing&utm_campaign=directories)
+- [Swiftillion](https://swiftillion.io/?utm_source=wordleweb&utm_medium=listing&utm_campaign=directories) A free daily Taylor Swift rarity quiz: seven prompts about songs, albums, collaborators and tour cities, 25 seconds each. Any correct answer counts, but rarer picks score more (10 to 100 points each, 700 max). New puzzle every day, plus Archive and Unlimited practice. No account needed. Unofficial fan game, not affiliated with Taylor Swift.
 
 # [Blitzillion](https://blitzillion.io/)
 - [Blitzillion](https://blitzillion.io/) a free daily NFL rarity quiz: seven prompts a day (like "Name an NFL player, past or present" or "Name an NFL team"), 25 seconds each. Name any valid answer; obvious ones score 10, rare ones score up to 100. One shared puzzle each day with an archive of past puzzles. Free, ad-supported, no account. Published on December 15, 2026
@@ -69,6 +107,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Melodillion](https://melodillion.io)
 - [Melodillion](https://melodillion.io) A free daily music quiz: seven prompts like "Name a British rock band" or "Name a song that made the Billboard Hot 100", with 25 seconds each. Any correct answer counts, but rarer picks score more (10 to 100 points each, 700 max). New puzzle every day, plus Unlimited and Archive modes. No account needed.
 
+
+# [Teyvillion](https://teyvillion.io)
+- [Teyvillion](https://teyvillion.io) A free daily Genshin Impact rarity quiz: name characters, weapons, regions and more across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day at 00:00 UTC, plus Unlimited and Archive modes. No account needed. Unofficial fan game, not affiliated with HoYoverse.
 
 # [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
 - [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) is a free daily 5-tin Japanese tea kanji reading challenge. Decode real Japanese tea packaging terms — origin prefectures, cultivars, harvest flushes, steaming levels, and Reiwa era dates — on the same daily set for everyone, with a spoiler-free share grid, daily streaks, a 10-tin mastery run, and head-to-head challenge links. Works on mobile and desktop browsers with no login or paywall.
@@ -254,6 +295,13 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Docksies](https://dleclub.com/docksies/) - Slide boats aside to clear a path out of five harbors.
 - [Spotsies](https://dleclub.com/spotsies/) - Memorize each table and put the objects back in place.
 - [Parksies](https://dleclub.com/parksies/) - Park a car in five increasingly tight spaces.
+- [Puzzle Pack](https://dleclub.com/pack/) - Play one board from each of seven daily puzzle games for a combined score.
+- [Beesies](https://dleclub.com/beesies/) - Find the shortest route through a meadow of flowers.
+- [Herdsies](https://dleclub.com/herdsies/) - Guide animals into a pen with as few barks as possible.
+- [Mowsies](https://dleclub.com/mowsies/) - Mow the whole lawn in one continuous run with as few turns as possible.
+- [Ditchsies](https://dleclub.com/ditchsies/) - Dig channels from a well to water every crop in as few digs as possible.
+- [Dropsies](https://dleclub.com/dropsies/) - Place pieces on a pegboard to guide five falling balls.
+- [Snipsies](https://dleclub.com/snipsies/) - Fold and cut paper to match a target pattern.
 
 # [Collagedle](https://collagedle.com/)
 - [Collagedle](https://collagedle.com/) - Make a collage for the daily prompt.
@@ -306,6 +354,13 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Dckrillion](https://dckrillion.org/)
 - [Dckrillion](https://dckrillion.org/) Independent fan game. Seven daily DC Universe questions on comics, teams, cities, live action and animation. Type one English answer in 25 seconds. Rarer accepted answers score more. Daily resets at midnight New York time, and Unlimited practice is scored separately. Free, no account.
 
+# Daily quizzes on Islamic culture, Warcraft and SpongeBob
+Each game has seven questions a day. You get 25 seconds to type one answer per question. Less common correct answers score more.
+
+- [MuslimKrillion](https://muslimkrillion.org/) Name a month in the Hijri calendar or a feature of a mosque in this Islamic culture quiz.
+- [WoWKrillion](https://wowkrillion.org/) Which classes can tank? Which bosses appear in Molten Core? A World of Warcraft fan quiz.
+- [SpongeBobKrillion](https://spongebobkrillion.org/) Identify episodes, Bikini Bottom landmarks and Krabby Patty ingredients in this SpongeBob SquarePants fan quiz.
+
 # Games, anime and car trivia
 - [Fortillion](https://fortilliongame.org/) Answer seven Fortnite questions in this fan quiz. Every point lifts your balloon bus ten metres above the island.
 - [Krillion Anime](https://krillionanime.org/) Solve all seven anime clues in this fan quiz to unlock a dated result card. You can replace an unrecognised answer before time runs out.
@@ -346,6 +401,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [SiegeKrillion](https://siegekrillion.org/)
 - [SiegeKrillion](https://siegekrillion.org/) is a daily Rainbow Six Siege fan quiz. Name operators, maps and gear across seven timed questions. Less obvious answers take your diver deeper.
+
+# [Stanillion](https://stanillion.org/)
+- [Stanillion](https://stanillion.org/) Daily pop culture quiz. Seven questions on songs, idols and screen stars. Read each prompt for 3 seconds, then answer in 25 seconds. Rarer answers score more. Daily resets at midnight New York, and unlimited practice is separate. Free, no account. An independent fan quiz, not affiliated with stanillion.com.
 
 # [Minellion.net](https://minellion.net/)
 - [Minellion.net](https://minellion.net/) Name a block, item or other answer that fits each of seven Minecraft clues. You have 20 seconds apiece, and your daily score depends on the percentage of other players who gave the same answer. An unofficial fan quiz.
@@ -616,6 +674,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Luke Lyons](https://github.com/llyons151)
 - [SoulsDoku](https://www.soulsdoku.com) Daily FromSoftware boss guessing games: a 3x3 category grid plus classic-clue, silhouette, lore and arena modes across Dark Souls, Elden Ring, Bloodborne and Sekiro. Published on June 29, 2026
 - [Soulsillion](https://www.soulsillion.com/) A daily rare-answer trivia game for FromSoftware fans: seven prompts about Elden Ring, Dark Souls, Bloodborne and Sekiro bosses, weapons, spells and places, 30 seconds each. Name any correct answer; the fewer players who gave it, the more it scores. Same seven prompts for everyone, reset at midnight UTC, with a free archive and an unlimited mode. Free, no sign-up. Published on December 17, 2026
+- [Rivallion](https://www.rivallion.com/) A daily rare-answer trivia game for Marvel Rivals players: seven prompts about heroes, costumes, abilities and maps, 25 seconds each, answers typed from memory. The rarer your correct answer, the more it scores, and a top-tier answer earns that hero's Lord icon. Same seven prompts for everyone, with a free archive and an unlimited mode. Free, no sign-up. Published on December 21, 2026
 
 # [u/die_back](https://www.reddit.com/user/die_back/)
 - [Wormle](https://www.wormle.com/) / [Reddit release post](https://www.reddit.com/r/WebGames/comments/1e2vcn0/wormle_a_daily_word_game_that_combines_elements/) A daily word game combining word association and spacial reasoning. Published on July 14, 2024 
