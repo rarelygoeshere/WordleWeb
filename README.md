@@ -5,6 +5,8 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Melbees Daily Challenge](https://daily.melbees.games/?utm_source=wordleweb&utm_medium=directory)
+- [Melbees Daily Challenge](https://daily.melbees.games/?utm_source=wordleweb&utm_medium=directory) is a daily word puzzle on a honeycomb. Match or discard the letters hidden in the hexes; each number counts the right letters around it, as in Minesweeper. Uncover the secret words, as in Hangman, before your petals run out. A new board every day at 00:00 UTC. Free, no login, in English, Portuguese, Spanish and French.
 
 # [Bookillion](https://bookillion.io)
 - [Bookillion](https://bookillion.io) A free daily books and reading rarity quiz: 7 prompts (25 seconds each) across authors, books, characters, fantasy/romance series, screen adaptations, and reader life; rarer valid answers score more (10 to 100 points each, 700 max). Resets at 00:00 UTC, with Archive and Unlimited practice modes. No account needed.
@@ -33,6 +35,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Minellion Games](https://minelliongames.com/)
 - [Minellion Games](https://minelliongames.com/) is a free, ad-free, no-login daily browser trivia game covering 851 verified Minecraft 1.21–26.4 blocks, mobs, items, biomes, enchantments, and structures. Players get seven shared prompts each day at 00:00 UTC (25s per turn), digging deeper toward Bedrock (Y-64) with rarer valid answers, plus a free [Unlimited Mode](https://minelliongames.com/unlimited) and a 5-bot local party mode ([Creeper Party](https://minelliongames.com/creeper-party)). Independent fan project, not affiliated with Mojang AB, Microsoft, HydroMC, or minellion.io.
+
 
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
