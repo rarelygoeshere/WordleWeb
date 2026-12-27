@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Otakillion](https://otakillion.io)
+- [Otakillion](https://otakillion.io) A free daily anime and manga rarity quiz: name series, characters, manga, studios and films across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). Shared daily quiz plus Unlimited and Archive modes; reviewed sets can repeat. No account needed.
+
 # [Movie Scene Map](https://moviescenemap.com)
 - [Pin the Filming Location](https://moviescenemap.com/guess/?utm_source=wordleweb) Daily map game about filming locations: five films, series, games or anime a day, the same five for everyone, and you click the world map where you think each one was shot (games and anime: where they are set). Each round shows how far off you were; share the emoji grid, or keep going in endless mode. Free, no login, in nine languages.
 
