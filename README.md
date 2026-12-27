@@ -5,6 +5,10 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+
+# [Bookillion](https://bookillion.io)
+- [Bookillion](https://bookillion.io) A free daily books and reading rarity quiz: 7 prompts (25 seconds each) across authors, books, characters, fantasy/romance series, screen adaptations, and reader life; rarer valid answers score more (10 to 100 points each, 700 max). Resets at 00:00 UTC, with Archive and Unlimited practice modes. No account needed.
+
 # [Otakillion](https://otakillion.io)
 - [Otakillion](https://otakillion.io) A free daily anime and manga rarity quiz: name series, characters, manga, studios and films across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). Shared daily quiz plus Unlimited and Archive modes; reviewed sets can repeat. No account needed.
 
