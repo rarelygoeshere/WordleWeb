@@ -5,6 +5,10 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+
+# [Spot the broken program](https://ericfinland.github.io/rattle-llm-eval/)
+- [Spot the broken program](https://ericfinland.github.io/rattle-llm-eval/)/[Github](https://github.com/EricFinland/rattle-llm-eval) is a free daily code-reading puzzle. Players see five short programs, each with a promise about what it does, and decide whether the program keeps it or breaks it. Everyone gets the same five on a given date, with no account needed.
+
 # [WordJump](https://wordjump.fun/)
 - [WordJump](https://wordjump.fun/) is a free daily word ladder game: change one letter at a time to climb from a start word to a target word. It offers a new daily puzzle plus unlimited practice, a word ladder solver, and printable worksheets, playable in the browser with no account required.
 
