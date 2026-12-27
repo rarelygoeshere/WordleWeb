@@ -8,6 +8,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Where Did I Land?](https://esim.feivora.com/en/play/?ref=wordleweb)
 - [Where Did I Land?](https://esim.feivora.com/en/play/?ref=wordleweb) is a free daily travel geography guessing game: a phone has just landed somewhere, and you start with three clues (what the wall sockets look like, the time difference, and what 10GB of mobile data costs there). You get six guesses; each one shows whether 10GB costs more or less at the answer, the time gap, how much the plug types overlap, and the direction and distance to the answer. One puzzle a day for everyone, spoiler-free sharing, practice rounds, no sign-up; also in Chinese and Spanish. Made by Feivora eSIM, a travel eSIM shop (the site also sells eSIMs).
 
+# [Minellion Games](https://minelliongames.com/)
+- [Minellion Games](https://minelliongames.com/) is a free, ad-free, no-login daily browser trivia game covering 851 verified Minecraft 1.21–26.4 blocks, mobs, items, biomes, enchantments, and structures. Players get seven shared prompts each day at 00:00 UTC (25s per turn), digging deeper toward Bedrock (Y-64) with rarer valid answers, plus a free [Unlimited Mode](https://minelliongames.com/unlimited) and a 5-bot local party mode ([Creeper Party](https://minelliongames.com/creeper-party)). Independent fan project, not affiliated with Mojang AB, Microsoft, HydroMC, or minellion.io.
+
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
 
@@ -347,6 +350,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [SiegeKrillion](https://siegekrillion.org/)
 - [SiegeKrillion](https://siegekrillion.org/) is a daily Rainbow Six Siege fan quiz. Name operators, maps and gear across seven timed questions. Less obvious answers take your diver deeper.
 
+# [Stanillion](https://stanillion.org/)
+- [Stanillion](https://stanillion.org/) Daily pop culture quiz. Seven questions on songs, idols and screen stars. Read each prompt for 3 seconds, then answer in 25 seconds. Rarer answers score more. Daily resets at midnight New York, and unlimited practice is separate. Free, no account. An independent fan quiz, not affiliated with stanillion.com.
+
 # [Minellion.net](https://minellion.net/)
 - [Minellion.net](https://minellion.net/) Name a block, item or other answer that fits each of seven Minecraft clues. You have 20 seconds apiece, and your daily score depends on the percentage of other players who gave the same answer. An unofficial fan quiz.
 
@@ -616,6 +622,7 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Luke Lyons](https://github.com/llyons151)
 - [SoulsDoku](https://www.soulsdoku.com) Daily FromSoftware boss guessing games: a 3x3 category grid plus classic-clue, silhouette, lore and arena modes across Dark Souls, Elden Ring, Bloodborne and Sekiro. Published on June 29, 2026
 - [Soulsillion](https://www.soulsillion.com/) A daily rare-answer trivia game for FromSoftware fans: seven prompts about Elden Ring, Dark Souls, Bloodborne and Sekiro bosses, weapons, spells and places, 30 seconds each. Name any correct answer; the fewer players who gave it, the more it scores. Same seven prompts for everyone, reset at midnight UTC, with a free archive and an unlimited mode. Free, no sign-up. Published on December 17, 2026
+- [Rivallion](https://www.rivallion.com/) A daily rare-answer trivia game for Marvel Rivals players: seven prompts about heroes, costumes, abilities and maps, 25 seconds each, answers typed from memory. The rarer your correct answer, the more it scores, and a top-tier answer earns that hero's Lord icon. Same seven prompts for everyone, with a free archive and an unlimited mode. Free, no sign-up. Published on December 21, 2026
 
 # [u/die_back](https://www.reddit.com/user/die_back/)
 - [Wormle](https://www.wormle.com/) / [Reddit release post](https://www.reddit.com/r/WebGames/comments/1e2vcn0/wormle_a_daily_word_game_that_combines_elements/) A daily word game combining word association and spacial reasoning. Published on July 14, 2024 
