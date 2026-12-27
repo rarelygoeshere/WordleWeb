@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [WordJump](https://wordjump.fun/)
+- [WordJump](https://wordjump.fun/) is a free daily word ladder game: change one letter at a time to climb from a start word to a target word. It offers a new daily puzzle plus unlimited practice, a word ladder solver, and printable worksheets, playable in the browser with no account required.
+
 # [Where Did I Land?](https://esim.feivora.com/en/play/?ref=wordleweb)
 - [Where Did I Land?](https://esim.feivora.com/en/play/?ref=wordleweb) is a free daily travel geography guessing game: a phone has just landed somewhere, and you start with three clues (what the wall sockets look like, the time difference, and what 10GB of mobile data costs there). You get six guesses; each one shows whether 10GB costs more or less at the answer, the time gap, how much the plug types overlap, and the direction and distance to the answer. One puzzle a day for everyone, spoiler-free sharing, practice rounds, no sign-up; also in Chinese and Spanish. Made by Feivora eSIM, a travel eSIM shop (the site also sells eSIMs).
 
