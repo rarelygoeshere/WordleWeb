@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Rungaroo](https://www.rungaroo.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission)
+- [Rungaroo](https://www.rungaroo.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission) is a free daily word ladder you play in the browser. Each day brings a four-letter and a five-letter ladder: change one letter at a time to get from the start word to the target, and every step must be a real word.
+
 # [Melbees Daily Challenge](https://daily.melbees.games/?utm_source=wordleweb&utm_medium=directory)
 - [Melbees Daily Challenge](https://daily.melbees.games/?utm_source=wordleweb&utm_medium=directory) is a daily word puzzle on a honeycomb. Match or discard the letters hidden in the hexes; each number counts the right letters around it, as in Minesweeper. Uncover the secret words, as in Hangman, before your petals run out. A new board every day at 00:00 UTC. Free, no login, in English, Portuguese, Spanish and French.
 
