@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [TrioNine](https://trionine.day/)
+- [TrioNine](https://trionine.day/) is a free daily English word puzzle where players sort nine words into three connected groups of three. It offers 100 original boards with hints and explanations, unlimited practice across difficulty levels, and six interactive tutorials. No login is required.
+
 # [Melbees Daily Challenge](https://daily.melbees.games/?utm_source=wordleweb&utm_medium=directory)
 - [Melbees Daily Challenge](https://daily.melbees.games/?utm_source=wordleweb&utm_medium=directory) is a daily word puzzle on a honeycomb. Match or discard the letters hidden in the hexes; each number counts the right letters around it, as in Minesweeper. Uncover the secret words, as in Hangman, before your petals run out. A new board every day at 00:00 UTC. Free, no login, in English, Portuguese, Spanish and French.
 
@@ -35,7 +38,6 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Minellion Games](https://minelliongames.com/)
 - [Minellion Games](https://minelliongames.com/) is a free, ad-free, no-login daily browser trivia game covering 851 verified Minecraft 1.21–26.4 blocks, mobs, items, biomes, enchantments, and structures. Players get seven shared prompts each day at 00:00 UTC (25s per turn), digging deeper toward Bedrock (Y-64) with rarer valid answers, plus a free [Unlimited Mode](https://minelliongames.com/unlimited) and a 5-bot local party mode ([Creeper Party](https://minelliongames.com/creeper-party)). Independent fan project, not affiliated with Mojang AB, Microsoft, HydroMC, or minellion.io.
-
 
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
