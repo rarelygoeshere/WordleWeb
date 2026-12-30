@@ -5,6 +5,12 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Spanzo](https://spanzo.app/)
+- [Spanzo](https://spanzo.app/) is a free daily guessing game about numbers. Each round asks a question with a number for an answer, and you place the mystery item on a scale between two things you already know. Five rounds a day, no login required.
+
+# [Chainspark Daily](https://shabsand.github.io/chainspark/play/)
+- [Chainspark Daily](https://shabsand.github.io/chainspark/play/) is a free daily chain-reaction puzzle. One tap fires a spark along a tile's arrow, and every tile it hits fires in turn; clear the whole board in as few taps as you can. One board a day in the browser, no login required.
+
 # [FoodGuessr Unlimited](https://foodguessrunlimited.com/)
 - [FoodGuessr Unlimited](https://foodguessrunlimited.com/) is a free browser-based culinary geography guessing game featuring 181 world dishes across 116 countries. Play unlimited 5-course tasting rounds or the shared daily menu with visual ingredient clues, no login required, and spoiler-free score cards.
 
