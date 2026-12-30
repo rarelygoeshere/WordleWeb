@@ -5,6 +5,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [FoodGuessr Unlimited](https://foodguessrunlimited.com/)
+- [FoodGuessr Unlimited](https://foodguessrunlimited.com/) is a free browser-based culinary geography guessing game featuring 181 world dishes across 116 countries. Play unlimited 5-course tasting rounds or the shared daily menu with visual ingredient clues, no login required, and spoiler-free score cards.
+
 # [TrioNine](https://trionine.day/)
 - [TrioNine](https://trionine.day/) is a free daily English word puzzle where players sort nine words into three connected groups of three. It offers 100 original boards with hints and explanations, unlimited practice across difficulty levels, and six interactive tutorials. No login is required.
 
