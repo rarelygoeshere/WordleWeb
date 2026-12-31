@@ -3,6 +3,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Deduce](https://deduce.studio/)
+- [Deduce](https://deduce.studio/daily) is a free daily murder mystery on a logic grid. Read the clues, cross off suspects, rooms and weapons, then make one accusation. Four cases a day from easy to hard; from the second level on, a suspect may be lying. One answer per case, no guessing. The first three levels need no login, the hardest is earned on a free account. Playable in nine languages.
+
 # [Spanzo](https://spanzo.app/)
 - [Spanzo](https://spanzo.app/) is a free daily guessing game about numbers. Each round asks a question with a number for an answer, and you place the mystery item on a scale between two things you already know. Five rounds a day, no login required.
 
