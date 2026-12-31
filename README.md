@@ -390,6 +390,7 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 
 # Games, anime and car trivia
 - [Fortillion](https://fortilliongame.org/) Answer seven Fortnite questions in this fan quiz. Every point lifts your balloon bus ten metres above the island.
+- [Rocket League Krillion](https://rocketleaguekrillion.org/) Name cars, arenas and items in this unofficial Rocket League quiz. Each correct answer on the seven daily prompts lifts your bird 1,000 metres.
 - [Krillion Anime](https://krillionanime.org/) Solve all seven anime clues in this fan quiz to unlock a dated result card. You can replace an unrecognised answer before time runs out.
 - [Krillion GTA](https://krilliongta.org/) Each correct answer in this Grand Theft Auto fan quiz moves the car one stage. Get all seven right to reach the garage and earn a golden key.
 - [Krillion Car](https://krillioncar.org/) Name a model, make or motoring term to drive a pixel truck around a seven-kilometre waterfront circuit.
@@ -415,6 +416,9 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 
 # [Bookkrillion.org](https://bookkrillion.org/)
 - [Bookkrillion.org](https://bookkrillion.org/) Pick one of six literary clues and type an answer in 25 seconds. After seven questions, check the answer key to see which other books, authors and characters would have earned you pages.
+
+# [Yinzillion](https://yinzillion.org/)
+- [Yinzillion](https://yinzillion.org/) How well do you know Pittsburgh? Type one answer in 25 seconds for each of seven daily clues about neighborhoods, transit, food and local sayings. Rarer answers earn more points.
 
 # [Moon Juego](https://moonjuego.org/)
 - [Moon Juego](https://moonjuego.org/) Answer seven questions about Spanish culture to launch a rocket. Less obvious answers carry it higher. Play in six languages or revisit a mission in the archive.
