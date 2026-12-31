@@ -3,6 +3,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Rungaroo](https://www.rungaroo.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission)
+- [Rungaroo](https://www.rungaroo.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission) is a free daily word ladder you play in the browser. Each day brings a four-letter and a five-letter ladder: change one letter at a time to get from the start word to the target, and every step must be a real word.
+
 # [On the Spot](https://onthespotgame.com/?ref=wordleweb)
 - [On the Spot](https://onthespotgame.com/?ref=wordleweb) is a free daily trivia game: five questions a day, easiest to hardest, the same five for everyone. Type your answer within thirty seconds - small typos are fine. Spoiler-free share results, streaks, a free archive of past puzzles and themed rounds (geography, history, music, science, sports, movies and more). No sign-up. Published on December 21, 2026
 
