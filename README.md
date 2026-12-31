@@ -3,6 +3,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Skillion](https://skillion.io/?utm_source=wordleweb&utm_medium=directory)
+- [Skillion](https://skillion.io/?utm_source=wordleweb&utm_medium=directory) A free daily sports rarity quiz: seven prompts, 25 seconds each, with rarer valid answers worth 10 to 100 points. Play the shared daily set, past days or Unlimited practice without an account. Reviewed sets can repeat.
+
 # [Deduce](https://deduce.studio/)
 - [Deduce](https://deduce.studio/daily) is a free daily murder mystery on a logic grid. Read the clues, cross off suspects, rooms and weapons, then make one accusation. Four cases a day from easy to hard; from the second level on, a suspect may be lying. One answer per case, no guessing. The first three levels need no login, the hardest is earned on a free account. Playable in nine languages.
 
