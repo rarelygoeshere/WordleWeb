@@ -444,6 +444,10 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 # [MEDRARE](https://medraregame.org/)
 - [MEDRARE](https://medraregame.org/) Try seven questions about anatomy, physiology and nutrition. Each gives you 30 seconds to type an answer. Check the source after a question to see why an answer fits.
 
+# [Humanome](https://humanome.co/anatomy-games?utm_source=wordleweb&utm_medium=directory)
+- [Rarest Part](https://humanome.co/rarest-part?utm_source=wordleweb&utm_medium=directory) A free daily anatomy quiz: seven prompts such as "Name a bone of the wrist", each with many right answers. The rarer your right answer, the more it scores (700 max), and after each question every right answer lights up on a 3D body. Same seven for everyone each day, plus extra games by topic (bones, muscles, vessels, nerves, organs). No account needed.
+- [Humanome Daily](https://humanome.co/daily?utm_source=wordleweb&utm_medium=directory) One hidden part of the human body a day: name the bone, muscle or organ from its shape in 3D. Every guess lights up on the body and says how far off you are and in which direction. No account needed.
+
 # [Krillion Country](https://krillioncountry.org/)
 - [Krillion Country](https://krillioncountry.org/) Name a country that fits a clue about geography or spelling. A less common correct answer takes your plane higher. See how far you can climb in seven rounds.
 
