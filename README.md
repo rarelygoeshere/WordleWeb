@@ -551,6 +551,9 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 # [Water Duel](https://webgamesdaily.com/water-duel)
 - [Water Duel](https://webgamesdaily.com/water-duel) Hold to pour, then decide when to stop after a curtain hides the water. The daily challenge rotates the order of three glass shapes. Your best fill counts, and a spill scores zero for that glass.
 
+# [Hoof Trimming](https://webgamesdaily.com/hoof-trimming)
+- [Hoof Trimming](https://webgamesdaily.com/hoof-trimming) Everyone gets the same hoof at midnight UTC. Pick out the mud, trim the rim, file it smooth and fit the horseshoe. You get up to three timed attempts per day in this browser. Your best score counts. Unlimited mode lets you practice without the clock.
+
 # [Rap Trivia](https://raptrillion.com/trivia/)
 - [Rap Trivia](https://raptrillion.com/trivia/) Answer eight daily hip-hop questions to make a beat. Each answer shapes one bar. Pick from a list on six questions and type your own answers on bars four and eight. Play the finished track or download it as a WAV file.
 
