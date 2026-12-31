@@ -1,7 +1,5 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-
-
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
@@ -10,6 +8,12 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Chainspark Daily](https://shabsand.github.io/chainspark/play/)
 - [Chainspark Daily](https://shabsand.github.io/chainspark/play/) is a free daily chain-reaction puzzle. One tap fires a spark along a tile's arrow, and every tile it hits fires in turn; clear the whole board in as few taps as you can. One board a day in the browser, no login required.
+
+# [Rungaroo](https://www.rungaroo.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission)
+- [Rungaroo](https://www.rungaroo.com/?utm_source=wordleweb&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission) is a free daily word ladder you play in the browser. Each day brings a four-letter and a five-letter ladder: change one letter at a time to get from the start word to the target, and every step must be a real word.
+
+# [On the Spot](https://onthespotgame.com/?ref=wordleweb)
+- [On the Spot](https://onthespotgame.com/?ref=wordleweb) is a free daily trivia game: five questions a day, easiest to hardest, the same five for everyone. Type your answer within thirty seconds - small typos are fine. Spoiler-free share results, streaks, a free archive of past puzzles and themed rounds (geography, history, music, science, sports, movies and more). No sign-up. Published on December 21, 2026
 
 # [FoodGuessr Unlimited](https://foodguessrunlimited.com/)
 - [FoodGuessr Unlimited](https://foodguessrunlimited.com/) is a free browser-based culinary geography guessing game featuring 181 world dishes across 116 countries. Play unlimited 5-course tasting rounds or the shared daily menu with visual ingredient clues, no login required, and spoiler-free score cards.
@@ -44,6 +48,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Where Did I Land?](https://esim.feivora.com/en/play/?ref=wordleweb)
 - [Where Did I Land?](https://esim.feivora.com/en/play/?ref=wordleweb) is a free daily travel geography guessing game: a phone has just landed somewhere, and you start with three clues (what the wall sockets look like, the time difference, and what 10GB of mobile data costs there). You get six guesses; each one shows whether 10GB costs more or less at the answer, the time gap, how much the plug types overlap, and the direction and distance to the answer. One puzzle a day for everyone, spoiler-free sharing, practice rounds, no sign-up; also in Chinese and Spanish. Made by Feivora eSIM, a travel eSIM shop (the site also sells eSIMs).
+
+# [Color Matching Game](https://colormatchinggame.io/)
+- [Color Matching Game](https://colormatchinggame.io/) is a free, ad-free, no-login browser color-mixing puzzle built on a 10-band Kubelka-Munk subtractive pigment model where blue and yellow blend into real green instead of RGB grey. Mix six paint tubes to match daily swatches, experiment in the open [Paint Mixing Game](https://colormatchinggame.io/paint-mixing-game) sandbox with a reverse Hex-to-paint solver, or practice an 8-round RYB harmony sprint on [Color Theory](https://colormatchinggame.io/color-theory).
 
 # [Minellion Games](https://minelliongames.com/)
 - [Minellion Games](https://minelliongames.com/) is a free, ad-free, no-login daily browser trivia game covering 851 verified Minecraft 1.21–26.4 blocks, mobs, items, biomes, enchantments, and structures. Players get seven shared prompts each day at 00:00 UTC (25s per turn), digging deeper toward Bedrock (Y-64) with rarer valid answers, plus a free [Unlimited Mode](https://minelliongames.com/unlimited) and a 5-bot local party mode ([Creeper Party](https://minelliongames.com/creeper-party)). Independent fan project, not affiliated with Mojang AB, Microsoft, HydroMC, or minellion.io.
@@ -395,6 +402,7 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 
 # Games, anime and car trivia
 - [Fortillion](https://fortilliongame.org/) Answer seven Fortnite questions in this fan quiz. Every point lifts your balloon bus ten metres above the island.
+- [Rocket League Krillion](https://rocketleaguekrillion.org/) Name cars, arenas and items in this unofficial Rocket League quiz. Each correct answer on the seven daily prompts lifts your bird 1,000 metres.
 - [Krillion Anime](https://krillionanime.org/) Solve all seven anime clues in this fan quiz to unlock a dated result card. You can replace an unrecognised answer before time runs out.
 - [Krillion GTA](https://krilliongta.org/) Each correct answer in this Grand Theft Auto fan quiz moves the car one stage. Get all seven right to reach the garage and earn a golden key.
 - [Krillion Car](https://krillioncar.org/) Name a model, make or motoring term to drive a pixel truck around a seven-kilometre waterfront circuit.
@@ -421,6 +429,9 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 # [Bookkrillion.org](https://bookkrillion.org/)
 - [Bookkrillion.org](https://bookkrillion.org/) Pick one of six literary clues and type an answer in 25 seconds. After seven questions, check the answer key to see which other books, authors and characters would have earned you pages.
 
+# [Yinzillion](https://yinzillion.org/)
+- [Yinzillion](https://yinzillion.org/) How well do you know Pittsburgh? Type one answer in 25 seconds for each of seven daily clues about neighborhoods, transit, food and local sayings. Rarer answers earn more points.
+
 # [Moon Juego](https://moonjuego.org/)
 - [Moon Juego](https://moonjuego.org/) Answer seven questions about Spanish culture to launch a rocket. Less obvious answers carry it higher. Play in six languages or revisit a mission in the archive.
 
@@ -444,6 +455,10 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 
 # [MEDRARE](https://medraregame.org/)
 - [MEDRARE](https://medraregame.org/) Try seven questions about anatomy, physiology and nutrition. Each gives you 30 seconds to type an answer. Check the source after a question to see why an answer fits.
+
+# [Humanome](https://humanome.co/anatomy-games?utm_source=wordleweb&utm_medium=directory)
+- [Rarest Part](https://humanome.co/rarest-part?utm_source=wordleweb&utm_medium=directory) A free daily anatomy quiz: seven prompts such as "Name a bone of the wrist", each with many right answers. The rarer your right answer, the more it scores (700 max), and after each question every right answer lights up on a 3D body. Same seven for everyone each day, plus extra games by topic (bones, muscles, vessels, nerves, organs). No account needed.
+- [Humanome Daily](https://humanome.co/daily?utm_source=wordleweb&utm_medium=directory) One hidden part of the human body a day: name the bone, muscle or organ from its shape in 3D. Every guess lights up on the body and says how far off you are and in which direction. No account needed.
 
 # [Krillion Country](https://krillioncountry.org/)
 - [Krillion Country](https://krillioncountry.org/) Name a country that fits a clue about geography or spelling. A less common correct answer takes your plane higher. See how far you can climb in seven rounds.
@@ -555,6 +570,9 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 
 # [Water Duel](https://webgamesdaily.com/water-duel)
 - [Water Duel](https://webgamesdaily.com/water-duel) Hold to pour, then decide when to stop after a curtain hides the water. The daily challenge rotates the order of three glass shapes. Your best fill counts, and a spill scores zero for that glass.
+
+# [Hoof Trimming](https://webgamesdaily.com/hoof-trimming)
+- [Hoof Trimming](https://webgamesdaily.com/hoof-trimming) Everyone gets the same hoof at midnight UTC. Pick out the mud, trim the rim, file it smooth and fit the horseshoe. You get up to three timed attempts per day in this browser. Your best score counts. Unlimited mode lets you practice without the clock.
 
 # [Rap Trivia](https://raptrillion.com/trivia/)
 - [Rap Trivia](https://raptrillion.com/trivia/) Answer eight daily hip-hop questions to make a beat. Each answer shapes one bar. Pick from a list on six questions and type your own answers on bars four and eight. Play the finished track or download it as a WAV file.
