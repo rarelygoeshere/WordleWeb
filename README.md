@@ -1,9 +1,10 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-
-
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
+
+# [On the Spot](https://onthespotgame.com/?ref=wordleweb)
+- [On the Spot](https://onthespotgame.com/?ref=wordleweb) is a free daily trivia game: five questions a day, easiest to hardest, the same five for everyone. Type your answer within thirty seconds - small typos are fine. Spoiler-free share results, streaks, a free archive of past puzzles and themed rounds (geography, history, music, science, sports, movies and more). No sign-up. Published on December 21, 2026
 
 # [FoodGuessr Unlimited](https://foodguessrunlimited.com/)
 - [FoodGuessr Unlimited](https://foodguessrunlimited.com/) is a free browser-based culinary geography guessing game featuring 181 world dishes across 116 countries. Play unlimited 5-course tasting rounds or the shared daily menu with visual ingredient clues, no login required, and spoiler-free score cards.
