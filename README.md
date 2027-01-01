@@ -148,6 +148,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Slicewise · Paper Pivot](https://sjouheim.com/slicewise/paper-pivot/)
 - [Slicewise · Paper Pivot](https://sjouheim.com/slicewise/paper-pivot/) rotate a straight cut around a fixed pin and see how close you get to dividing a paper animal into equal areas. Everyone gets the same new board each day at 00:00 UTC and the boards can be replayed as they unlock. Free on mobile and desktop browsers without an account. Some artwork was made with generative AI assistance; the optional Android app is linked separately and has ads and optional purchases.
 
+# [APUSH Krillion](https://apushkrillion.org/)
+- Everyone gets the same seven open-answer AP U.S. History questions each day across all nine periods. Read each prompt for three seconds, then enter one English answer or number within 25 seconds—rarer valid answers score more points and dive ten metres deeper per point. Resets at midnight in New York, with Unlimited Practice and sourced post-game reviews. Independent quiz, unaffiliated with College Board.
+
 # [Minecraft Krillion](https://minecraftkrillion.net/)
 - [Minecraft Krillion](https://minecraftkrillion.net/) A free daily browser trivia game for Minecraft fans: seven shared prompts about blocks, mobs, biomes and more. Rarer correct answers let you dig farther toward bedrock. Unlimited practice mode, and an optional account for syncing progress. Independent fan project, unaffiliated with Mojang or Microsoft.
 
