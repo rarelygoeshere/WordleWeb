@@ -3,6 +3,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Movie Swear Jar](https://builtuseful.com/swear-jar/)
+- [Movie Swear Jar](https://builtuseful.com/swear-jar/) is a free daily guessing game about movies. You see two of them and pick the one that owes the swear jar more, at a quarter for every F-word. Five pairs a day, the same for everyone, and a result you can share. The counts are from Wikipedia's list. No login required.
+
 # [Deduce](https://deduce.studio/)
 - [Deduce](https://deduce.studio/daily) is a free daily murder mystery on a logic grid. Read the clues, cross off suspects, rooms and weapons, then make one accusation. Four cases a day from easy to hard; from the second level on, a suspect may be lying. One answer per case, no guessing. The first three levels need no login, the hardest is earned on a free account. Playable in nine languages.
 
