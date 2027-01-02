@@ -61,6 +61,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Sounding Seven](https://noillirkanswers.com/sounding-seven/)
 - [Sounding Seven](https://noillirkanswers.com/sounding-seven/) is a free daily maritime and fishing-themed trivia puzzle with seven prompts per day. Score higher by choosing rarer valid answers within each prompt's timer, with no login required and instant browser play.
 
+# [Peakillion](https://gameseachday.com/peakillion)
+- [Peakillion](https://gameseachday.com/peakillion) is a free daily rare-answer trivia game with seven open-ended prompts per day (25 seconds per prompt). Rarer valid answers score higher up to 100 points each (700 max daily total), resetting at midnight Eastern Time (America/New_York), with Reverse Climb and Unlimited practice modes and no sign-up required.
+
 # [CastleMap](https://thecastlemap.com)
 - [Pin the Castle](https://thecastlemap.com/guess/?utm_source=wordleweb) Map game about castles: you see one photograph of a castle, fortress or palace and tap the world map where you think it stands. Each round is scored by distance, up to 5,000 points, from the 500 most famous on Earth. No daily limit: play as many rounds as you like. Free, no login, in eight languages.
 
