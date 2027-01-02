@@ -553,6 +553,9 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 # [Swervle](https://swervlegame.org/)
 - [Swervle](https://swervlegame.org/) A daily 3D time trial. Drive through three checkpoints in order and reach the last one within two minutes. The course changes at midnight UTC, and all 14 tracks are open for practice.
 
+# [Yatra Kathmandu](https://yatrakathmandu.net/)
+- Choose **Daily Yatra** to ride a motorbike to three landmarks in Kathmandu. The route changes at midnight UTC. Check your split at each stop and try to beat your local best time. This independent browser edition builds on Kathmandu Flow by devshashwat and uses map data © OpenStreetMap contributors.
+
 # [Krillion Farflung](https://krillionfarflung.org/)
 - [Krillion Farflung](https://krillionfarflung.org/) Five daily geography clues. Pick a country on the map or use the search box. Several countries can fit, so a less obvious choice can earn more points.
 
