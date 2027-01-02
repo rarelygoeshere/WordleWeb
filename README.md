@@ -3,6 +3,12 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Walk and Guess](https://walkandguess.com/?utm_source=wordleweb)
+- [Walk and Guess](https://walkandguess.com/?utm_source=wordleweb) is a free, zero-login 3D world city exploration game featuring hundreds of historic world cities across 180+ countries (with new ones added regularly). Walk through 3D city scenes with real-time weather and cultural fact cards to guess each destination, unlocking golden-particle traditional 3D outfit changes on every correct guess. Supports 18 UI languages.
+
+# [Wherele](https://wherele.com/?utm_source=wordleweb)
+- [Wherele](https://wherele.com/?utm_source=wordleweb) is a free, zero-login 5-stop World Tour audio guessing game across 100+ world languages and regional accents. Listen to spoken clues and pinpoint each stop on the world map, with native support for 18 UI languages.
+
 ## [PuzzleVitamin](https://www.puzzlevitamin.com/)
 - [Colorex](https://www.puzzlevitamin.com/colorex) A daily 4-color Mastermind deduction puzzle: crack the hidden rainbow sequence in 10 tries using exact-match and misplaced-color feedback pegs. Free, no login, with Unlimited mode and a playable archive.
 - [Hexode](https://www.puzzlevitamin.com/hexode) Study today's target color swatch and deduce its exact 6-character #HEX code in 6 tries using per-character clues and a live Match % readout. Free, no login, with Unlimited mode and archive.
