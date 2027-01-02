@@ -3,6 +3,9 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Movie Swear Jar](https://builtuseful.com/swear-jar/)
+- [Movie Swear Jar](https://builtuseful.com/swear-jar/) is a free daily guessing game about movies. You see two of them and pick the one that owes the swear jar more, at a quarter for every F-word. Five pairs a day, the same for everyone, and a result you can share. The counts are from Wikipedia's list. No login required.
+
 # [Walk and Guess](https://walkandguess.com/?utm_source=wordleweb)
 - [Walk and Guess](https://walkandguess.com/?utm_source=wordleweb) is a free, zero-login 3D world city exploration game featuring hundreds of historic world cities across 180+ countries (with new ones added regularly). Walk through 3D city scenes with real-time weather and cultural fact cards to guess each destination, unlocking golden-particle traditional 3D outfit changes on every correct guess. Supports 18 UI languages.
 
