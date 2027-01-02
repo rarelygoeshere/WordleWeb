@@ -149,7 +149,6 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Melodillion](https://melodillion.io)
 - [Melodillion](https://melodillion.io) A free daily music quiz: seven prompts like "Name a British rock band" or "Name a song that made the Billboard Hot 100", with 25 seconds each. Any correct answer counts, but rarer picks score more (10 to 100 points each, 700 max). New puzzle every day, plus Unlimited and Archive modes. No account needed.
 
-
 # [Teyvillion](https://teyvillion.io)
 - [Teyvillion](https://teyvillion.io) A free daily Genshin Impact rarity quiz: name characters, weapons, regions and more across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day at 00:00 UTC, plus Unlimited and Archive modes. No account needed. Unofficial fan game, not affiliated with HoYoverse.
 
@@ -165,6 +164,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [Slicewise · Paper Pivot](https://sjouheim.com/slicewise/paper-pivot/)
 - [Slicewise · Paper Pivot](https://sjouheim.com/slicewise/paper-pivot/) rotate a straight cut around a fixed pin and see how close you get to dividing a paper animal into equal areas. Everyone gets the same new board each day at 00:00 UTC and the boards can be replayed as they unlock. Free on mobile and desktop browsers without an account. Some artwork was made with generative AI assistance; the optional Android app is linked separately and has ads and optional purchases.
+
+# [APUSH Krillion](https://apushkrillion.org/)
+- Everyone gets the same seven open-answer AP U.S. History questions each day across all nine periods. Read each prompt for three seconds, then enter one English answer or number within 25 seconds—rarer valid answers score more points and dive ten metres deeper per point. Resets at midnight in New York, with Unlimited Practice and sourced post-game reviews. Independent quiz, unaffiliated with College Board.
 
 # [Underground Krillion](https://undergroundkrillion.org/)
 - Everyone gets the same seven questions about UK and US underground rap each day. A clue might ask for any track on a particular album. You have 25 seconds to type one answer, and rarer correct picks score more. Each point takes you ten metres deeper.
