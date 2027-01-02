@@ -3,6 +3,15 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+## [PuzzleVitamin](https://www.puzzlevitamin.com/)
+- [Colorex](https://www.puzzlevitamin.com/colorex) A daily 4-color Mastermind deduction puzzle: crack the hidden rainbow sequence in 10 tries using exact-match and misplaced-color feedback pegs. Free, no login, with Unlimited mode and a playable archive.
+- [Hexode](https://www.puzzlevitamin.com/hexode) Study today's target color swatch and deduce its exact 6-character #HEX code in 6 tries using per-character clues and a live Match % readout. Free, no login, with Unlimited mode and archive.
+- [Mathlock](https://www.puzzlevitamin.com/mathlock) Daily equation deduction puzzle: build the hidden math equation that equals today's target number in 6 guesses using tile-by-tile feedback on digits and operators. Free, no login, with Unlimited mode and archive.
+- [MiniCross](https://www.puzzlevitamin.com/minicross) A crisp daily 5×5 mini crossword playable against an in-game timer on mobile or desktop, plus Unlimited mode and archive. Free, no account required.
+- [Geopin](https://www.puzzlevitamin.com/geopin) Daily geography puzzle where you pinpoint locations from visual clues, with a shared daily reset, Unlimited mode, and archive. Free, no login.
+- [Flagess](https://www.puzzlevitamin.com/flagess) Daily flag guessing puzzle with progressive clues, a shared daily round, Unlimited mode, and archive. Free, no login.
+- [Logix](https://www.puzzlevitamin.com/logix) Daily logic deduction puzzle built for quick browser play, with Unlimited mode and a playable archive. Free, no account.
+
 # [Skillion](https://skillion.io/?utm_source=wordleweb&utm_medium=directory)
 - [Skillion](https://skillion.io/?utm_source=wordleweb&utm_medium=directory) A free daily sports rarity quiz: seven prompts, 25 seconds each, with rarer valid answers worth 10 to 100 points. Play the shared daily set, past days or Unlimited practice without an account. Reviewed sets can repeat.
 
