@@ -562,6 +562,9 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 # [Chartered](https://charteredgame.net/)
 - [Chartered](https://charteredgame.net/) Pin four historical events on a map and guess when each happened. You get 75 seconds per event, with up to 60 points for the location and 40 for the year.
 
+# [WorldRewind](https://worldrewind.com/play)
+- [WorldRewind](https://worldrewind.com/play) Read a clue and old pictures, then pin where five historical events happened on a globe and guess the years. Free, no login.
+
 # [Enclose Horse](https://enclosehorse.org/)
 - [Enclose Horse](https://enclosehorse.org/) Place a limited number of fences to keep a horse from reaching the edge of the meadow. Tap the horse to check its route. Submit a successful enclosure to unlock the Orchard round.
 
