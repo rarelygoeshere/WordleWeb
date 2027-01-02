@@ -12,6 +12,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 - [Flagess](https://www.puzzlevitamin.com/flagess) Daily flag guessing puzzle with progressive clues, a shared daily round, Unlimited mode, and archive. Free, no login.
 - [Logix](https://www.puzzlevitamin.com/logix) Daily logic deduction puzzle built for quick browser play, with Unlimited mode and a playable archive. Free, no account.
 
+# [Skillion](https://skillion.io/?utm_source=wordleweb&utm_medium=directory)
+- [Skillion](https://skillion.io/?utm_source=wordleweb&utm_medium=directory) A free daily sports rarity quiz: seven prompts, 25 seconds each, with rarer valid answers worth 10 to 100 points. Play the shared daily set, past days or Unlimited practice without an account. Reviewed sets can repeat.
+
 # [Deduce](https://deduce.studio/)
 - [Deduce](https://deduce.studio/daily) is a free daily murder mystery on a logic grid. Read the clues, cross off suspects, rooms and weapons, then make one accusation. Four cases a day from easy to hard; from the second level on, a suspect may be lying. One answer per case, no guessing. The first three levels need no login, the hardest is earned on a free account. Playable in nine languages.
 
@@ -567,6 +570,9 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 
 # [Chartered](https://charteredgame.net/)
 - [Chartered](https://charteredgame.net/) Pin four historical events on a map and guess when each happened. You get 75 seconds per event, with up to 60 points for the location and 40 for the year.
+
+# [WorldRewind](https://worldrewind.com/play)
+- [WorldRewind](https://worldrewind.com/play) Read a clue and old pictures, then pin where five historical events happened on a globe and guess the years. Free, no login.
 
 # [Enclose Horse](https://enclosehorse.org/)
 - [Enclose Horse](https://enclosehorse.org/) Place a limited number of fences to keep a horse from reaching the edge of the meadow. Tap the horse to check its route. Submit a successful enclosure to unlock the Orchard round.
