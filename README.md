@@ -3,6 +3,24 @@
 # WordleWeb
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
+# [Walk and Guess](https://walkandguess.com/?utm_source=wordleweb)
+- [Walk and Guess](https://walkandguess.com/?utm_source=wordleweb) is a free, zero-login 3D world city exploration game featuring hundreds of historic world cities across 180+ countries (with new ones added regularly). Walk through 3D city scenes with real-time weather and cultural fact cards to guess each destination, unlocking golden-particle traditional 3D outfit changes on every correct guess. Supports 18 UI languages.
+
+# [Wherele](https://wherele.com/?utm_source=wordleweb)
+- [Wherele](https://wherele.com/?utm_source=wordleweb) is a free, zero-login 5-stop World Tour audio guessing game across 100+ world languages and regional accents. Listen to spoken clues and pinpoint each stop on the world map, with native support for 18 UI languages.
+
+## [PuzzleVitamin](https://www.puzzlevitamin.com/)
+- [Colorex](https://www.puzzlevitamin.com/colorex) A daily 4-color Mastermind deduction puzzle: crack the hidden rainbow sequence in 10 tries using exact-match and misplaced-color feedback pegs. Free, no login, with Unlimited mode and a playable archive.
+- [Hexode](https://www.puzzlevitamin.com/hexode) Study today's target color swatch and deduce its exact 6-character #HEX code in 6 tries using per-character clues and a live Match % readout. Free, no login, with Unlimited mode and archive.
+- [Mathlock](https://www.puzzlevitamin.com/mathlock) Daily equation deduction puzzle: build the hidden math equation that equals today's target number in 6 guesses using tile-by-tile feedback on digits and operators. Free, no login, with Unlimited mode and archive.
+- [MiniCross](https://www.puzzlevitamin.com/minicross) A crisp daily 5×5 mini crossword playable against an in-game timer on mobile or desktop, plus Unlimited mode and archive. Free, no account required.
+- [Geopin](https://www.puzzlevitamin.com/geopin) Daily geography puzzle where you pinpoint locations from visual clues, with a shared daily reset, Unlimited mode, and archive. Free, no login.
+- [Flagess](https://www.puzzlevitamin.com/flagess) Daily flag guessing puzzle with progressive clues, a shared daily round, Unlimited mode, and archive. Free, no login.
+- [Logix](https://www.puzzlevitamin.com/logix) Daily logic deduction puzzle built for quick browser play, with Unlimited mode and a playable archive. Free, no account.
+
+# [Skillion](https://skillion.io/?utm_source=wordleweb&utm_medium=directory)
+- [Skillion](https://skillion.io/?utm_source=wordleweb&utm_medium=directory) A free daily sports rarity quiz: seven prompts, 25 seconds each, with rarer valid answers worth 10 to 100 points. Play the shared daily set, past days or Unlimited practice without an account. Reviewed sets can repeat.
+
 # [Deduce](https://deduce.studio/)
 - [Deduce](https://deduce.studio/daily) is a free daily murder mystery on a logic grid. Read the clues, cross off suspects, rooms and weapons, then make one accusation. Four cases a day from easy to hard; from the second level on, a suspect may be lying. One answer per case, no guessing. The first three levels need no login, the hardest is earned on a free account. Playable in nine languages.
 
@@ -131,7 +149,6 @@ My own list of Wordle-like games and other assorted variations of this game form
 # [Melodillion](https://melodillion.io)
 - [Melodillion](https://melodillion.io) A free daily music quiz: seven prompts like "Name a British rock band" or "Name a song that made the Billboard Hot 100", with 25 seconds each. Any correct answer counts, but rarer picks score more (10 to 100 points each, 700 max). New puzzle every day, plus Unlimited and Archive modes. No account needed.
 
-
 # [Teyvillion](https://teyvillion.io)
 - [Teyvillion](https://teyvillion.io) A free daily Genshin Impact rarity quiz: name characters, weapons, regions and more across seven prompts (25 seconds each); rarer valid answers score more (10 to 100 points each, 700 max). New puzzle every day at 00:00 UTC, plus Unlimited and Archive modes. No account needed. Unofficial fan game, not affiliated with HoYoverse.
 
@@ -150,6 +167,9 @@ My own list of Wordle-like games and other assorted variations of this game form
 
 # [APUSH Krillion](https://apushkrillion.org/)
 - Everyone gets the same seven open-answer AP U.S. History questions each day across all nine periods. Read each prompt for three seconds, then enter one English answer or number within 25 seconds—rarer valid answers score more points and dive ten metres deeper per point. Resets at midnight in New York, with Unlimited Practice and sourced post-game reviews. Independent quiz, unaffiliated with College Board.
+
+# [Underground Krillion](https://undergroundkrillion.org/)
+- Everyone gets the same seven questions about UK and US underground rap each day. A clue might ask for any track on a particular album. You have 25 seconds to type one answer, and rarer correct picks score more. Each point takes you ten metres deeper.
 
 # [Minecraft Krillion](https://minecraftkrillion.net/)
 - [Minecraft Krillion](https://minecraftkrillion.net/) A free daily browser trivia game for Minecraft fans: seven shared prompts about blocks, mobs, biomes and more. Rarer correct answers let you dig farther toward bedrock. Unlimited practice mode, and an optional account for syncing progress. Independent fan project, unaffiliated with Mojang or Microsoft.
@@ -538,6 +558,9 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 # [Swervle](https://swervlegame.org/)
 - [Swervle](https://swervlegame.org/) A daily 3D time trial. Drive through three checkpoints in order and reach the last one within two minutes. The course changes at midnight UTC, and all 14 tracks are open for practice.
 
+# [Yatra Kathmandu](https://yatrakathmandu.net/)
+- Choose **Daily Yatra** to ride a motorbike to three landmarks in Kathmandu. The route changes at midnight UTC. Check your split at each stop and try to beat your local best time. This independent browser edition builds on Kathmandu Flow by devshashwat and uses map data © OpenStreetMap contributors.
+
 # [Krillion Farflung](https://krillionfarflung.org/)
 - [Krillion Farflung](https://krillionfarflung.org/) Five daily geography clues. Pick a country on the map or use the search box. Several countries can fit, so a less obvious choice can earn more points.
 
@@ -561,6 +584,9 @@ Each game has seven questions a day. You get 25 seconds to type one answer per q
 
 # [Chartered](https://charteredgame.net/)
 - [Chartered](https://charteredgame.net/) Pin four historical events on a map and guess when each happened. You get 75 seconds per event, with up to 60 points for the location and 40 for the year.
+
+# [WorldRewind](https://worldrewind.com/play)
+- [WorldRewind](https://worldrewind.com/play) Read a clue and old pictures, then pin where five historical events happened on a globe and guess the years. Free, no login.
 
 # [Enclose Horse](https://enclosehorse.org/)
 - [Enclose Horse](https://enclosehorse.org/) Place a limited number of fences to keep a horse from reaching the edge of the meadow. Tap the horse to check its route. Submit a successful enclosure to unlock the Orchard round.
